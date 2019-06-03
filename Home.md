@@ -37,7 +37,7 @@ Three windows will be displayed:
 
 Remoras are user-developed MATLAB software routines that can be added in to Triton. Remoras provide a means to allow users to customize Triton to fit their own specific needs without modifying Triton's core routines.
 
-### Remoras: 
+### Triton Remoras: 
 
 [Interactive Mode](https://github.com/ScrippsWhaleAcoustics/Triton/Interactive-Mode)
 
