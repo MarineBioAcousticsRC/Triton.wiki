@@ -23,3 +23,25 @@ Three windows will be displayed:
 2. Message Window (Lower Left) – Displays information and warnings from users actions such as Plot Window cursor location along with selected data values.  
 
 3. Control Window (Upper Left) – Controls plotting parameters for Plot Window and various file functions.
+
+## Various Features
+
+* Read raw HARP data and convert into XWAV files. XWAV files are similar to WAV files, but also may contain additional header information such as instrument location, depth, name, and most importantly, time and date.  
+* Display, modify, and advance through plot frames of time series, spectrogram, and spectra from single and multi- channel WAV and XWAV files.  
+* Create and display LTSAs from a collection of WAV or XWAV files providing long term spectrograms with quick and easy linking to the finer-scale originating WAV or XWAV files by simply clicking on an event of interest in the LTSA plot frame.  
+* Save displayed data as mat-file, WAV, XWAV, JPEG, or other graphical file types.  
+* Decimate high sample rate data files and save as lower sample rate XWAVs to allow for easier analysis of low frequency sounds, for example, baleen whale call analysis from ultrasonic data. 
+* Easily add user-developed features with the Remora tool.
+
+## Remoras
+
+Remoras are user-developed MATLAB software routines that can be added in to Triton. Remoras provide a means to allow users to customize Triton to fit their own specific needs without modifying Triton's core routines.
+
+### Remoras: 
+
+[Interactive Mode](https://github.com/ScrippsWhaleAcoustics/Triton/Interactive-Mode)
+
+[Batch Mode](https://github.com/ScrippsWhaleAcoustics/Triton/Batch-Mode)
+
+
+
