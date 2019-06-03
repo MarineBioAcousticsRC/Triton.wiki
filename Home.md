@@ -39,9 +39,9 @@ Remoras are user-developed MATLAB software routines that can be added in to Trit
 
 ### Triton Remoras: 
 
-[Interactive Mode](https://github.com/ScrippsWhaleAcoustics/Triton/Interactive-Mode)
+[Interactive Mode](https://github.com/ScrippsWhaleAcoustics/Triton/wiki/Batch-Mode)
 
-[Batch Mode](https://github.com/ScrippsWhaleAcoustics/Triton/Batch-Mode)
+[Batch Mode](https://github.com/ScrippsWhaleAcoustics/Triton/wiki/Batch-Mode)
 
 
 
