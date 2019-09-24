@@ -1,4 +1,4 @@
 * [[Home]]
-* [[Requirements]]
+* [[Required Software]]
 * [[Getting Started]]
 * Remoras
