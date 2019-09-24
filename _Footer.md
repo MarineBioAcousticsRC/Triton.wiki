@@ -1,0 +1,1 @@
+This software is Copyright © 2019 The Regents of the University of California. All Rights Reserved.
