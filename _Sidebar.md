@@ -1,4 +1,10 @@
 * [[Home]]
 * [[Required Software]]
 * [[Getting Started]]
-* Remoras
+* **Remoras:**
+  * [[Airgun Detector]]
+  * [[Cluster Tool]]
+  * [[Click Detector]]
+  * [[Explosion Detector]]
+  * [[Ship Detector]]
+  * [[SPICE Detector]]
