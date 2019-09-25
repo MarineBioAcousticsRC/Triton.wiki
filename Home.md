@@ -13,7 +13,7 @@ Remoras are user-developed MATLAB software routines that can be added into Trito
 
 | **Airgun Detector**            | **Explosion Detector**              | **Ship Detector **                |
 |--------------------------------|-------------------------------------|-----------------------------------|
-|  |  | ![Ship_detector_small](https://user-images.githubusercontent.com/29802707/65626681-b102bd00-df82-11e9-833c-f0aa02a4fe76.png) |
+| ![Airgun Detector](https://user-images.githubusercontent.com/29802707/65629320-f970a980-df87-11e9-98b5-8a6ec9b87e8e.PNG) | ![Explosion Detector](https://user-images.githubusercontent.com/29802707/65629308-f83f7c80-df87-11e9-8f64-fb8cc24b825d.PNG) | ![Ship_detector_small](https://user-images.githubusercontent.com/29802707/65626681-b102bd00-df82-11e9-833c-f0aa02a4fe76.png) |
 | [[Airgun Detector]]        | [[Explosion Detector]]          | [[Ship Detector]]             | 
 | Tool for detecting airguns in decimated acoustic data | Tool for detecting explosions in decimated acoustic data | Tool for detecting ship passages in Long-Term Spectral Averages (LTSAs) |
 
