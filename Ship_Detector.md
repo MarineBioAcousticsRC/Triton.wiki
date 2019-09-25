@@ -1,1 +1,0 @@
-[**HOME**](Home) > **Remoras** > [**Ship Detector**](Ship_Detector)
