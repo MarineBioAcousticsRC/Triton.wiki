@@ -1,4 +1,4 @@
-**[[HOME|Home]]** > **[[REQUIRED SOFTWARE|Required-Software]]**
+**[[HOME|Home]]** > **[[QUICK SETUP|Quick-Setup]]**
 
 ### Step 1: Download Triton Software
 Download or clone Triton repository from [Marine Bioacoustics Research Collective GitHub](https://github.com/MarineBioAcousticsRC/Triton) page. Click **Clone or download** and copy your GitHub link
