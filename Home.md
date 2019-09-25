@@ -13,13 +13,13 @@ Remoras are user-developed MATLAB software routines that can be added into Trito
 | **Airgun Detector** | **Explosion Detector** | **Ship Detector** |
 | :---: | :---: | :---: |
 | ![Airgun_detector_small](https://user-images.githubusercontent.com/29802707/65629865-10fc6200-df89-11e9-9ef6-3ecbcd7361f7.png) | ![Explosions_detector_small](https://user-images.githubusercontent.com/29802707/65629680-a0eddc00-df88-11e9-94e8-2f820eb9b255.png) | ![Ship_detector_small](https://user-images.githubusercontent.com/29802707/65626681-b102bd00-df82-11e9-833c-f0aa02a4fe76.png) |
-| [Airgun Detector](Airgun_Detector) | [Explosion Detector](Explosion_Detector) | [Ship Detector](Ship_Detector) | 
+| [Airgun Detector Guide](Airgun_Detector) | [Explosion Detector Guide](Explosion_Detector) | [Ship Detector Guide](Ship_Detector) | 
 | Tool for detecting airguns in decimated acoustic data | Tool for detecting explosions in decimated acoustic data | Tool for detecting ship passages in Long-Term Spectral Averages |
 
 | **Click Detector** | **SPICE Detector** | **Cluster Tool**  |
 | :---: | :---: | :---: |
 | ![Detector_small](https://user-images.githubusercontent.com/29802707/65629002-78191700-df87-11e9-9693-b49ce83063a8.png) | ![SPICE_Detector_small](https://user-images.githubusercontent.com/29802707/65632819-72273400-df8f-11e9-81fc-e647a5d911f9.png) | ![ClusterTool_small](https://user-images.githubusercontent.com/29802707/65633530-32f9e280-df91-11e9-996c-0345ff55f851.png) |
-| [Click Detector](Click_Detector) | [SPICE Detector](SPICE_Detector) | [Cluster Tool](Cluster_Tool) | 
+| [Click Detector Guide](Click_Detector) | [SPICE Detector Guide](SPICE_Detector) | [Cluster Tool Guide](Cluster_Tool) | 
 | Tool for detecting echolocation clicks in acoustic data using Teager-Kaiser energy | Tool for detecting echolocation clicks in acoustic data using a simple received levels energy threshold | Automated unsupervised network-based classification tool for categorizing echolocation click types |
 
 
