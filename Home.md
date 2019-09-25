@@ -11,14 +11,14 @@ Remoras are user-developed MATLAB software routines that can be added into Trito
 ### Triton Remoras: 
 
 
-| Airgun Detector            | Explosion Detector              | Ship Detector                 |
-|----------------------------|---------------------------------|-------------------------------|
+| **Airgun Detector**            | **Explosion Detector**              | **Ship Detector **                |
+|--------------------------------|-------------------------------------|-----------------------------------|
 |  |  | ![Ship_detector_small](https://user-images.githubusercontent.com/29802707/65626681-b102bd00-df82-11e9-833c-f0aa02a4fe76.png) |
 | [[Airgun Detector]]        | [[Explosion Detector]]          | [[Ship Detector]]             | 
 | Tool for detecting airguns in decimated acoustic data | Tool for detecting explosions in decimated acoustic data | Tool for detecting ship passages in Long-Term Spectral Averages (LTSAs) |
 
-| Click Detector             | SPICE Detector                  | Cluster Tool                  |
-|----------------------------|---------------------------------|-------------------------------|
+| **Click Detector**             | **SPICE Detector**                  | **Cluster Tool**                  |
+|--------------------------------|-------------------------------------|-----------------------------------|
 | ![Detector_small](https://user-images.githubusercontent.com/29802707/65629002-78191700-df87-11e9-9693-b49ce83063a8.png) |  |  |
 | [[Click Detector]]        | [[SPICE Detector]]          | [[Cluster Tool]]             | 
 | Tool for detecting echolocation clicks in acoustic data using Teager-Kaiser energy | Tool for detecting echolocation clicks in acoustic data using a simple received levels energy threshold | Automated unsupervised network-based classification tool for categorizing echolocation click types |
