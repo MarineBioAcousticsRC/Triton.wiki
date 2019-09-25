@@ -1,3 +1,5 @@
+**[[HOME|Home]]** > **[[REQUIRED SOFTWARE|Required-Software]]**
+
 * Download Triton software on the <> Code tab of Scripps Whale Acoustics / Triton.
 * Extract the .zip file into a folder or directory on your computer.
 * Start MATLAB and set path to include Triton's folders by using the Set Path option in MATLAB's home tab:
