@@ -1,6 +1,6 @@
 * [[Home]]
-* [Required Software]([Required_Software])
-* [Getting Started](Getting Started)
+* [Required Software](Required_Software)
+* [Getting Started]([Getting Started])
 * **Remoras:**
   * [Airgun Detector](Airgun_Detector)
   * [Explosion Detector](Explosion_Detector)
