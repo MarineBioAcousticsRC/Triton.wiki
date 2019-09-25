@@ -1,5 +1,5 @@
 * [[Home]]
-* [Required Software](Required-Software)
+* [Quick Setup](Quick-Setup)
 * [Getting Started](Getting-Started)
 * **Remoras:**
   * [Airgun Detector](Airgun-Detector)
