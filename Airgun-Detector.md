@@ -1,3 +1,3 @@
-[**HOME**](Home) > **Remoras** > [[**Airgun Detector**]]
+[**HOME**](Home) > **Remoras** > [[Airgun Detector]]
 
 :construction: Coming Soon! 
