@@ -5,6 +5,8 @@
   * [[Airgun Detector]]
   * [[Cluster Tool]]
   * [[Click Detector]]
+    * [[Batch Mode]]
+    * [[Interactive Mode]]
   * [[Explosion Detector]]
   * [[Ship Detector]]
   * [[SPICE Detector]]
