@@ -1,5 +1,5 @@
 * [[Home]]
-* [Required Software](Required_Software)
+* [Required Software](https://github.com/MarineBioAcousticsRC/Triton/wiki/Required-Software)
 * [Getting Started](https://github.com/MarineBioAcousticsRC/Triton/wiki/Getting-Started)
 * **Remoras:**
   * [Airgun Detector](Airgun_Detector)
