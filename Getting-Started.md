@@ -1,5 +1,11 @@
 **[[HOME|Home]]** > **[[GETTING STARTED|Getting Started]]**
 
+1. <a href="#S1">**Launch Triton**</a>
+1. <a href="#S2">**What is Triton for?**</a>
+1. <a href="#S3">**What Is The Next Step?**</a>
+
+<a name='S1'/>
+
 At the MATLAB command prompt >> type in triton to start the program.
 
 Three windows will be displayed:
@@ -10,7 +16,9 @@ Three windows will be displayed:
 
 3. Control Window (Upper Left) – Controls plotting parameters for Plot Window and various file functions.
 
-## Various Features
+<a name='S2'/>
+
+## What is Triton for?
 
 * Read raw HARP data and convert into XWAV files. XWAV files are similar to WAV files, but also may contain additional header information such as instrument location, depth, name, and most importantly, time and date.  
 * Display, modify, and advance through plot frames of time series, spectrogram, and spectra from single and multi- channel WAV and XWAV files.  
