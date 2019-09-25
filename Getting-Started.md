@@ -1,3 +1,5 @@
+**[[HOME|Home]]** > **[[GETTING STARTED|Getting Started]]**
+
 At the MATLAB command prompt >> type in triton to start the program.
 
 Three windows will be displayed:
