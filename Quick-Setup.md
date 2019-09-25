@@ -27,3 +27,11 @@ Invoke Triton using the MATLAB Command Window as follows:
 ```bash
 > triton
 ```
+
+and three window panels will be displayed: _Plot_, _Control_, and _Message_.
+
+![triton](https://user-images.githubusercontent.com/29802707/65647847-df00f500-dfb4-11e9-80da-95bbd4fc3b08.png)
+
+* **Plot Window** (Right) - Displays plots of acoustic time series, spectra, spectrograms, and Long-Term Spectral Average (LTSA).
+* **Message Window** (Lower Left) – Displays information and warnings from users‟ actions such as Plot Window cursor location along with selected data values.
+* **Control Window** (Upper Left) – Controls plotting parameters for Plot Window and various file functions.
