@@ -1,3 +1,3 @@
-[**HOME**](Home) > **Remoras** > [**Click Detector**](Detector)
+**[[HOME|Home]]** > **REMORAS** > **[[CLICK DETECTOR|Detector]]**
 
 :construction: Coming Soon! 
