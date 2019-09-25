@@ -9,7 +9,7 @@
 ### Step 1: Download Triton Software
 Download or clone Triton repository from [Marine Bioacoustics Research Collective GitHub](https://github.com/MarineBioAcousticsRC/Triton) page. Click **Clone or download** and copy your GitHub link
 
-![download_triton](https://user-images.githubusercontent.com/29802707/65647254-f808a680-dfb2-11e9-8723-37c65816fc84.png)
+![download_triton](https://user-images.githubusercontent.com/29802707/65648057-a6ade680-dfb5-11e9-9a9a-6c6efadd796f.png)
 
 <a name='S2'/>
 
