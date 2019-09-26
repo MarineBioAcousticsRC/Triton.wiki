@@ -3,6 +3,7 @@
 1. <a href="#S1">**Download Triton Software**</a>
 1. <a href="#S2">**Add Triton to MATLAB**</a>
 1. <a href="#S3">**Launch Triton**</a>
+1. <a href="#S4">**Add Remoras**</a>
 
 <a name='S1'/>
 
@@ -35,3 +36,7 @@ and three window panels will be displayed: _Plot_, _Control_, and _Message_.
 * **Plot Window** (Right) - Displays plots of acoustic time series, spectra, spectrograms, and Long-Term Spectral Average (LTSA).
 * **Message Window** (Lower Left) – Displays information and warnings from users‟ actions such as Plot Window cursor location along with selected data values.
 * **Control Window** (Upper Left) – Controls plotting parameters for Plot Window and various file functions.
+
+<a name='S4'/>
+
+### Step 4: Add a Remoras
