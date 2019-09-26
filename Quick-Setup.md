@@ -54,7 +54,7 @@ Choose the folder from the `Remoras` folder that has the files of your Remora:
 
 ### Triton User Manual
 
-For detailed description on how to use Triton, get the Triton User Manual PDF from the _Control_ Window, in **Help** pull-down menu: 
+For a detailed description on how to use Triton, get the Triton User Manual PDF from the _Control_ Window, in **Help** pull-down menu: 
 
 ![help](https://user-images.githubusercontent.com/29802707/65648949-66506780-dfb9-11e9-853a-a481e656034d.png)
 
