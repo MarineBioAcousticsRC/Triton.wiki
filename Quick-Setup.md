@@ -39,4 +39,16 @@ and three window panels will be displayed: _Plot_, _Control_, and _Message_.
 
 <a name='S4'/>
 
-### Step 4: Add a Remoras
+### Step 4: Add Remoras
+
+In the Control Window, use **Remoras** pull-down menu, and select **Add Remora**.
+
+![Remora_add](https://user-images.githubusercontent.com/29802707/65648423-14a6dd80-dfb7-11e9-8ca0-a7d3fab7f5a8.png)
+
+Choose the folder that has the files of your Remora:
+
+![select_remora](https://user-images.githubusercontent.com/29802707/65648544-854dfa00-dfb7-11e9-85e2-3b632ffe714a.png)
+
+
+
+
