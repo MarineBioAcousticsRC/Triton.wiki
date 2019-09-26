@@ -13,6 +13,7 @@ The Triton Software Package is aimed at evaluating acoustic data that is usually
 * Decimate high sample rate data files and save as lower sample rate XWAVs to allow for easier analysis of low-frequency sounds, for example, baleen whale call analysis from ultrasonic data. 
 * Easily add user-developed features with the Remora tool.
 
+
 ## Remoras
 
 Remoras are user-developed MATLAB software routines that can be added into Triton. Remoras provide a means to allow users to customize Triton to fit their own specific needs without modifying Triton's core routines.
