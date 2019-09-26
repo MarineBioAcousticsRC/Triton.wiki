@@ -4,7 +4,7 @@
 1. <a href="#S2">**Add Triton to MATLAB**</a>
 1. <a href="#S3">**Launch Triton**</a>
 1. <a href="#S4">**Add Remoras**</a>
-1. <a href="#S5">**Triton User Manual**</a>
+1. <a href="#S5">**How to use Triton - User Manual**</a>
 
 <a name='S1'/>
 
@@ -52,7 +52,7 @@ Choose the folder from the `Remoras` folder that has the files of your Remora:
 
 <a name='S5'/>
 
-### Triton User Manual
+### How to use Triton - User Manual
 
 For a detailed description on how to use Triton, get the Triton User Manual PDF from the _Control_ Window, in **Help** pull-down menu: 
 
