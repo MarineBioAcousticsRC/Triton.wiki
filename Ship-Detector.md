@@ -11,8 +11,9 @@ The Ship Detector Remora is a repository with user-friendly interfaces to detect
 
 # How It Works
 
-Events are identified from averaged spectra within a specified time bin and frequency range and aligned over time resulting in a long-term spectrogram, referred to as Long-Term Spectral Average (LTSA) which preserves the temporal-spectral resolution of the acoustic data. The LTSA is analyzed in blocks of data (windows) where the power spectral density estimates (PSD) are averaged over three frequency bands, referred to as low-, medium-, and high-frequency band. Start and end times of the ship passages and weather events are detected and stored if they meet multiple conditions with the three averaged PSDs (see Figure 1)
+Events are identified from averaged spectra within a specified time bin and frequency range and aligned over time resulting in a long-term spectrogram, referred to as Long-Term Spectral Average (LTSA) which preserves the temporal-spectral resolution of the acoustic data. The LTSA is analyzed in blocks of data (windows) where the power spectral density estimates (PSD) are averaged in three defined frequency bands, referred to as low-, medium-, and high-frequency band (see Figure 1). Start and end times of the ship passages and weather events are detected and stored if the three averaged PSD meet multiple conditions:
 
+1. Amplitude is above a time-dependent amplitude threshold (![thr_line](https://user-images.githubusercontent.com/29802707/65713600-60589600-e04e-11e9-88b1-dc860999b784.png))
 
 [![ship_freq_bands](https://user-images.githubusercontent.com/29802707/65712676-69e0fe80-e04c-11e9-9600-601988c43477.png)](https://user-images.githubusercontent.com/29802707/65712676-69e0fe80-e04c-11e9-9600-601988c43477.png)
 
