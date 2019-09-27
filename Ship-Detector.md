@@ -55,4 +55,4 @@ These parameters are data sample rate dependent, so setup with caution. The defa
 
 After, select folder to save LTSA, recommended choosing the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files.
 
-:exclamation: The amount of time required to create the LTSA is over several hours.
+Slow process:exclamation: The amount of time required to create the LTSA is over several hours.
