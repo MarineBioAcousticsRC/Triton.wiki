@@ -60,3 +60,7 @@ After, select folder to save LTSA, recommended choosing the same folder as the a
 <a name='SH2c'/>
 
 ## Step 3: Interactive Detector
+
+Load the LTSA file (`.ltsa`) from the _Control_ Window, use **File** pull-down menu, and **Open LTSA File**.
+
+![open_ltsa](https://user-images.githubusercontent.com/29802707/65791899-7ed69400-e117-11e9-8256-88674b5b41da.png)
