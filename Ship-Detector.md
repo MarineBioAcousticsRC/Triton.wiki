@@ -32,4 +32,4 @@ To ensure that events on the edges of the analysis window are detected, a slidin
 
 ### Add Ship Detector Remora to Triton
 
-Learn how to download or clone Triton repository with the Ship Detector Remora repository at [[quick setup section|Quick-Setup#S1]] and [[add the Remora to Triton|Quick-Setup#step-4-add-remoras]]
+Learn how to download or clone Triton repository with the Ship Detector Remora repository at [[quick setup section|Quick-Setup#S1]] and how to [[add the Remora to Triton|Quick-Setup#step-4-add-remoras]].
