@@ -73,4 +73,4 @@ After the LTSA file (`.ltsa`) is been loaded in Triton _Plot_ Window, launch the
 
 and it will display the _Ship Detector Motion Contro_ Window, where settings can be defined, loaded from exciting settings files, modified and/or saved.
  
-![motion_control](https://user-images.githubusercontent.com/29802707/65792859-7e3efd00-e119-11e9-9a6a-dcba436f3b7a.PNG)
+![motion_control](https://user-images.githubusercontent.com/29802707/65793085-e5f54800-e119-11e9-9df5-d33b97504d56.PNG)
