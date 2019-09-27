@@ -50,3 +50,5 @@ First, will prompt you to select file type: use `1` for WAV files or `2` for XWA
 
 * **Time Average**: length of time for each spectral average 
 * **Frequency Bin Size** for LTSA (Hz) 
+
+These parameters are data sample rate dependent, so setup with caution. The default parameters for broad-band HARP data sampled at 200 kHz are usually 5s averages and 200 Hz frequency bins. For lower sample rate such as Soundtrap data (i.e. 48 kHz or 96 kHz) are usually 5s averages and 48 Hz frequency bins.
