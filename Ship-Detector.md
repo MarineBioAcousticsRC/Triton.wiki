@@ -1,4 +1,4 @@
-[**HOME**](Home) > **Remoras** > [**Ship Detector**](Ship-Detector)
+[**HOME**](Home) > **REMORAS** > [**SHIP DETECTOR**](Ship-Detector)
 
 The Ship Detector Remora is a repository with user-friendly interfaces to detect ship passages and weather events from Long-Term Spectral Averages (LTSAs). This package was originally developed for this [Ph.D. thesis](https://upcommons.upc.edu/handle/2117/129269) and since then has been expanded for the [Sound Monitoring Project](https://sanctuaries.noaa.gov/science/monitoring/sound/) to support Marine Protected Area management, as well as additional monitoring projects.    
 
@@ -6,6 +6,10 @@ The Ship Detector Remora is a repository with user-friendly interfaces to detect
 1. <a href="#SH2">**How To Use It**</a>
    * <a href="#SH2a">**Step 1: Add Ship Detector Remora to Triton**</a>
    * <a href="#SH2b">**Step 2: Create LTSA files**</a>
+   * <a href="#SH2c">**Step 3: Interactive Detector**</a>
+   * <a href="#SH2d">**Step 4: Batch Detector**</a>
+   * <a href="#SH2e">**Step 5: Visualize Detections**</a>
+   * <a href="#SH2f">**Step 6: Evaluate and Modify Detection Labels**</a>
 
 <a name='SH1'/>
 
