@@ -48,5 +48,5 @@ In the _Control_ Window, use **Tools** pull-down menu, and select **Make LTSA fr
 
 Select file type: `1` for `WAV` files or `2` for `XWAV`files.
 
-![make_ltsa_bin](https://user-images.githubusercontent.com/29802707/65742264-4ea1dd80-e0a4-11e9-97de-3dcd8e4c3122.png)
+![make_ltsa_bin_small](https://user-images.githubusercontent.com/29802707/65742386-c243ea80-e0a4-11e9-988f-8e4cecd7120a.png)
  
