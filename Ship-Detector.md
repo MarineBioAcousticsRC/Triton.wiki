@@ -20,6 +20,8 @@ Or, the event duration above the threshold in the lower and medium band must be 
 
 * **Condition 3**: Ship passages are distinguished from weather events when received levels of the event in the lower band are above a specified percentage of the overall received levels in the window.
 
+To ensure that events on the edges of the analysis window are detected, a sliding overlapping window is applied. Sliding time and length of the window can be defined by the user to improve the performance of the detector on different acoustic data sets. 
+
 [![ship_freq_bands](https://user-images.githubusercontent.com/29802707/65712676-69e0fe80-e04c-11e9-9600-601988c43477.png)](https://user-images.githubusercontent.com/29802707/65712676-69e0fe80-e04c-11e9-9600-601988c43477.png)
 
 <a name='SH2'/>
