@@ -65,6 +65,6 @@ Load the LTSA file (`.ltsa`) from the _Control_ Window, use **File** pull-down m
 
 ![open_ltsa](https://user-images.githubusercontent.com/29802707/65791899-7ed69400-e117-11e9-8256-88674b5b41da.png)
 
-Launch the Interactive Detector from the _Control_ Window, use **Remoras** pull-down menu, and **Interactive detector (LTSA)**.
+After the LTSA file (`.ltsa`) have been loaded in Triton _Plot_ Window, launch the Interactive Detector from the _Control_ Window, use **Remoras** pull-down menu, and **Interactive detector (LTSA)**.
 
 ![interactive_pulldown](https://user-images.githubusercontent.com/29802707/65792128-f3a9ce00-e117-11e9-9ef5-cb2be34df9aa.png)
