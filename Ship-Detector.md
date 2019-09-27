@@ -52,3 +52,7 @@ First, will prompt you to select file type: use `1` for WAV files or `2` for XWA
 * **Frequency Bin Size** for LTSA (Hz) 
 
 These parameters are data sample rate dependent, so setup with caution. The default parameters for broad-band HARP data sampled at 200 kHz are usually 5s averages and 200 Hz frequency bins. For lower sample rate such as Soundtrap data (i.e. 48 kHz or 96 kHz) are usually 5s averages and 48 Hz frequency bins.
+
+After, select folder to save LTSA, recommended choosing the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files.
+
+:exclamation: The amount of time required to create the LTSA is over several hours.
