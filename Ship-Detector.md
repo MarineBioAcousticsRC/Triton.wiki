@@ -46,6 +46,7 @@ In the _Control_ Window, use **Tools** pull-down menu, and select **Make LTSA fr
 
 ![make_ltsa_small](https://user-images.githubusercontent.com/29802707/65742336-90cb1f00-e0a4-11e9-8b76-9392921794bc.png)
 
-Select file type: `1` for `WAV` files or `2` for `XWAV`files.
+First, will prompt you to select file type: use `1` for WAV files or `2` for XWAV files and specify folder containing audio files. After, will prompt you to set the LTSA parameters:
 
-![make_ltsa_bin_small](https://user-images.githubusercontent.com/29802707/65742435-fb7c5a80-e0a4-11e9-8c25-188d4892b173.png)
+* **Time Average**: length of time for each spectral average 
+* **Frequency Bin Size** for LTSA (Hz) 
