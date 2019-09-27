@@ -45,3 +45,8 @@ Learn how to download or clone Triton repository with the Ship Detector Remora r
 In the _Control_ Window, use **Tools** pull-down menu, and select **Make LTSA from Directory of Files**.
 
 ![make_ltsa](https://user-images.githubusercontent.com/29802707/65742143-c3c0e300-e0a3-11e9-8ff9-72c09441ce8a.png)
+
+Select file type: `1` for `WAV` files or `2` for `XWAV`files.
+
+![make_ltsa_bin](https://user-images.githubusercontent.com/29802707/65742264-4ea1dd80-e0a4-11e9-97de-3dcd8e4c3122.png)
+ 
