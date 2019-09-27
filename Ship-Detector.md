@@ -15,7 +15,8 @@ Events are identified from Long-Term Spectral Average (LTSA). LTSAs are averaged
 
 * **Condition 1**: Amplitude is above a time-dependent amplitude threshold (![thr_line](https://user-images.githubusercontent.com/29802707/65713600-60589600-e04e-11e9-88b1-dc860999b784.png)). The threshold is computed using a histogram method of the averaged PSD, where the histogram is divided into two equal regions, and the mode of each region is taken as the lower and upper levels. The time-dependent threshold is calculated as the mean of the lower- and upper-levels. 
 
-*  **Condition 2**: Duration of the event above the threshold in the three bands must be longer than the specified time, referred as Close Passage Duration Threshold.
+*  **Condition 2**: The event duration above the threshold in the three bands must be longer than a specified time, referred as Close Passage Duration Threshold, and the duration in the higher band must be smaller than the medium band. This allows discarding dolphin detections.
+Or, the event duration above the threshold in the lower and medium band must be longer than a specified time, referred to as Distant Passage Duration Threshold, and the duration in the medium band must be smaller than the lower band. This allows discarding sperm whale detections.
 
 [![ship_freq_bands](https://user-images.githubusercontent.com/29802707/65712676-69e0fe80-e04c-11e9-9600-601988c43477.png)](https://user-images.githubusercontent.com/29802707/65712676-69e0fe80-e04c-11e9-9600-601988c43477.png)
 
