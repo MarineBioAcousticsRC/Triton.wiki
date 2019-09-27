@@ -65,6 +65,12 @@ Load the LTSA file (`.ltsa`) from the _Control_ Window, use **File** pull-down m
 
 ![open_ltsa](https://user-images.githubusercontent.com/29802707/65791899-7ed69400-e117-11e9-8256-88674b5b41da.png)
 
-After the LTSA file (`.ltsa`) have been loaded in Triton _Plot_ Window, launch the Interactive Detector from the _Control_ Window, use **Remoras** pull-down menu, and select **Interactive detector (LTSA)**.
+Adjust the brightness and contrast of the LTSA plot from the _Control_ Window (i.e. usually are set to 40 dB brightness and 100% dB contrast)
+
+After the LTSA file (`.ltsa`) is been loaded in Triton _Plot_ Window, launch the Interactive Detector from the _Control_ Window, use **Remoras** pull-down menu, and select **Interactive detector (LTSA)**.
 
 ![interactive_pulldown](https://user-images.githubusercontent.com/29802707/65792128-f3a9ce00-e117-11e9-9ef5-cb2be34df9aa.png)
+
+and it will display the _Ship Detector Motion Contro_ Window, where settings can be defined, loaded from exciting settings files, modified and/or saved.
+ 
+![motion_control](https://user-images.githubusercontent.com/29802707/65792859-7e3efd00-e119-11e9-9a6a-dcba436f3b7a.PNG)
