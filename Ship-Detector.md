@@ -96,5 +96,8 @@ Once, you have found the best parameters for your data, save the settings to a f
 
 ## Step 4: Batch Detector
 
-Run the detector in the entire LTSA file by selecting the **Batch run detector** from the **Ship-Detector** in the **Remoras** pull-down menu.
+Run the detector on the entire LTSA file by selecting the **Batch run detector** from the **Ship-Detector** in the **Remoras** pull-down menu.
+
+![batch](https://user-images.githubusercontent.com/29802707/65918323-3d035300-e38e-11e9-8e9c-a0c6a070626b.PNG)
+
 
