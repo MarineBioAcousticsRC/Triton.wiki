@@ -61,9 +61,9 @@ After, select folder to save LTSA recommended choosing the same folder as the au
 
 ## Step 3: Interactive Detector
 
-The goal behind the use of the Interactive Detector is to test different settings that improve the performance of the detector and save these settings to be used for the [[Batch Detector|]]
+The goal behind the use of the Interactive Detector is to test different settings to improve the performance of the detector, which will be used by the [[Batch Detector|Ship-Detector#SH2d]].
 
-Load the LTSA file (`.ltsa`) from the _Control_ Window, use **File** pull-down menu, and select **Open LTSA File**.
+First, load the LTSA file (`.ltsa`) from the _Control_ Window, use **File** pull-down menu, and select **Open LTSA File**.
 
 ![open_ltsa](https://user-images.githubusercontent.com/29802707/65791899-7ed69400-e117-11e9-8256-88674b5b41da.png)
 
