@@ -1,6 +1,6 @@
 [**HOME**](Home) > **REMORAS** > [**SHIP DETECTOR**](Ship-Detector)
 
-The Ship Detector Remora is a repository with user-friendly interfaces to detect ship passages and weather events from Long-Term Spectral Averages (LTSAs). This package was originally developed for this [Ph.D. thesis](https://upcommons.upc.edu/handle/2117/129269) and since then has been expanded for the [Sound Monitoring Project](https://sanctuaries.noaa.gov/science/monitoring/sound/) to support Marine Protected Area management, as well as additional monitoring projects.    
+The Ship Detector Remora is a repository with user-friendly interfaces to detect ship passages and weather events from Long-Term Spectral Averages (LTSAs). This package was initially developed for this [Ph.D. thesis](https://upcommons.upc.edu/handle/2117/129269) and since then has been expanded for the [Sound Monitoring Project](https://sanctuaries.noaa.gov/science/monitoring/sound/) to support Marine Protected Area management, as well as additional monitoring projects.    
 
 1. <a href="#SH1">**How It Works**</a>
 1. <a href="#SH2">**How To Use It**</a>
@@ -15,16 +15,16 @@ The Ship Detector Remora is a repository with user-friendly interfaces to detect
 
 # How It Works
 
-Events are identified from Long-Term Spectral Average (LTSA). LTSAs are averaged spectra of a specified time bin and frequency range and aligned over time resulting in a long-term spectrogram which preserves the temporal-spectral resolution of the acoustic data. The LTSA is analyzed in blocks of data (windows) where the power spectral density estimates (PSD) are averaged in three defined frequency bands, referred to as low-, medium-, and high-frequency band (see Figure 1). Start and end times of the ship passages and weather events are detected and stored if the three averaged PSD meet multiple conditions:
+Events are identified from Long-Term Spectral Average (LTSA). LTSAs are averaged spectra of a specified time bin and frequency range and aligned over time, resulting in a long-term spectrogram which preserves the temporal-spectral resolution of the acoustic data. The LTSA is analyzed in blocks of data (windows), where the power spectral density estimates (PSD) are averaged in three frequency bands. The three frequency bands are referred to as low-, medium-, and high-frequency bands (see Figure 1). Start and end times of the ship passages and weather events are detected and stored if the three averaged PSD meet multiple conditions:
 
 * **Condition 1**: Amplitude is above a time-dependent amplitude threshold (![thr_line](https://user-images.githubusercontent.com/29802707/65713600-60589600-e04e-11e9-88b1-dc860999b784.png)). The threshold is computed using a histogram method of the averaged PSD, where the histogram is divided into two equal regions, and the mode of each region is taken as the lower and upper levels. The time-dependent threshold is calculated as the mean of the lower- and upper-levels. 
 
-*  **Condition 2**: The event duration above the threshold in the three bands must be longer than a specified time, referred as Close Passage Duration Threshold, and the duration in the higher band must be smaller than the medium band. This allows discarding dolphin detections.
-Or, the event duration above the threshold in the lower and medium band must be longer than a specified time, referred to as Distant Passage Duration Threshold, and the duration in the medium band must be smaller than the lower band. This allows discarding sperm whale detections.
+*  **Condition 2**: The event duration above the threshold in the three bands must be longer than a specified time, referred as Close Passage Duration Threshold. Additionally, the duration in the higher band must be smaller than the medium band, which allows discarding dolphin detections.
+Or, the event duration above the threshold in the lower and medium band must be longer than a specified time, referred to as Distant Passage Duration Threshold. Additionally, the duration in the medium band must be smaller than the lower band, which allows discarding sperm whale detections.
 
 * **Condition 3**: Ship passages are distinguished from weather events when received levels of the event in the lower band are above a specified percentage of the overall received levels in the window.
 
-To ensure that events on the edges of the analysis window are detected, a sliding overlapping window is applied. Sliding time and length of the window can be defined by the user to improve the performance of the detector on different acoustic data sets. 
+To ensure that events on the edges of the analysis window are detected, an overlapping sliding window is applied. Sliding time and length of the window can be defined by the user to improve the performance of the detector on different acoustic data sets. 
 
 [![ship_freq_bands](https://user-images.githubusercontent.com/29802707/65712676-69e0fe80-e04c-11e9-9600-601988c43477.png)](https://user-images.githubusercontent.com/29802707/65712676-69e0fe80-e04c-11e9-9600-601988c43477.png)
 
@@ -51,9 +51,9 @@ First, will prompt you to select file type: use `1` for WAV files or `2` for XWA
 * **Time Average**: length of time for each spectral average 
 * **Frequency Bin Size** for LTSA (Hz) 
 
-These parameters are data sample rate dependent, so setup with caution. The default parameters for broad-band HARP data sampled at 200 kHz are usually 5s averages and 200 Hz frequency bins. For lower sample rate such as Soundtrap data (i.e. 48 kHz or 96 kHz) are usually 5s averages and 48 Hz frequency bins.
+These parameters are data sample rate dependent, so setup with caution. The default parameters for broad-band HARP data sampled at 200 kHz are usually 5s averages and 200 Hz frequency bins. For lower sample rate such as Soundtrap data (i.e., 48 kHz or 96 kHz) are usually 5s averages and 48 Hz frequency bins.
 
-After, select folder to save LTSA, recommended choosing the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files.
+After, select folder to save LTSA recommended choosing the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files.
 
 :exclamation: The amount of time required to create the LTSA is over several hours, so recommended to run overnight, or time to go and enjoy a :coffee:.
 
@@ -65,12 +65,12 @@ Load the LTSA file (`.ltsa`) from the _Control_ Window, use **File** pull-down m
 
 ![open_ltsa](https://user-images.githubusercontent.com/29802707/65791899-7ed69400-e117-11e9-8256-88674b5b41da.png)
 
-Adjust the brightness and contrast of the LTSA plot from the _Control_ Window (i.e. usually are set to 40 dB brightness and 100% dB contrast)
+Adjust the brightness and contrast of the LTSA plot from the _Control_ Window (i.e., usually are set to 40 dB brightness and 100% dB contrast)
 
-After the LTSA file (`.ltsa`) is been loaded in Triton _Plot_ Window, launch the Interactive Detector from the _Control_ Window, use **Remoras** pull-down menu, and select **Interactive detector (LTSA)**.
+After the LTSA file (`.ltsa`) is loaded in Triton _Plot_ Window, launch the Interactive Detector from the _Control_ Window, use **Remoras** pull-down menu, and select **Interactive detector (LTSA)**.
 
 ![interactive_pulldown](https://user-images.githubusercontent.com/29802707/65792128-f3a9ce00-e117-11e9-9ef5-cb2be34df9aa.png)
 
-and it will display the _Ship Detector Motion Control_ Window, where settings can be loaded from existing settings files, modified and/or saved.
+and it will display the _Ship Detector Motion Control_ Window, where settings can be loaded from existing files, modified and/or saved.
  
 ![motion_control](https://user-images.githubusercontent.com/29802707/65793085-e5f54800-e119-11e9-9df5-d33b97504d56.PNG)
