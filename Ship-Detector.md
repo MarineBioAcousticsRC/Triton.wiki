@@ -79,7 +79,7 @@ The _Ship Detector Motion Control_ Window contains all the adjustable parameters
 
 [![Ship_detector_big](https://user-images.githubusercontent.com/29802707/65900436-dcaeea00-e36a-11e9-8d0a-ab04f868b729.png)](https://user-images.githubusercontent.com/29802707/65900436-dcaeea00-e36a-11e9-8d0a-ab04f868b729.png) 
 
-Based on the detector conditions being met (see [Detectors' Conditions|]), the results are displayed in different colors and symbols:
+Based on the detector conditions being met (see [[Detectors' Conditions|Ship-Detector#SH1]]), the results are displayed in different colors and symbols:
 * ship passages: displayed in green 
 * weather events or others: displayed in blue as ambient
 * events that met the Close Passage Duration Threshold are shown as a circle.
