@@ -86,5 +86,5 @@ Based on the detector conditions being met, the results are displayed in differe
 * events that met the Close Passage Duration Threshold are shown as a circle.
 * events that met the Distant Passage Duration Threshold are shown as a cross.
 
-[![ship_window_small](https://user-images.githubusercontent.com/29802707/65914222-e8f47080-e385-11e9-94da-f495f9a7d6b3.png)](https://user-images.githubusercontent.com/29802707/65914222-e8f47080-e385-11e9-94da-f495f9a7d6b3.png)
-[![ambient_window_small](https://user-images.githubusercontent.com/29802707/65914235-ebef6100-e385-11e9-85d4-651a4896ee37.png)](https://user-images.githubusercontent.com/29802707/65914235-ebef6100-e385-11e9-85d4-651a4896ee37.png)
+[![ship_window_small](https://user-images.githubusercontent.com/29802707/65914222-e8f47080-e385-11e9-94da-f495f9a7d6b3.png)](https://user-images.githubusercontent.com/29802707/65914469-48eb1700-e386-11e9-94c8-353c6a3d1e88.PNG)
+[![ambient_window_small](https://user-images.githubusercontent.com/29802707/65914235-ebef6100-e385-11e9-85d4-651a4896ee37.png)](https://user-images.githubusercontent.com/29802707/65914426-3a9cfb00-e386-11e9-85c3-5c52c9a3f899.PNG)
