@@ -75,8 +75,7 @@ and it will display the _Ship Detector Motion Control_ Window, where settings ca
  
 ![motion_control](https://user-images.githubusercontent.com/29802707/65793085-e5f54800-e119-11e9-9df5-d33b97504d56.PNG)
 
-The _Ship Detector Motion Control_ Window contains all the adjustable parameters of the detector. You can load one of the existing settings file from **Load/Save Settings** pull-down menu, and select **Load Detector Settings File**.
-
-Select the **Refresh** button to plot the results of the detector from the current LTSA window.
+The _Ship Detector Motion Control_ Window contains all the adjustable parameters of the detector. You can load one of the existing settings file from **Load/Save Settings** pull-down menu, and select **Load Detector Settings File**. After, select the **Refresh** button to plot the results of the detector from the current LTSA window.
 
 [![Ship_detector_big](https://user-images.githubusercontent.com/29802707/65900436-dcaeea00-e36a-11e9-8d0a-ab04f868b729.png)](https://user-images.githubusercontent.com/29802707/65900436-dcaeea00-e36a-11e9-8d0a-ab04f868b729.png) 
+
