@@ -90,4 +90,8 @@ Based on the detector thresholds being triggered (see [[Detectors' Conditions|Sh
 [![ship_window_small](https://user-images.githubusercontent.com/29802707/65914222-e8f47080-e385-11e9-94da-f495f9a7d6b3.png)](https://user-images.githubusercontent.com/29802707/65914469-48eb1700-e386-11e9-94c8-353c6a3d1e88.PNG)
 [![ambient_window_small](https://user-images.githubusercontent.com/29802707/65914235-ebef6100-e385-11e9-85d4-651a4896ee37.png)](https://user-images.githubusercontent.com/29802707/65914426-3a9cfb00-e386-11e9-85c3-5c52c9a3f899.PNG)
 
-Once, you have found the best parameters for your data to detect ship passages, save the settings to a file in the _Ship Detector Motion Control_ Window, use **Load/Save Settings** pull-down menu, and select **Save Detector Settings File**.
+Once, you have found the best parameters for your data, save the settings to a file in the _Ship Detector Motion Control_ Window, use **Load/Save Settings** pull-down menu, and select **Save Detector Settings File**.
+
+<a name='SH2d'/>
+
+## Step 4: Batch Detector
