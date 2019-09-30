@@ -95,3 +95,6 @@ Once, you have found the best parameters for your data, save the settings to a f
 <a name='SH2d'/>
 
 ## Step 4: Batch Detector
+
+Run the detector in the entire LTSA file by selecting the **Batch run detector** from the **Ship-Detector** in the **Remoras pull-down menu.
+
