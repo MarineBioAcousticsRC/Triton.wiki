@@ -96,8 +96,11 @@ Once, you have found the best parameters for your data, save the settings to a f
 
 ## Step 4: Batch Detector
 
-Run the detector on the entire LTSA file by selecting the **Batch run detector** from the **Ship-Detector** in the **Remoras** pull-down menu.
+Run the detector on the entire LTSA file by selecting the **Batch run detector** from the **Ship-Detector** in the **Remoras** pull-down menu. It will display the _Ship Detector Batch_ Window, where you can load the settings file and verify all the parameters and modify them if needed before running the detector. A common parameter to modify in this window is the transfer function, which will probably vary from LTSA files.
 
 ![batch](https://user-images.githubusercontent.com/29802707/65918323-3d035300-e38e-11e9-8e9c-a0c6a070626b.PNG)
 
+Then, select **Run Detector** button, to start the detector. The processing time can vary according to the LTSA parameters, which can be from a couple of minutes to a maximum of 20 minutes.
+
+The detector stores a `.mat` file with start and end times of the detections and the labels, in addition to the settings, used to run the detector. It also creates a `.tlab` file, which contains the same information but in the format that Triton read detection labels file. 
 
