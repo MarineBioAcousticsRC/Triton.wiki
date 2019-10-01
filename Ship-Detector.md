@@ -22,7 +22,7 @@ Events are identified from Long-Term Spectral Averages (LTSA). LTSAs are average
 *  **Condition 2**: The event duration above the threshold in the three bands must be longer than a specified time, referred as Close Passage Duration Threshold. Additionally, the duration in the higher band must be smaller than the medium band, which allows discarding dolphin detections.
 Or, the event duration above the threshold in the lower and medium band must be longer than a specified time, referred to as Distant Passage Duration Threshold. Additionally, the duration in the medium band must be smaller than the lower band, which allows discarding sperm whale detections.
 
-* **Condition 3**: Ship passages are distinguished from weather events when received levels of the event in the lower band are above a specified percentage of the overall received levels in the window.
+* **Condition 3**: Ship passages are distinguished from weather events when averaged received levels of the event in the lower band is above a specified percentage of the background noise in the window.
 
 To ensure that events on the edges of the analysis window are detected, an overlapping sliding window is applied. Sliding time and length of the window can be defined by the user to improve the performance of the detector on different acoustic data sets. 
 
