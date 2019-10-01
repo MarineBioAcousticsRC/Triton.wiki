@@ -96,7 +96,11 @@ Once, you have found the best parameters for your data, save the settings to a f
 
 ## Step 4: Batch Detector
 
-Run the detector on the entire LTSA file by selecting the **Batch run detector** from the **Ship-Detector** in the **Remoras** pull-down menu. It will display the _Ship Detector Batch_ Window, where you can load the settings file and verify all the parameters and modify them if needed before running the detector. A common parameter to modify in this window is the transfer function, which may vary from one recording to another.
+Run the detector on the entire LTSA file by selecting the **Batch run detector** from the **Ship-Detector** in the **Remoras** pull-down menu. 
+
+![batch](https://user-images.githubusercontent.com/29802707/66008209-3f3adf80-e46a-11e9-8690-9ab520071b7f.png)
+
+It will display the _Ship Detector Batch_ Window, where you can load the settings file and verify all the parameters and modify them if needed before running the detector. A common parameter to modify in this window is the transfer function, which may vary from one recording to another.
 
 ![batch](https://user-images.githubusercontent.com/29802707/65918323-3d035300-e38e-11e9-8e9c-a0c6a070626b.PNG)
 
@@ -108,11 +112,20 @@ The detector stores the start and end times of the detections, the corresponding
 
 ## Step 5: Visualize Detections
 
+![visualize_pulldown_small](https://user-images.githubusercontent.com/29802707/66008366-def86d80-e46a-11e9-9ecd-375ecedcc4df.png)
+
+![visualize](https://user-images.githubusercontent.com/29802707/66008380-f46d9780-e46a-11e9-9831-4b2bdaf358d0.PNG)
 
 <a name='SH2f'/>
 
 ## Step 6: Evaluate and Modify Detection Labels
 
+![eval_pulldown](https://user-images.githubusercontent.com/29802707/66008283-83c67b00-e46a-11e9-8942-6e7642dd741b.png)
 
+![evaluate_starting](https://user-images.githubusercontent.com/29802707/66008321-bb352780-e46a-11e9-953f-9695135e6429.PNG)
+
+![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png)
+
+[![evaluate_plotted](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)
 
 ![modify_labels](https://user-images.githubusercontent.com/29802707/66008140-0995f680-e46a-11e9-91ff-ac0acd0b3173.gif)
