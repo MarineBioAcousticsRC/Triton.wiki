@@ -96,7 +96,7 @@ Once, you have found the best parameters for your data, save the settings to a f
 
 ## Step 4: Batch Detector
 
-Run the detector on the entire LTSA file by selecting the **Batch run detector** from the **Ship-Detector** in the **Remoras** pull-down menu. It will display the _Ship Detector Batch_ Window, where you can load the settings file and verify all the parameters and modify them if needed before running the detector. A common parameter to modify in this window is the transfer function, which will probably vary from LTSA files.
+Run the detector on the entire LTSA file by selecting the **Batch run detector** from the **Ship-Detector** in the **Remoras** pull-down menu. It will display the _Ship Detector Batch_ Window, where you can load the settings file and verify all the parameters and modify them if needed before running the detector. A common parameter to modify in this window is the transfer function, which may vary from one recording to another.
 
 ![batch](https://user-images.githubusercontent.com/29802707/65918323-3d035300-e38e-11e9-8e9c-a0c6a070626b.PNG)
 
