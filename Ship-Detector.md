@@ -102,5 +102,5 @@ Run the detector on the entire LTSA file by selecting the **Batch run detector**
 
 Then, select **Run Detector** button, to start the detector. The processing time can vary according to the LTSA parameters, which can be from a couple of minutes to a maximum of 20 minutes.
 
-The detector stores the start and end times of the detections and the corresponding labels in a `.mat` file in the specified output folder, in addition to the settings, used to run the detector. It also creates a `.tlab` file, which contains the same information but in the format that Triton reads detection labels file. 
+The detector stores the start and end times of the detections, the corresponding labels, and settings in a `.mat` file in the specified output folder. It also creates a `.tlab` file, which contains the same information but in the format that Triton reads detection labels file. 
 
