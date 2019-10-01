@@ -112,3 +112,7 @@ The detector stores the start and end times of the detections, the corresponding
 <a name='SH2f'/>
 
 ## Step 6: Evaluate and Modify Detection Labels
+
+
+
+![modify_labels](https://user-images.githubusercontent.com/29802707/66008140-0995f680-e46a-11e9-91ff-ac0acd0b3173.gif)
