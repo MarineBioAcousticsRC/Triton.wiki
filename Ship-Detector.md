@@ -125,7 +125,7 @@ It will display the _Visualize labels_ Window, where you can load a maximum of t
 
 ## Step 6: Evaluate and Modify Detection Labels
 
-The goal behind the use of the Evaluation Interface is to evaluate and modify the output from the [[Batch Detector|Ship-Detector#SH2d]]. Any false positive and false negative detections of ship passages can be easily corrected using this interface.
+The goal behind the use of the Evaluation Interface is to evaluate and modify the output from the [[Batch Detector|Ship-Detector#SH2d]]. Any false positive and false negative detections of ship passages can be easily corrected using this interface, where snippets of LTSA for each detection are displayed consecutively for easier evaluation.
 
 Launch the Evaluation Interface from the _Control_ Window, use **Remoras** pull-down menu, **Ship-detector**, and select **Evaluate detections**.
 
@@ -135,8 +135,17 @@ and it will display the Interface:
 
 ![evaluate_starting](https://user-images.githubusercontent.com/29802707/66008321-bb352780-e46a-11e9-953f-9695135e6429.PNG)
 
-After, you would load the detection `.mat` file and the `.ltsa` file selecting the two folders in the interface, ![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png)
+After, load the detection `.mat` file by selecting the detection folder in the interface, ![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png), and after the corresponding `.ltsa` file by selecting the ltsa folder.
+
+Press the green _Plot_ button to start evaluating the detections:
 
 [![evaluate_plotted](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)
 
+Detections labeled as ship passages are displayed with a green line on top of the plot, and red if labeled as ambient. Any modification done with the Evaluation Interface will update the corresponding `.mat` file and `.tlab` file. 
+
+The modification process of detection labels can be done by annotating the entire window once or by selecting detections using the buttons in the _Modify Label Detections_ section in the interface, as follows: 
+
 ![modify_labels](https://user-images.githubusercontent.com/29802707/66008140-0995f680-e46a-11e9-91ff-ac0acd0b3173.gif)
+
+The size of the window, frequency ranges and brightness can be adjusted. Also, you can use _Start Detection_ to jump to a desired detection.
+
