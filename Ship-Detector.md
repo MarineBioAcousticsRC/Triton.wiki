@@ -143,7 +143,7 @@ Press the green _Plot_ button to start evaluating the detections:
 
 Detections labeled as ship passages are displayed with a green line on top of the plot, and red if labeled as ambient. Any modification done with the Evaluation Interface will update the corresponding `.mat` file and `.tlab` file. 
 
-The modification process of detection labels can be done by annotating the entire window once or by selecting detections using the buttons in the _Modify Label Detections_ section in the interface, as follows: 
+The modification process can be done by annotating the entire window once or by selecting detections using the buttons in the _Modify Label Detections_ section in the interface, as follows: 
 
 ![modify_labels](https://user-images.githubusercontent.com/29802707/66008140-0995f680-e46a-11e9-91ff-ac0acd0b3173.gif)
 
