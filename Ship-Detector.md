@@ -135,7 +135,7 @@ and it will display the Interface:
 
 ![evaluate_starting](https://user-images.githubusercontent.com/29802707/66008321-bb352780-e46a-11e9-953f-9695135e6429.PNG)
 
-After, load the detection `.mat` file by selecting the detection folder in the interface, ![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png), and after the corresponding `.ltsa` file by selecting the ltsa folder.
+Load the detection `.mat` file by selecting the detection folder in the interface, ![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png), and after the corresponding `.ltsa` file by selecting the ltsa folder.
 
 Press the green _Plot_ button to start evaluating the detections:
 
