@@ -112,19 +112,30 @@ The detector stores the start and end times of the detections, the corresponding
 
 ## Step 5: Visualize Detections
 
+Visualize the detections in the Triton _Plot_ Window by loading the `.tlab` file from the _Control_ Window, use **Remoras** pull-down menu, and select **Visualize detections** & **Open LTSA File**.
+
 ![visualize_pulldown_small](https://user-images.githubusercontent.com/29802707/66008366-def86d80-e46a-11e9-9ecd-375ecedcc4df.png)
 
-![visualize](https://user-images.githubusercontent.com/29802707/66008380-f46d9780-e46a-11e9-9831-4b2bdaf358d0.PNG)
+It will display the _Visualize labels_ Window, where you can load a maximum of two `.tlab` files if you want to compare results. From the _Visualize labels_ Window you can control to move forward or backward on the LTSA plot and the labels display. Labels from the first file are displayed in white and the second file in red.
+
+![visualize](https://user-images.githubusercontent.com/29802707/66008418-1ff08200-e46b-11e9-9259-6f9355896788.PNG)
+
 
 <a name='SH2f'/>
 
 ## Step 6: Evaluate and Modify Detection Labels
 
+The goal behind the use of the Evaluation Interface is to evaluate and modify the output from the [[Batch Detector|Ship-Detector#SH2d]]. Any false positive and false negative detections of ship passages can be easily corrected using this interface.
+
+Launch the Evaluation Interface from the _Control_ Window, use **Remoras** pull-down menu, **Ship-detector**, and select **Evaluate detections**.
+
 ![eval_pulldown](https://user-images.githubusercontent.com/29802707/66008283-83c67b00-e46a-11e9-8942-6e7642dd741b.png)
+
+and it will display the Interface:
 
 ![evaluate_starting](https://user-images.githubusercontent.com/29802707/66008321-bb352780-e46a-11e9-953f-9695135e6429.PNG)
 
-![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png)
+After, you would load the detection `.mat` file and the `.ltsa` file selecting the two folders in the interface, ![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png)
 
 [![evaluate_plotted](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)
 
