@@ -19,8 +19,8 @@ Events are identified from Long-Term Spectral Averages (LTSA). LTSAs are average
 
 * **Condition 1**: Amplitude is above a time-dependent amplitude threshold (![thr_line](https://user-images.githubusercontent.com/29802707/65713600-60589600-e04e-11e9-88b1-dc860999b784.png)). The threshold is computed using a histogram method of the averaged PSD, where the histogram is divided into two equal regions, and the mode of each region is taken as the lower and upper levels. The time-dependent threshold is calculated as the mean of the lower- and upper-levels. 
 
-*  **Condition 2**: The event duration above the threshold in the three bands must be longer than a specified time, referred as Close Passage Duration Threshold. Additionally, the duration in the higher band must be smaller than the medium band, which allows discarding dolphin detections.
-Or, the event duration above the threshold in the lower and medium band must be longer than a specified time, referred to as Distant Passage Duration Threshold. Additionally, the duration in the medium band must be smaller than the lower band, which allows discarding sperm whale detections.
+*  **Condition 2**: The event duration above the threshold in the three bands must be longer than a specified time, referred to as Close Passage Duration Threshold. Additionally, the duration in the higher band must be shorter than the medium band, which allows discarding dolphin detections.
+Or, the event duration above the threshold in the lower and medium band must be longer than a specified time, referred to as Distant Passage Duration Threshold. Additionally, the duration in the medium band must be shorter than the lower band, which allows discarding sperm whale detections.
 
 * **Condition 3**: Ship passages are distinguished from weather events when averaged received levels of the event in the lower band is above a specified percentage of the background noise in the window.
 
@@ -36,7 +36,7 @@ To ensure that events on the edges of the analysis window are detected, an overl
 
 ### Step 1: Add Ship Detector Remora to Triton
 
-Learn how to download or clone Triton repository with the Ship Detector Remora repository at [[quick setup section|Quick-Setup#S1]] and how to [[add the Remora to Triton|Quick-Setup#step-4-add-remoras]].
+Learn how to download or clone the Triton repository with the Ship Detector Remora repository in the [[quick setup section|Quick-Setup#S1]] and how to [[add the Remora to Triton|Quick-Setup#step-4-add-remoras]].
 
 <a name='SH2b'/>
 
@@ -46,34 +46,34 @@ In the _Control_ Window, use **Tools** pull-down menu, and select **Make LTSA fr
 
 ![make_ltsa_small](https://user-images.githubusercontent.com/29802707/65742336-90cb1f00-e0a4-11e9-8b76-9392921794bc.png)
 
-First, will prompt you to select file type: use `1` for WAV files or `2` for XWAV files and specify folder containing audio files. After, will prompt you to set the LTSA parameters:
+First, it will prompt you to select file type: use `1` for WAV files or `2` for XWAV files and specify folder containing audio files. After, it will prompt you to set the LTSA parameters:
 
 * **Time Average**: length of time for each spectral average 
 * **Frequency Bin Size** for LTSA (Hz) 
 
-These parameters are data sample rate dependent, so setup with caution. The default parameters for broad-band HARP data sampled at 200 kHz are usually 5s averages and 200 Hz frequency bins. For lower sample rate such as Soundtrap data (i.e., 48 kHz or 96 kHz) are usually 5s averages and 48 Hz frequency bins.
+Since these parameters are data sample rate dependent, setup with caution. The default parameters for broad-band HARP data sampled at 200 kHz are usually 5s averages and 200 Hz frequency bins. For lower sample rate such as Soundtrap data (i.e., 48 kHz or 96 kHz), the default parameters are usually 5s averages and 48 Hz frequency bins.
 
-After, select folder to save LTSA recommended choosing the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files.
+After, select the folder to save the LTSA. It is recommended to choose the same folder as the audio files so that the LTSA can provide a link and index to these fine-scale data files.
 
-:exclamation: The amount of time required to create the LTSA is over several hours, so recommended to run overnight, or time to go and enjoy a :coffee:.
+:exclamation: The amount of time required to create the LTSA is over several hours, so it is recommended to run overnight, or take time to enjoy a :coffee:.
 
 <a name='SH2c'/>
 
 ## Step 3: Interactive Detector
 
-The goal behind the use of the Interactive Detector is to test different settings to improve the performance of the detector, which will be used by the [[Batch Detector|Ship-Detector#SH2d]].
+The goal behind the Interactive Detector is to test different settings used by the [[Batch Detector|Ship-Detector#SH2d]] to improve the performance of the detector.
 
 First, load the LTSA file (`.ltsa`) from the _Control_ Window, use **File** pull-down menu, and select **Open LTSA File**.
 
 ![open_ltsa](https://user-images.githubusercontent.com/29802707/65791899-7ed69400-e117-11e9-8256-88674b5b41da.png)
 
-Adjust the brightness and contrast of the LTSA plot from the _Control_ Window (i.e., usually are set to 40 dB brightness and 100% dB contrast)
+Adjust the brightness and contrast of the LTSA plot from the _Control_ Window which are usually set to 40 dB brightness and 100% dB contrast.
 
-After the LTSA file (`.ltsa`) is loaded in Triton _Plot_ Window, launch the Interactive Detector from the _Control_ Window, use **Remoras** pull-down menu, and select **Interactive detector (LTSA)**.
+After the LTSA file (`.ltsa`) is loaded in the Triton _Plot_ Window, launch the Interactive Detector from the _Control_ Window by using **Remoras** pull-down menu and selecting **Interactive detector (LTSA)**.
 
 ![interactive_pulldown](https://user-images.githubusercontent.com/29802707/65792128-f3a9ce00-e117-11e9-9ef5-cb2be34df9aa.png)
 
-and it will display the _Ship Detector Motion Control_ Window, where settings can be loaded from existing files, modified and/or saved.
+It will display the _Ship Detector Motion Control_ Window where settings can be loaded from existing files, modified and/or saved.
  
 ![motion_control](https://user-images.githubusercontent.com/29802707/65793085-e5f54800-e119-11e9-9df5-d33b97504d56.PNG)
 
@@ -82,15 +82,15 @@ The _Ship Detector Motion Control_ Window contains all the adjustable parameters
 [![Ship_detector_big](https://user-images.githubusercontent.com/29802707/65900436-dcaeea00-e36a-11e9-8d0a-ab04f868b729.png)](https://user-images.githubusercontent.com/29802707/65900436-dcaeea00-e36a-11e9-8d0a-ab04f868b729.png) 
 
 Based on the detector thresholds being triggered (see [[Detectors' Conditions|Ship-Detector#SH1]]), the results are displayed in different colors and symbols:
-* ship passages: displayed in green 
-* weather events or others: displayed in blue as ambient
-* events that triggered the Close Passage Duration Threshold are shown as a circle.
-* events that triggered the Distant Passage Duration Threshold are shown as a cross.
+* Ship passages are shown in green. 
+* Weather events or others are shown blue as ambient.
+* Events that triggered the Close Passage Duration Threshold are shown as a circle.
+* Events that triggered the Distant Passage Duration Threshold are shown as a cross.
 
 [![ship_window_small](https://user-images.githubusercontent.com/29802707/65914222-e8f47080-e385-11e9-94da-f495f9a7d6b3.png)](https://user-images.githubusercontent.com/29802707/65914469-48eb1700-e386-11e9-94c8-353c6a3d1e88.PNG)
 [![ambient_window_small](https://user-images.githubusercontent.com/29802707/65914235-ebef6100-e385-11e9-85d4-651a4896ee37.png)](https://user-images.githubusercontent.com/29802707/65914426-3a9cfb00-e386-11e9-85c3-5c52c9a3f899.PNG)
 
-Once, you have found the best parameters for your data, save the settings to a file in the _Ship Detector Motion Control_ Window, use **Load/Save Settings** pull-down menu, and select **Save Detector Settings File**.
+Once you have found the best parameters for your data, save the settings to a file in the _Ship Detector Motion Control_ Window, use the **Load/Save Settings** pull-down menu, and select **Save Detector Settings File**.
 
 <a name='SH2d'/>
 
@@ -100,11 +100,11 @@ Run the detector on the entire LTSA file by selecting the **Batch run detector**
 
 ![batch](https://user-images.githubusercontent.com/29802707/66008209-3f3adf80-e46a-11e9-8690-9ab520071b7f.png)
 
-It will display the _Ship Detector Batch_ Window, where you can load the settings file and verify all the parameters and modify them if needed before running the detector. A common parameter to modify in this window is the transfer function, which may vary from one recording to another.
+It will display the _Ship Detector Batch_ Window where you can load the settings file, verify all the parameters, and modify them if needed before running the detector. A common parameter to modify in this window is the transfer function, which may vary from one recording to another.
 
 ![batch](https://user-images.githubusercontent.com/29802707/65918323-3d035300-e38e-11e9-8e9c-a0c6a070626b.PNG)
 
-Then, select **Run Detector** button, to start the detector. The processing time can vary according to the LTSA parameters, which can be from a couple of minutes to a maximum of 20 minutes.
+Then, click the **Run Detector** button to start the detector. The processing time will vary based on the LTSA parameters, from a couple of minutes to a maximum of 20 minutes.
 
 The detector stores the start and end times of the detections, the corresponding labels, and settings in a `.mat` file in the specified output folder. It also creates a `.tlab` file, which contains the same information but in the format that Triton reads detection labels file. 
 
@@ -116,7 +116,7 @@ Visualize the detections in the Triton _Plot_ Window by loading the `.tlab` file
 
 ![visualize_pulldown_small](https://user-images.githubusercontent.com/29802707/66008366-def86d80-e46a-11e9-9ecd-375ecedcc4df.png)
 
-It will display the _Visualize labels_ Window, where you can load a maximum of two `.tlab` files if you want to compare results. From the _Visualize labels_ Window you can control to move forward or backward on the LTSA plot and the labels display. Labels from the first file are displayed in white and the second file in red.
+It will display the _Visualize labels_ Window, where you can load a maximum of two `.tlab` files if you want to compare results. From the _Visualize labels_ Window, you can control the movement of the LTSA plot forwards or backward, and the display of the detections. Labels from the first file are displayed in white and the second file in red.
 
 ![visualize](https://user-images.githubusercontent.com/29802707/66008418-1ff08200-e46b-11e9-9259-6f9355896788.PNG)
 
@@ -125,17 +125,17 @@ It will display the _Visualize labels_ Window, where you can load a maximum of t
 
 ## Step 6: Evaluate and Modify Detection Labels
 
-The goal behind the use of the Evaluation Interface is to evaluate and modify the output from the [[Batch Detector|Ship-Detector#SH2d]]. Any false positive and false negative detections of ship passages can be easily corrected using this interface, where snippets of LTSA for each detection are displayed consecutively for easier evaluation.
+The goal behind the use of the Evaluation Interface is to evaluate and modify the output from the [[Batch Detector|Ship-Detector#SH2d]]. Any false positive and false negative detections of ship passages can be easily corrected using this interface where snippets of the LTSAs for each detection are displayed consecutively for easier evaluation.
 
-Launch the Evaluation Interface from the _Control_ Window, use **Remoras** pull-down menu, **Ship-detector**, and select **Evaluate detections**.
+Launch the Evaluation Interface from the _Control_ Window by using the **Remoras** pull-down menu, **Ship-detector**, and selecting **Evaluate detections**.
 
 ![eval_pulldown](https://user-images.githubusercontent.com/29802707/66008283-83c67b00-e46a-11e9-8942-6e7642dd741b.png)
 
-and it will display the Interface:
+The following interface will be displayed:
 
 ![evaluate_starting](https://user-images.githubusercontent.com/29802707/66008321-bb352780-e46a-11e9-953f-9695135e6429.PNG)
 
-Load the detection `.mat` file by selecting the detection folder in the interface, ![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png), and after the corresponding `.ltsa` file by selecting the ltsa folder.
+Load the detection `.mat` file by selecting the detection folder in the interface, ![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png), followed by the corresponding `.ltsa` file by selecting the ltsa folder.
 
 Press the green _Plot_ button to start evaluating the detections:
 
@@ -147,5 +147,5 @@ The modification process can be done by annotating the entire window once or by 
 
 ![modify_labels](https://user-images.githubusercontent.com/29802707/66008140-0995f680-e46a-11e9-91ff-ac0acd0b3173.gif)
 
-The size of the window, frequency ranges and brightness can be adjusted. Also, you can use _Start Detection_ to jump to a desired detection.
+The size of the window, frequency ranges and brightness can be adjusted. Also, you can use _Start Detection_ to jump to the desired detection.
 
