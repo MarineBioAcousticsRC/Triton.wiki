@@ -125,7 +125,7 @@ If you have other detection files, such as manual detection files that you want 
 * Text file from Raven software.
 * Text file with three columns: real start time (serial date number), real end time (serial date number), labels. 
 
-Example text in `.txt` file
+Example text in `.txt` file:
 ```
 737301.257199074 737301.262376993 ship  
 737301.285584111 737301.286192383 ambient
