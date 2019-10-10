@@ -120,6 +120,20 @@ It will display the _Visualize labels_ Window, where you can load a maximum of t
 
 ![visualize](https://user-images.githubusercontent.com/29802707/66008418-1ff08200-e46b-11e9-9259-6f9355896788.PNG)
 
+If you have other detection files, such as manual detection files that you want to compare with the ship detector results. You can create a `.tlab` file by selecting **Visualize detections** & **Create labels from text file**. 
+`.txt` files format accepted:
+* Text file from Raven software.
+* Text file with three columns: real start time (serial date number), real end time (serial date number), labels. 
+
+Example text in `.txt` file
+```
+737301.257199074 737301.262376993 ship  
+737301.285584111 737301.286192383 ambient
+737301.309148587 737301.312769330 ship
+737301.330624409 737301.332742718 ship
+```
+
+
 
 <a name='SH2f'/>
 
