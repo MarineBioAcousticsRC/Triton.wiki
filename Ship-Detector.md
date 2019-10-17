@@ -102,7 +102,7 @@ Run the detector on the entire LTSA file by selecting the **Batch run detector**
 
 It will display the _Ship Detector Batch_ Window where you can load the settings file, verify all the parameters, and modify them if needed before running the detector. A common parameter to modify in this window is the transfer function, which may vary from one recording to another.
 
-![batch](https://user-images.githubusercontent.com/29802707/65918323-3d035300-e38e-11e9-8e9c-a0c6a070626b.PNG)
+![batch](https://user-images.githubusercontent.com/29802707/67038101-a3e57380-f0d3-11e9-8f0f-79526018f7b9.PNG)
 
 Then, click the **Run Detector** button to start the detector. The processing time will vary based on the LTSA parameters, from a couple of minutes to a maximum of 20 minutes.
 
