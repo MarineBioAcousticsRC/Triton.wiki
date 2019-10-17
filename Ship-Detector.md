@@ -125,6 +125,28 @@ If you have other detection files, such as manual detection files that you want 
 * Text file from Raven software.
 * Text file with three columns: real start time (serial date number), real end time (serial date number), labels. 
 
+### Raven selection table format
+Raven selection table is expected to have 13 columns. The first 7 columns are Raven’s default measurements, the next 4 columns are additional Raven measurements, and the last 2 columns are Annotation columns. 
+Columns can be labeled anything, for this build, the column header names are:
+
+```
+Selection View Channel BeginTimes EndTimes LowFreqHz HighFreqHz BeginDate BeginClockTime EndClockTime DeltaTimes Behavior Notes
+```
+However, only column 8-10 and 12 are read to create the `.tlab`, which corresponds to the column header names: `BeginDate`, `BeginClockTime`, `EndClockTime`, and `Behavior`.
+
+Begin Date must be of the format `mm/dd/yyyy`. Raven’s default is `yyyy/mm/dd` so make sure you convert to the `mm/dd/yyyy` format. The clock times can be in the format `hh:mm:ss.ssss` or `h:mm:ss.ssss`. An example of this is shown below:
+
+```
+Begin Date	Begin Clock Time	End Clock Time
+10/04/2019	9:30:00.5123	        10:00:30.1234
+```
+
+:warning:: If selection tables were opened with Excel at any point in time you may run into formatting issues. Please make sure that your Begin Date column is of the `mm/dd/yyyy` format and that your times have the decimal seconds (tends to be dropped in Excel). Your selection table must encompass the same time period as your `.ltsa` file. If you have multiple selection tables within the LTSA timespan, you will need to concatenate your Raven selection tables (making sure to only have the header on the first line).
+
+### Three column text file
+
+If you do not have a Raven selection table as input, or would like to bypass the formatting issues, you can simply use a three column text file as input (without headers), with start time (in serial date number), end time (in serial date number), and notes.
+
 Example text in `.txt` file:
 ```
 737301.257199074 737301.262376993 ship  
@@ -132,7 +154,6 @@ Example text in `.txt` file:
 737301.309148587 737301.312769330 ship
 737301.330624409 737301.332742718 ship
 ```
-
 
 
 <a name='SH2f'/>
