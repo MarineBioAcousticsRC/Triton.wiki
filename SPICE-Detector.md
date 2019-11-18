@@ -99,24 +99,38 @@ stored as number of seconds elapsed since the file start time.
 Variables saved in the Matlab files include:
 
 `clickTimes` = Detection times
+
 `f` = Frequency vector associated with spectra
+
 `hdr` = Header info from audio file
+
 `noiseTimes` = Times of noise snippets (if saveNoise = TRUE)
+
 `p` = Detection parameters
+
 `ppSignal` = Peak to peak amplitudes of detections
+
 `snr` = SNR of detections
+
 `specClickTf` = Detection spectra
+
 `specNoiseTf` = Noise spectra
+
 `yFiltBuff` = Detection waveforms
+
 `yNFilt` = Noise waveforms (if saveNoise = TRUE)
 
 
 If `saveForTPWS = FALSE` the following additional variables are saved:
 
 `durClick` = Detection duration.
+
 `deltaEnv` = Detection envelope energy distribution.
+
 `bw3db` = Detection 3dB bandwidth.
+
 `yFilt` = Unbuffered version of detection waveform.
+
 `peakFr` = Detection peak frequency.
 
 #### Command Line Option:
