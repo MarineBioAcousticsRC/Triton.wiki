@@ -175,30 +175,30 @@ recovering the individual detections associated with the composite cluster).
 
 `thisType` = A structure containing features and metadata describing the cluster. Fields include: 
 
-       `tIntMat` = Time of each bin in cluster.
+`tIntMat` = Time of each bin in cluster.
        
-       `clickTimes` = Times of all individual detections contributing to the cluster. 
+`clickTimes` = Times of all individual detections contributing to the cluster. 
        
-       `fileNumExpand` = Time of each bin in cluster.
+`fileNumExpand` = Time of each bin in cluster.
        
-	   `Tfinal{1}` = Mean spectrum of cluster.
+`Tfinal{1}` = Mean spectrum of cluster.
 	   
-	   `Tfinal{2}` = Mean ICI distribution of cluster.
+`Tfinal{2}` = Mean ICI distribution of cluster.
 	   
-	   `Tfinal{3}` = 1st diff mean spectrum.
+`Tfinal{3}` = 1st diff mean spectrum.
 	   
-	   `Tfinal{4}` = Modal ICI values of all bins in cluster.
+`Tfinal{4}` = Modal ICI values of all bins in cluster.
 	   
-	   `Tfinal{5}` = Mean spectra for each bin in cluster.
+`Tfinal{5}` = Mean spectra for each bin in cluster.
 	   
-	   `Tfinal{6}` = Index of bin file that each bin came from (relative to inFileList).
+`Tfinal{6}` = Index of bin file that each bin came from (relative to inFileList).
 	   
-	   `Tfinal{7}` = Time of each bin in cluster.
+`Tfinal{7}` = Time of each bin in cluster.
 	   
-	   `Tfinal{8}` = Primary index of bins in this cluster relative to the input set.
+`Tfinal{8}` = Primary index of bins in this cluster relative to the input set.
 	   
-	   `Tfinal{9}` = Subindex of bins in this cluster (useful for cases where multiple mean
-	   spectra per bin were found.
+`Tfinal{9}` = Subindex of bins in this cluster (useful for cases where multiple 
+mean spectra per bin were found.
 
     
 #### Command Line
@@ -215,10 +215,10 @@ where
 
 `ccOutput` = A structure with the variables listed above as well as
 
-	`outputDataFile` = Name and path of saved data file.
+`outputDataFile` = Name and path of saved data file.
 	
- 	`partitions` = A cell array that contains bin indices for each partition iteration, if multiple
- 	iterations were run.
+`partitions` = A cell array that contains bin indices for each partition iteration, if multiple
+iterations were run.
 
 
 <a name='CT2d'/>
