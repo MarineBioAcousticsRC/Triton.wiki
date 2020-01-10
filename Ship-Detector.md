@@ -173,13 +173,13 @@ Launch the Evaluation Interface from the _Control_ Window by using the **Remoras
 
 The following interface will be displayed:
 
-![evaluate_starting](https://user-images.githubusercontent.com/29802707/66008321-bb352780-e46a-11e9-953f-9695135e6429.PNG)
+[![Evaluate_start](https://user-images.githubusercontent.com/29802707/72180589-5445d980-339c-11ea-9797-0717d8ba881c.PNG)](https://user-images.githubusercontent.com/29802707/72180589-5445d980-339c-11ea-9797-0717d8ba881c.PNG)
 
 Load the detection `.mat` file by selecting the detection folder in the interface, ![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png), followed by the corresponding `.ltsa` file by selecting the ltsa folder.
 
 Press the green _Plot_ button to start to visualize the detections:
 
-[![evaluate_plotted](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)
+[![Evaluate_plotted](https://user-images.githubusercontent.com/29802707/72180588-5445d980-339c-11ea-84b6-23789e0fc5a8.PNG)](https://user-images.githubusercontent.com/29802707/72180588-5445d980-339c-11ea-84b6-23789e0fc5a8.PNG)
 
 Detections labeled as ship passages are displayed with a green line on top of the plot, and red if labeled as ambient.
 
@@ -193,8 +193,10 @@ Any modification done with the Evaluation Interface will update the correspondin
 
 The modification process can be done by annotating the entire window once or by selecting detections using the buttons in the _Modify Label Detections_ section in the interface, as follows: 
 
-![modify_labels](https://user-images.githubusercontent.com/29802707/66008140-0995f680-e46a-11e9-91ff-ac0acd0b3173.gif)
+[![modify_labels](https://user-images.githubusercontent.com/29802707/66008140-0995f680-e46a-11e9-91ff-ac0acd0b3173.gif)](https://user-images.githubusercontent.com/29802707/66008140-0995f680-e46a-11e9-91ff-ac0acd0b3173.gif)
 
 <a name='Eval'/>
 
 ### Performance Evaluation of Ship Detector
+
+[![evaluate_detections](https://user-images.githubusercontent.com/29802707/72180594-57d96080-339c-11ea-8e1b-d66b85a68f30.gif)](https://user-images.githubusercontent.com/29802707/72180594-57d96080-339c-11ea-8e1b-d66b85a68f30.gif)
