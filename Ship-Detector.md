@@ -10,6 +10,8 @@ The Ship Detector Remora is a repository with user-friendly interfaces to detect
    * <a href="#SH2d">**Step 4: Batch Detector**</a>
    * <a href="#SH2e">**Step 5: Visualize Detections**</a>
    * <a href="#SH2f">**Step 6: Evaluate and Modify Detector Labels**</a>
+      * <a href="#Modify">**Modify Detector Labels**</a>
+      * <a href="#Eval">**Performance Evaluation of Ship Detector**</a>
 
 <a name='SH1'/>
 
@@ -161,7 +163,7 @@ Example text in `.txt` file:
 ## Step 6: Evaluate and Modify Detector Labels
 
 1. <a href="#Modify">**Modify Detector Labels**</a>
-1. <a href="#Eval">**Evaluate Detector's Performance**</a>
+1. <a href="#Eval">**Performance Evaluation of Ship Detector**</a>
 
 The goal behind the use of the Evaluation Interface is to evaluate and/or modify the output from the [[Batch Detector|Ship-Detector#SH2d]]. The user can evaluate random subsamples of detections, or correct false detections of ship passages using this interface, where snippets of LTSAs for each detection are displayed consecutively for easier evaluation.
 
@@ -195,4 +197,4 @@ The modification process can be done by annotating the entire window once or by 
 
 <a name='Eval'/>
 
-### Evaluate Detector's Performance
+### Performance Evaluation of Ship Detector
