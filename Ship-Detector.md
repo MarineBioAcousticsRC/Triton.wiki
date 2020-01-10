@@ -199,4 +199,35 @@ The modification process can be done by annotating the entire window once or by 
 
 ### Performance Evaluation of Ship Detector
 
+Evaluate a subsample of detections by selecting the _Evaluate Random Subsamples_ button in the interface, and specify the number of subsamples you want to evaluate, as follows:
 [![evaluate_detections](https://user-images.githubusercontent.com/29802707/72180594-57d96080-339c-11ea-8e1b-d66b85a68f30.gif)](https://user-images.githubusercontent.com/29802707/72180594-57d96080-339c-11ea-8e1b-d66b85a68f30.gif)
+
+In this example, the user evaluates 20 subsamples from a total of 121 detections. Use the _Modify Label Detections_ section in the interface to modify the false detection to the correct label. All modifications are evaluated and stored in a '.csv' file to compute the performance metrics of the detector. The performance metrics are true positives, false positives, true negatives, false negatives, precision, and recall.
+
+The '.csv' file is stored in the same folder as the loaded '.mat' detection file and it is named according to the number of subsamples selected. In this case, the '.csv' file is named 'Eval_20_Ship_detections_GofMX_GC05_disk09_5s_100Hz.csv'.
+ 
+Example text in `.csv` file:
+```
+ISOStartTime	ISOEndTime	StartTime	EndTime	DetectorLabels	Detector	UserEval	TP	FP	FN	TN	Precision	Recall	Comments
+2012-07-22T07:33:40.000Z	2012-07-22T08:19:05.000Z	41112.31505	41112.34659	ambient	0	0	0	0	0	1	0.857142857	1	Caveat! False Negative does not include the missed detections by the thresholds of the detector. Mannually review the missed detections using the Visualize Detections interface and add them to the total number of False Negative
+2012-07-23T08:58:05.000Z	2012-07-23T09:22:25.000Z	41113.37367	41113.39057	ship	1	1	1	0	0	0	NaN	NaN	
+2012-07-24T00:43:05.000Z	2012-07-24T01:22:45.000Z	41114.02992	41114.05747	ship	1	1	1	0	0	0	NaN	NaN	
+2012-07-24T08:24:25.000Z	2012-07-24T09:46:10.000Z	41114.35029	41114.40706	ambient	0	0	0	0	0	1	NaN	NaN	
+2012-07-27T09:24:15.000Z	2012-07-27T10:05:15.000Z	41117.39184	41117.42031	ship	1	1	1	0	0	0	NaN	NaN	
+2012-07-27T18:33:50.000Z	2012-07-27T19:01:30.000Z	41117.7735	41117.79271	ambient	0	0	0	0	0	1	NaN	NaN	
+2012-07-28T12:47:00.000Z	2012-07-28T13:19:35.000Z	41118.53264	41118.55527	ship	1	1	1	0	0	0	NaN	NaN	
+2012-07-28T18:47:20.000Z	2012-07-28T19:10:15.000Z	41118.78287	41118.79878	ship	1	1	1	0	0	0	NaN	NaN	
+2012-07-30T13:06:10.000Z	2012-07-30T13:39:50.000Z	41120.54595	41120.56933	ship	1	0	0	1	0	0	NaN	NaN	
+2012-08-01T22:02:20.000Z	2012-08-01T22:35:50.000Z	41122.91829	41122.94155	ship	1	1	1	0	0	0	NaN	NaN	
+2012-08-02T12:58:25.000Z	2012-08-02T13:27:00.000Z	41123.54057	41123.56042	ship	1	1	1	0	0	0	NaN	NaN	
+2012-08-02T19:43:10.000Z	2012-08-02T20:25:30.000Z	41123.82164	41123.85104	ship	1	1	1	0	0	0	NaN	NaN	
+2012-08-02T23:31:10.000Z	2012-08-03T00:44:10.000Z	41123.97998	41124.03067	ship	1	1	1	0	0	0	NaN	NaN	
+2012-08-03T05:57:15.000Z	2012-08-03T06:37:25.000Z	41124.24809	41124.27598	ambient	0	0	0	0	0	1	NaN	NaN	
+2012-08-03T20:58:35.000Z	2012-08-03T22:45:15.000Z	41124.87402	41124.94809	ship	1	1	1	0	0	0	NaN	NaN	
+2012-08-05T13:54:15.000Z	2012-08-05T14:17:15.000Z	41126.57934	41126.59531	ship	1	1	1	0	0	0	NaN	NaN	
+2012-08-05T16:44:20.000Z	2012-08-05T18:19:05.000Z	41126.69745	41126.76325	ambient	0	0	0	0	0	1	NaN	NaN	
+2012-08-07T04:50:35.000Z	2012-08-07T05:21:30.000Z	41128.20179	41128.22326	ship	1	1	1	0	0	0	NaN	NaN	
+2012-08-08T02:16:20.000Z	2012-08-08T02:50:15.000Z	41129.09468	41129.11823	ship	1	0	0	1	0	0	NaN	NaN	
+2012-08-08T13:27:30.000Z	2012-08-08T14:34:40.000Z	41129.56076	41129.60741	ambient	0	0	0	0	0	1	NaN	NaN	
+
+```
