@@ -9,7 +9,7 @@ The Ship Detector Remora is a repository with user-friendly interfaces to detect
    * <a href="#SH2c">**Step 3: Interactive Detector**</a>
    * <a href="#SH2d">**Step 4: Batch Detector**</a>
    * <a href="#SH2e">**Step 5: Visualize Detections**</a>
-   * <a href="#SH2f">**Step 6: Evaluate and Modify Detection Labels**</a>
+   * <a href="#SH2f">**Step 6: Evaluate and Modify Detector Labels**</a>
 
 <a name='SH1'/>
 
@@ -158,9 +158,12 @@ Example text in `.txt` file:
 
 <a name='SH2f'/>
 
-## Step 6: Evaluate and Modify Detection Labels
+## Step 6: Evaluate and Modify Detector Labels
 
-The goal behind the use of the Evaluation Interface is to evaluate and modify the output from the [[Batch Detector|Ship-Detector#SH2d]]. Any false positive and false negative detections of ship passages can be easily corrected using this interface where snippets of the LTSAs for each detection are displayed consecutively for easier evaluation.
+1. <a href="#Modify">**Modify Detector Labels**</a>
+1. <a href="#Eval">**Evaluate Detector's Performance**</a>
+
+The goal behind the use of the Evaluation Interface is to evaluate and/or modify the output from the [[Batch Detector|Ship-Detector#SH2d]]. The user can evaluate random subsamples of detections, or correct false detections of ship passages using this interface, where snippets of LTSAs for each detection are displayed consecutively for easier evaluation.
 
 Launch the Evaluation Interface from the _Control_ Window by using the **Remoras** pull-down menu, **Ship-detector**, and selecting **Evaluate detections**.
 
@@ -172,15 +175,24 @@ The following interface will be displayed:
 
 Load the detection `.mat` file by selecting the detection folder in the interface, ![D_L_small](https://user-images.githubusercontent.com/29802707/66008250-6a253380-e46a-11e9-8ecf-a5086ede3916.png), followed by the corresponding `.ltsa` file by selecting the ltsa folder.
 
-Press the green _Plot_ button to start evaluating the detections:
+Press the green _Plot_ button to start to visualize the detections:
 
 [![evaluate_plotted](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)](https://user-images.githubusercontent.com/29802707/66008297-93de5a80-e46a-11e9-8c86-df81052fed6d.PNG)
 
-Detections labeled as ship passages are displayed with a green line on top of the plot, and red if labeled as ambient. Any modification done with the Evaluation Interface will update the corresponding `.mat` file and `.tlab` file. 
+Detections labeled as ship passages are displayed with a green line on top of the plot, and red if labeled as ambient.
+
+The size of the window, frequency ranges and brightness can be adjusted. Also, you can use _Start Detection_ to jump to the desired detection.
+ 
+<a name='Modify'/>
+
+### Modify Detector Labels
+
+Any modification done with the Evaluation Interface will update the corresponding `.mat` file and `.tlab` file. If the user had specified in the settings file to store detections to a '.csv' file, this file will be updated as well.  
 
 The modification process can be done by annotating the entire window once or by selecting detections using the buttons in the _Modify Label Detections_ section in the interface, as follows: 
 
 ![modify_labels](https://user-images.githubusercontent.com/29802707/66008140-0995f680-e46a-11e9-91ff-ac0acd0b3173.gif)
 
-The size of the window, frequency ranges and brightness can be adjusted. Also, you can use _Start Detection_ to jump to the desired detection.
+<a name='Eval'/>
 
+### Evaluate Detector's Performance
