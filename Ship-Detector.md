@@ -149,14 +149,17 @@ Begin Date	Begin Clock Time	End Clock Time
 
 If you do not have a Raven selection table as input, or would like to bypass the formatting issues, you can simply use a three column text file as input (without headers), with start time (in serial date number), end time (in serial date number), and notes.
 
-Example text in `.txt` file:
-```
+<details>
+
+_<summary>Click here to see example text in '.txt' file</summary>_
+
+```Csv
 737301.257199074 737301.262376993 ship  
 737301.285584111 737301.286192383 ambient
 737301.309148587 737301.312769330 ship
 737301.330624409 737301.332742718 ship
 ```
-
+</details>
 
 <a name='SH2f'/>
 
@@ -205,32 +208,6 @@ Evaluate a subsample of detections by selecting the _Evaluate Random Subsamples_
 In this example, the user evaluates 20 subsamples from a total of 121 detections. Use the _Modify Label Detections_ section in the interface to modify the false detection to the correct label. All modifications are evaluated and stored in a '.csv' file to compute the performance metrics of the detector. The performance metrics are true positives, false positives, true negatives, false negatives, precision, and recall.
 
 The '.csv' file is stored in the same folder as the loaded '.mat' detection file and it is named according to the number of subsamples selected. In this case, the '.csv' file is named 'Eval_20_Ship_detections_GofMX_GC05_disk09_5s_100Hz.csv'.
- 
-Example text in `.csv` file:
-```
-ISOStartTime	ISOEndTime	StartTime	EndTime	DetectorLabels	Detector	UserEval	TP	FP	FN	TN	Precision	Recall	Comments
-2012-07-22T07:33:40.000Z	2012-07-22T08:19:05.000Z	41112.31505	41112.34659	ambient	0	0	0	0	0	1	0.857142857	1	Caveat! False Negative does not include the missed detections by the thresholds of the detector. Mannually review the missed detections using the Visualize Detections interface and add them to the total number of False Negative
-2012-07-23T08:58:05.000Z	2012-07-23T09:22:25.000Z	41113.37367	41113.39057	ship	1	1	1	0	0	0	NaN	NaN	
-2012-07-24T00:43:05.000Z	2012-07-24T01:22:45.000Z	41114.02992	41114.05747	ship	1	1	1	0	0	0	NaN	NaN	
-2012-07-24T08:24:25.000Z	2012-07-24T09:46:10.000Z	41114.35029	41114.40706	ambient	0	0	0	0	0	1	NaN	NaN	
-2012-07-27T09:24:15.000Z	2012-07-27T10:05:15.000Z	41117.39184	41117.42031	ship	1	1	1	0	0	0	NaN	NaN	
-2012-07-27T18:33:50.000Z	2012-07-27T19:01:30.000Z	41117.7735	41117.79271	ambient	0	0	0	0	0	1	NaN	NaN	
-2012-07-28T12:47:00.000Z	2012-07-28T13:19:35.000Z	41118.53264	41118.55527	ship	1	1	1	0	0	0	NaN	NaN	
-2012-07-28T18:47:20.000Z	2012-07-28T19:10:15.000Z	41118.78287	41118.79878	ship	1	1	1	0	0	0	NaN	NaN	
-2012-07-30T13:06:10.000Z	2012-07-30T13:39:50.000Z	41120.54595	41120.56933	ship	1	0	0	1	0	0	NaN	NaN	
-2012-08-01T22:02:20.000Z	2012-08-01T22:35:50.000Z	41122.91829	41122.94155	ship	1	1	1	0	0	0	NaN	NaN	
-2012-08-02T12:58:25.000Z	2012-08-02T13:27:00.000Z	41123.54057	41123.56042	ship	1	1	1	0	0	0	NaN	NaN	
-2012-08-02T19:43:10.000Z	2012-08-02T20:25:30.000Z	41123.82164	41123.85104	ship	1	1	1	0	0	0	NaN	NaN	
-2012-08-02T23:31:10.000Z	2012-08-03T00:44:10.000Z	41123.97998	41124.03067	ship	1	1	1	0	0	0	NaN	NaN	
-2012-08-03T05:57:15.000Z	2012-08-03T06:37:25.000Z	41124.24809	41124.27598	ambient	0	0	0	0	0	1	NaN	NaN	
-2012-08-03T20:58:35.000Z	2012-08-03T22:45:15.000Z	41124.87402	41124.94809	ship	1	1	1	0	0	0	NaN	NaN	
-2012-08-05T13:54:15.000Z	2012-08-05T14:17:15.000Z	41126.57934	41126.59531	ship	1	1	1	0	0	0	NaN	NaN	
-2012-08-05T16:44:20.000Z	2012-08-05T18:19:05.000Z	41126.69745	41126.76325	ambient	0	0	0	0	0	1	NaN	NaN	
-2012-08-07T04:50:35.000Z	2012-08-07T05:21:30.000Z	41128.20179	41128.22326	ship	1	1	1	0	0	0	NaN	NaN	
-2012-08-08T02:16:20.000Z	2012-08-08T02:50:15.000Z	41129.09468	41129.11823	ship	1	0	0	1	0	0	NaN	NaN	
-2012-08-08T13:27:30.000Z	2012-08-08T14:34:40.000Z	41129.56076	41129.60741	ambient	0	0	0	0	0	1	NaN	NaN	
-
-```
 
 <details>
 
