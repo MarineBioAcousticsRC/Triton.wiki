@@ -9,3 +9,4 @@
     * [Batch Mode](Batch-Mode)
   * [SPICE Detector](SPICE-Detector)
   * [Cluster Tool](Cluster-Tool)
+  * [Soundscape Metrics](Soundscape-Metrics)
