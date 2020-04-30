@@ -63,7 +63,7 @@ rates.
 
 In the _Control_ Window, use the **Remoras** pull-down menu, and select **SPICE Detector > Interactive detector**.
 
-![sp_interactive](![Interactive Detector](https://user-images.githubusercontent.com/4645150/80749924-0fc18380-8adc-11ea-9d8b-d2681e7b0d52.jpg)
+![sp_interactive](https://user-images.githubusercontent.com/4645150/80749924-0fc18380-8adc-11ea-9d8b-d2681e7b0d52.jpg)
 
 :warning: In peak to peak mode, a transfer function is required to impose the proper 
 received level threshold. Without a transfer function, estimated received levels will be inaccurate.
@@ -84,7 +84,7 @@ take anywhere from minutes to days to complete.
 In the _Control_ Window, use the **Remoras** pull-down menu, and select 
 **SPICE Detector > Batch Run Detector**.
 
-![sp_batch](![Batch Run](https://user-images.githubusercontent.com/4645150/80749968-27990780-8adc-11ea-966c-0ce545ac0d92.jpg)
+![sp_batch](https://user-images.githubusercontent.com/4645150/80749968-27990780-8adc-11ea-966c-0ce545ac0d92.jpg)
 
 This will bring up the Batch Detector interface, in which detection and post-processing 
 preferences can be verified. Hover your cursor over the field names to reveal tooltips with
@@ -152,4 +152,4 @@ Remora.
 In the _Control_ Window, use the **Remoras** pull-down menu, and select 
 **SPICE Detector > Convert detections to TPWS**.
 
-![sp_TPWS](![Save TPWS](https://user-images.githubusercontent.com/4645150/80750010-37185080-8adc-11ea-8a97-b752de5f8d50.jpg)
+![sp_TPWS](https://user-images.githubusercontent.com/4645150/80750010-37185080-8adc-11ea-8a97-b752de5f8d50.jpg)
