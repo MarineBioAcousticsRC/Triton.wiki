@@ -14,7 +14,7 @@ The batch detector divides the sound recordings into blocks of 1 hour, which are
 Learn how to download or clone the Triton repository with the Ship Detector Remora repository in the quick setup section and how to add the Remora to Triton.
 
 ### Step 2: Batch detector
-* Run a detector on all the files in the folder of your choice. 
+This function will run a detector on all the files in the folder of your choice. 
 
 * Enter the path to the folder containing the sound recording files in “Input folder”.
 
