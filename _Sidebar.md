@@ -10,3 +10,4 @@
   * [SPICE Detector](SPICE-Detector)
   * [Cluster Tool](Cluster-Tool)
   * [Soundscape Metrics](Soundscape-Metrics)
+  * [Blue Whale Detector](Blue-Whale-Detector)
