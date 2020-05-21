@@ -20,7 +20,9 @@ Learn how to download or clone the Triton repository with the Ship Detector Remo
 
 * Enter the path to the folder that you would like the output to be in in “Output folder”.
 
-* Set a threshold for detections. Default is 30, which generally works well. If a first run of the detector leads to a lot of missing detections, lower the threshold. If a first run leads to many false detections, increase the threshold.
+* Set a threshold for detections. Default is 30, but it is important to determine an optimal threshold by first running the detector with various thresholds on a subset of data and determing the percentage of recall and precision. Recall is the percentage of total calls in the subset that was detected by the detector, precision is the percentage of detections that are true detections of calls.
+
+* Specify the frequency settings for the kernel. These settings should be based on measurements from at least 30 manually selected excellent quality B calls that are spaced at least 24 hours apart. The kernel can be based on calls that were detected on another sensor in the same region as the dataset that the detector will be used for. The calls for the kernel should be recorded within six months of the recording that will be analyzed.
 
 * Hit “run detector”.
 
