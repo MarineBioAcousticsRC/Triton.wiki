@@ -11,7 +11,7 @@ The batch detector divides the sound recordings into blocks of 1 hour, which are
 
 ### Step 1: Add blue whale detector remora to Triton
 
-Learn how to download or clone the Triton repository with the Blue Whale Detector Remora repository in the quick setup section and how to add the Remora to Triton.
+Learn how to download or clone the Triton repository with the Blue Whale Detector Remora repository and how to add the Remora to Triton in the quick setup section.
 
 ### Step 2: Batch detector
 This function will run a detector on all the files in the folder of your choice. 
