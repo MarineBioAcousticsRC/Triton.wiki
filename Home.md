@@ -32,6 +32,11 @@ Remoras are user-developed MATLAB software routines that can be added into Trito
 | [Click Detector Guide](Detector) | [SPICE Detector Guide](SPICE-Detector) | [Cluster Tool Guide](Cluster-Tool) | 
 | Detects echolocation clicks in acoustic data using Teager-Kaiser energy | Detects echolocation clicks in acoustic data using a simple received levels energy threshold | Automated unsupervised network-based classification tool for categorizing echolocation click types |
 
+| **LabelVis** |
+| :---: |
+| ![LabelVis_small] |
+| [LabelVis Guide](LabelVis) | | Create, edit, and visualize labels on Triton LTSA, spectrogram, and timeseries plots. | 
+
 
 
 
