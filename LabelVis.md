@@ -136,4 +136,3 @@ If changed labels are not saved in this way, they will continue to be visible wi
 Editing labels on the spectrogram/timeseries plots works in the same way as editing on the LTSA plot, but in this case the user must use the key command ‘c’ in order to initialize ginput(). The rest of the process is the same. Editing labels in this way is advantageous in that it allows for edits at finer scales (i.e. <1 minute).
 
 
-![test_image](https://user-images.githubusercontent.com/40473398/86829551-62be3680-c049-11ea-83e8-468a64357d1d.png)
