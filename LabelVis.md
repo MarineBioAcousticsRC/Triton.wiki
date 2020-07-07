@@ -92,32 +92,3 @@ Selected files will then appear as loaded labels with the check box next to each
 ![load_labels3](https://user-images.githubusercontent.com/40473398/86825123-dcebbc80-c043-11ea-9a95-4bcc3c1c7efc.png)
 
 
-
-<a name='CT2d'/>
-
-### Step 2: Post-Clustering Options
-
-Various options are possible after composite clusters has run.
-
-#### Save labeled bin times to CSV
-
-Exports a text file with bin times and associated cluster numbers.
-
-#### Save labels for TPWS
-
-Save *_ID1.mat files to go with TPWS files. This is useful for sanity checking the identified
-clusters in context. Remember however that only a subset of detections will be labeled because
-this is not a complete classification algorithm.
-
-#### Save individual cluster files for classifier training
-
-This tool will create one subfolder per cluster within the output folder and fill each 
-with representative examples of the associated cluster. You can rearrange files, merge 
-folders, rename folders, or add examples from other clustering iterations and datasets 
-to the folders prior to training a classifier using the Classification Remora (in development).
-
-#### Remove types and re-cluster
-
-Allows you to check boxes of clusters that you want to remove from the set, and re-run composite 
-clusters without those bins. This is useful for removing noise or highly unique signals
-that might negatively affect the distinctions between more similar signal types.
