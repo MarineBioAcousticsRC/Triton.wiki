@@ -7,8 +7,8 @@ LabelVis is a piece of MATLAB software developed as a remora for Triton.  It was
 
 1. <a href="#CT1">**Add Remora to Triton**</a>
 1. <a href="#CT2">**Creating tLabs**</a>
-   * <a href = "CT2a">**2.1 Create tLabs from a text file**</a>
-   * <a href = "CT2b">**2.2 Create tLabs from detEdit output**</a>
+   * <a href = "#CT2a">**2.1 Create tLabs from a text file**</a>
+   * <a href = "#CT2b">**2.2 Create tLabs from detEdit output**</a>
 1. <a href="#CT3">**Load/Visualize Labels**</a>
    * <a href="#CT3a">**3.1 Load labels**</a>
    * <a href="#CT3b">**3.2 Visualize labels**</a>
