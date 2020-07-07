@@ -68,7 +68,7 @@ Once ‘create tLab File’ is pressed, the status of the label creation will sh
 
 Labels will be stored with the specified file prefix (input file prefix)/name (label name) in the specified output directory. 
 
-![create_tLabs_detEdit3](https://user-images.githubusercontent.com/40473398/86851870-8e044e00-c068-11ea-9784-f5f1e7103e68.PNG)
+![create_tLabs_detEdit3](https://user-images.githubusercontent.com/40473398/86852200-2c90af00-c069-11ea-9b14-efea3d4f4aab.PNG)
 
 
 <a name='CT3'/>
