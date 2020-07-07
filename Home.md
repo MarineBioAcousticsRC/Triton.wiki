@@ -35,7 +35,8 @@ Remoras are user-developed MATLAB software routines that can be added into Trito
 | **LabelVis** |
 | :---: |
 | ![LabelVis_small] |
-| [LabelVis Guide](LabelVis) | | Create, edit, and visualize labels on Triton LTSA, spectrogram, and timeseries plots. | 
+| [LabelVis Guide](LabelVis) | 
+| Create, edit, and visualize labels on Triton LTSA, spectrogram, and timeseries plots. | 
 
 
 
