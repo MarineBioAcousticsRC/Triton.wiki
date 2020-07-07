@@ -99,7 +99,8 @@ Once labels are loaded, check boxes next to each label toggle whether labels are
 
 Pressing ‘Refresh’ on the LabelVis visualization window will refresh the current plots with the checked labels; the forward and backward buttons on the window will move to the previous/next LTSA or spectrogram/timeseries plot and continue to show checked labels. It is also possible to move through the LTSA/raw file using the main Triton navigation buttons; labels will remain visible when navigating this way.
 
-![vis_labels](https://user-images.githubusercontent.com/40473398/86855436-2a315380-c06f-11ea-8395-815b85cb5c3d.PNG)
+![vis_labels](https://user-images.githubusercontent.com/40473398/86855901-22be7a00-c070-11ea-8270-b71b0aad79f6.PNG)
+
 
 The ‘prev’ and ‘next’ buttons in the visualization window allow the user to move to the previous or next detection in the LTSA or raw file. It should be noted that these buttons will take the user to previous or next detections only of labels that are currently displayed. 
 
