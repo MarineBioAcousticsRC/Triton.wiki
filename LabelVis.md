@@ -5,7 +5,9 @@ Welcome to LabelVis!
 LabelVis is a piece of MATLAB software developed as a remora for Triton.  It was created to facilitate easy visualization of labelled data from a variety of sources and allows the user to perform any of three main actions...
 
 1.Create labels that are compatible with visualization in Triton (tLabs)
+
 2.Load/visualize tLab labels overlaid on open plots (LTSA, spectrogram, timeseries)
+
 3.Edit existing labels and save edited labels. 
 
 
