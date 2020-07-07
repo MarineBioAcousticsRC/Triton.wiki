@@ -13,8 +13,8 @@ LabelVis is a piece of MATLAB software developed as a remora for Triton.  It was
    * <a href="#CT3a">**3.1 Load labels**</a>
    * <a href="#CT3b">**3.2 Visualize labels**</a>
 1. <a href="#CT4">**Edit and Save Existing Labels**</a>
-   * <a href="#CT4a">**4.1 Editing labels on LTSA plot**</a>
-   * <a href="#CT4b">**4.2 Editing labels on spectrogram/timeseries plots**</a>
+   * <a href="#CT4a">**4.1 Editing labels on the LTSA plot**</a>
+   * <a href="#CT4b">**4.2 Editing labels on the spectrogram/timeseries plots**</a>
 
 
 <a name='CT1'/>
@@ -91,4 +91,47 @@ Selected files will then appear as loaded labels with the check box next to each
 
 ![load_labels3](https://user-images.githubusercontent.com/40473398/86825123-dcebbc80-c043-11ea-9a95-4bcc3c1c7efc.png)
 
+<a name='CT3b'/>
+
+### 3.2 Visualize labels
+
+Once labels are loaded, check boxes next to each label toggle whether labels are being plotted on open Triton windows. If labels are checked as ‘on’ they should appear in open Triton plots (LTSA, timeseries, and spectrogram). On timeseries and spectrogram plots, the start times of each detection will be plotted. On the LTSA, plotting of labels depends on how close subsequent detections are to one another-- if detections are within 5 minutes, they will be grouped together and the start/end of the combined detection will be shown as two dots connected by a continuous line. 
+
+Pressing ‘Refresh’ on the LabelVis visualization window will refresh the current plots with the checked labels; the forward and backward buttons on the window will move to the previous/next LTSA or spectrogram/timeseries plot and continue to show checked labels. It is also possible to move through the LTSA/raw file using the main Triton navigation buttons; labels will remain visible when navigating this way.
+
+![vis_labels](https://user-images.githubusercontent.com/40473398/86827540-f5a9a180-c046-11ea-8314-25068374dcd6.png)
+
+The ‘prev’ and ‘next’ buttons in the visualization window allow the user to move to the previous or next detection in the LTSA or raw file. It should be noted that these buttons will take the user to previous or next detections only of labels that are currently displayed. 
+
+![vis_labels2](https://user-images.githubusercontent.com/40473398/86827536-f5110b00-c046-11ea-9363-184265c29d22.png)
+
+<a name='CT4'/>
+
+#Edit and Save Existing Labels
+
+This functionality allows the user to edit open labels to any other loaded type, or to ‘false’. Edited labels will remain in the same y-location as labels of their previous type, but color will be updated to match the color of the new type. Regardless of the plot in which labels are edited, edited labels will display as the color of their new type in open Triton plots. All edited labels, regardless of which plot they were edited on, are stored in one structure within MATLAB (and, if saved, in one file).  
+
+<a name='CT4a'/>
+
+### 4.1 Editing labels on the LTSA plot
+
+To edit labels on the LTSA plot, the user presses the ‘l’ key on their keyboard. This will initialize use of the MATLAB function ginput(). The user must then select four points around the points they wish to edit (i.e., top left, top right, bottom left, bottom right) and press enter. A window will appear that allows the user to edit the labels within the selected points to whatever options are checked in the ‘edit open labels’ box. 
+
+![edit_labels](https://user-images.githubusercontent.com/40473398/86827533-f4787480-c046-11ea-8b5c-56dcb8f0ad14.png)
+
+Clicking ‘refresh’ in the main LabelVis visualization window will then display edited labels. 
+
+![edit_labels2](https://user-images.githubusercontent.com/40473398/86827527-f3dfde00-c046-11ea-807d-8ff59b5a674d.png)
+
+Choosing ‘save changed label files’ in the LabelVis editing window will allow the user to define an output location for changed labels. Any labels that have been changed within this session will be saved in a .mat file with both old label and new label information and a file name in the format ‘label prefix_old label_modID’.
+
+![edit_labels3](https://user-images.githubusercontent.com/40473398/86827521-f2161a80-c046-11ea-85f2-8d66f012b8d0.png)
+
+If changed labels are not saved in this way, they will continue to be visible within this session of Triton but will NOT remain changed if Triton is closed and labels are re-loaded. 
+
+<a name='CT4b'/>
+
+### 4.2 Editing labels on the spectrogram/timeseries plots
+
+Editing labels on the spectrogram/timeseries plots works in the same way as editing on the LTSA plot, but in this case the user must use the key command ‘c’ in order to initialize ginput(). The rest of the process is the same. Editing labels in this way is advantageous in that it allows for edits at finer scales (i.e. <1 minute).
 
