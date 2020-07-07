@@ -58,170 +58,43 @@ If .cTg files are being used to create output labels, a third window will open a
 
 <a name='CT2b'/>
 
-### Step 2: Cluster Bins
+### 2.2 Create tLabs from detEdit output
 
-This routine steps through the dataset using short sequential time intervals (usually a few minutes), 
-summarizing the features of distinct detections types within those intervals. 
+From the drop down menu, choose ‘create tLabs from detEdit output’. This allows the user to create tLabs based on any detEdit-compatible file type (ID files, FD (false detection) files, TD (true detection) files, or a full TPWS file). If TPWS is chosen, an additional option to remove false detections from the TPWS file before creating labels becomes available. The full TPWS option will create a .tLab file of all detections stored in TPWS files with the specified file prefix. 
 
-In the _Control_ Window, use the **Remoras** pull-down menu, and select **Cluster Tool > Cluster Bins**.
+![create_tLabs_detEdit](https://user-images.githubusercontent.com/40473398/86825145-e1b07080-c043-11ea-9af7-24543dc9f236.png)
 
-![init_cluster_bins](https://user-images.githubusercontent.com/)
+For all files except ID, the name of the output labels is defined by the user by changing ‘label name’. For ID files, label name is overridden by whatever labels are stored in the ID file (numbers corresponding to the color that the data was brushed in detEdit). Duration of clicks is set to a value generally appropriate for dolphins and should be modified with caution. Click duration value is only used to calculate end times; detEdit files only store the start of each detection of interest while tLab file creation requires both a start and an end time. The time offset is set to a default of 2000 to account for the discrepancy between MATLAB date times and Triton date times, i.e., Triton date times begin with the year 2000. 
 
-This will bring up the Cluster Bins interface, in which bin-level clustering preferences 
-can be configured. Hover your cursor over the field names to reveal tooltips with
-detailed information on the various parameters. 
+Once ‘create tLab File’ is pressed, the status of the label creation will show in the MATLAB console. 
 
-Preferred settings can be saved or loaded using the **Save/Load Settings** dropdown menu in the 
-upper left corner of the interface. Settings can be loaded either from Matlab text files (.m format)
-or as Matlab data files (.mat format). Settings saved through the dropdown menu will be stored 
-in .mat format.
+![create_tLabs_detEdit2](https://user-images.githubusercontent.com/40473398/86825141-e117da00-c043-11ea-8a29-8c9ad8cb4a55.png)
 
-![cluster_bins_gui](https://user-images.githubusercontent.com/)
+Labels will be stored with the specified file prefix (input file prefix)/name (label name) in the specified output directory. 
+
+![create_tLabs_detEdit3](https://user-images.githubusercontent.com/40473398/86825139-e07f4380-c043-11ea-9a51-180e12d7620d.png)
 
 
-#### Output
+<a name='CT3'/>
 
-This routine outputs one Matlab file per input TPWS file containing a binData structure in which
-each row represents the signal type(s) found in one time interval as well as other metadata 
-associated with that interval. Variables contained in the binData structure include: 
+# Load/Visualize Labels
 
-`clickSubset` = Indices of the events in the time interval that were used for clustering.
+This is the main functionality of LabelVis and allows users to plot and consider their current labels against the LTSA as well as the raw data (spectrogram and timeseries plots), primarily to provide greater context for labels and permit fine-scale examination of labelled data. 
 
-`clickClusterIds` = Indices of detections assigned to each cluster. This index is relative to `clickSubset`.
+<a name='CT3a'/>
 
-`nIsolated` = Indices of events isolated from clusters.
+### 3.1 Load labels
 
-`sumSpec` = Mean spectrum of each cluster identified within the interval.
+![load_labels](https://user-images.githubusercontent.com/40473398/86825138-e07f4380-c043-11ea-9a9a-88b8b86aa250.png)
 
-`nSpec` = Number of events associated with each mean spectrum. 
+When visualize labels is chosen from the dropdown menu, a window appears that allows up to eight labels to be loaded simultaneously. By pressing each ‘load labels’ button, the user will be able to select the file of labels they want to load. 
 
-`percSpec` = Percentage of clustered events assigned to each cluster. Assuming any subset is
-randomized, this percentage can be used to estimate the fraction of events in the 
-time interval associated with each signal type. 
+![load_labels2](https://user-images.githubusercontent.com/40473398/86825132-df4e1680-c043-11ea-9d8b-996f546a24e5.png)
 
-`nClicks` = Number of events in each interval.
+Selected files will then appear as loaded labels with the check box next to each loaded label set to ‘visible’. 
 
-`tInt` = Start and end times of each interval stored as Matlab datenumbers.
+![load_labels3](https://user-images.githubusercontent.com/40473398/86825123-dcebbc80-c043-11ea-9a95-4bcc3c1c7efc.png)
 
-`dtt` = Inter-detection interval for each cluster.
-
-`cRate` = Store detection rate distribution.
-            
-`clusteredTF` = Flag indicating wether or not the data in the interval was clustered (No = 0, Yes = 1). 
-Data are not clustered if the number of events in the interval is less than the minimum number of events per cluster.
-
-`clickTimes` = Individual times of events in each cluster.
-
-`envDur` = Distribution of timeseries envelope durations per clusters. 
-
-`envMean` = Mean envelope shape for each cluster.
-
-
-Additional variables in the output files include:
-
-`p` : Contains the parameters used at runtime.
-
-`TPWSfilename` : Path and filename of associated TPWS file.
-
-`f`: Frequency vector associated with output spectra.
-
-
-#### Command Line Use
-
-The bin clustering step can also be run in the Matlab command line as
-
-```
-ct_cluster_bins(<settings_file_path>)
-```
-
-<a name='CT2c'/>
-
-### Step 3: Composite Clusters
-
-This routine operates on the output of Cluster Bins, loading all binned data from the input folder
-and clustering on average features and feature distributions to identify the main classes of signals 
-in the dataset.
-
-In the _Control_ Window, use the **Remoras** pull-down menu and select **Cluster Tool > Composite Clusters**.
-
-![init_cc](https://user-images.githubusercontent.com/)
-
-This will bring up the Composite Clusters interface, in which cross-bin clustering preferences
-can be configured. Hover your cursor over the field names to reveal tooltips with
-detailed information on the various parameters. 
-
-Preferred settings can be saved or loaded using the **Save/Load Settings** dropdown menu in the 
-upper left corner of the interface. Settings can be loaded either from matlab text files (.m format)
-or as matlab data files (.mat format). Settings saved through the dropdown menu will be stored 
-in .mat format.
-
-![cc_gui](https://user-images.githubusercontent.com/)
-
-#### Output
-
-Files:
-
-If the "save output" checkbox is checked, this routine will save one `*_types_all.mat` 
-file with summary information for all clusters formed, and as well as individual `*_type<N>.mat` 
-files containing summary information for each cluster formed.
-
-Individual cluster output files contain the following variables:
-
-`s` = composite clusters settings.
-
-`p` = cluster bins settings (transfered from input files).
-
-`inFileList` = A list of the bin files that were used as input for Composite Clusters.
-
-`TPWSList` = A list of the TPWS files associated with the input bin files (this is included to facilitate 
-recovering the individual detections associated with the composite cluster).
-
-`thisType` = A structure containing features and metadata describing the cluster. Fields include: 
-
-`tIntMat` = Time of each bin in cluster.
-       
-`clickTimes` = Times of all individual detections contributing to the cluster. 
-       
-`fileNumExpand` = Time of each bin in cluster.
-       
-`Tfinal{1}` = Mean spectrum of cluster.
-	   
-`Tfinal{2}` = Mean ICI distribution of cluster.
-	   
-`Tfinal{3}` = 1st diff mean spectrum.
-	   
-`Tfinal{4}` = Modal ICI values of all bins in cluster.
-	   
-`Tfinal{5}` = Mean spectra for each bin in cluster.
-	   
-`Tfinal{6}` = Index of bin file that each bin came from (relative to inFileList).
-	   
-`Tfinal{7}` = Time of each bin in cluster.
-	   
-`Tfinal{8}` = Primary index of bins in this cluster relative to the input set.
-	   
-`Tfinal{9}` = Subindex of bins in this cluster (useful for cases where multiple 
-mean spectra per bin were found.
-
-    
-#### Command Line
-
-The bin clustering step can also be run in the Matlab command line as
-
-```
-[exitCode,ccOutput] = ct_composite_clusters(<settings_file_path>)
-```
-
-where
-
-`exitCode` = 1 (Success) or 0 (Failure) of the routine.
-
-`ccOutput` = A structure with the variables listed above as well as
-
-`outputDataFile` = Name and path of saved data file.
-	
-`partitions` = A cell array that contains bin indices for each partition iteration, if multiple
-iterations were run.
 
 
 <a name='CT2d'/>
