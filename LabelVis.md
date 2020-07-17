@@ -58,7 +58,7 @@ If .cTg files are being used to create output labels, a third window will open a
 
 From the drop down menu, choose ‘create tLabs from detEdit output’. This allows the user to create tLabs based on any detEdit-compatible file type (ID files, FD (false detection) files, TD (true detection) files, or a full TPWS file). If TPWS is chosen, an additional option to remove false detections from the TPWS file before creating labels becomes available. The full TPWS option will create a .tLab file of all detections stored in TPWS files with the specified file prefix. 
 
-![create_tLabs_detEdit](https://user-images.githubusercontent.com/40473398/86851808-75943380-c068-11ea-8573-d608ce2005c6.PNG)
+![create_tLabs_detEdit](https://user-images.githubusercontent.com/40473398/87821696-221ea400-c825-11ea-9ca7-900ab30e2d5b.PNG)
 
 For all files except ID, the name of the output labels is defined by the user by changing ‘label name’. For ID files, label name is overridden by whatever labels are stored in the ID file (numbers corresponding to the color that the data was brushed in detEdit). Duration of clicks is set to a value generally appropriate for dolphins and should be modified with caution. Click duration value is only used to calculate end times; detEdit files only store the start of each detection of interest while tLab file creation requires both a start and an end time. The time offset is set to a default of 2000 to account for the discrepancy between MATLAB date times and Triton date times, i.e., Triton date times begin with the year 2000. 
 
