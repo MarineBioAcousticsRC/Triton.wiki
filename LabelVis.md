@@ -115,7 +115,7 @@ This functionality allows the user to edit open labels to any other loaded type,
 
 ### 4.1 Editing labels on the LTSA plot
 
-To edit labels on the LTSA plot, the user presses the ‘l’ key on their keyboard. This will initialize use of the MATLAB function ginput(). The user must then select four points around the points they wish to edit (i.e., top left, top right, bottom left, bottom right) and press enter. A window will appear that allows the user to edit the labels within the selected points to whatever options are checked in the ‘edit open labels’ box. 
+To edit labels on the LTSA plot, the user presses the ‘L' key on their keyboard. This will initialize use of the MATLAB function ginput(). The user must then select four points around the points they wish to edit (i.e., top left, top right, bottom left, bottom right) and press enter. A window will appear that allows the user to edit the labels within the selected points to whatever options are checked in the ‘edit open labels’ box. 
 
 ![edit_labels](https://user-images.githubusercontent.com/40473398/86852048-e20f3280-c068-11ea-8953-3afc347a6fa6.PNG)
 
