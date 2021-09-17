@@ -231,11 +231,14 @@ Various options are possible after composite clusters has run.
 
 Exports a text file with bin times and associated cluster numbers.
 
+
 #### Save labels for TPWS
 
 Save *_ID1.mat files to go with TPWS files. This is useful for sanity checking the identified
 clusters in context. Remember however that only a subset of detections will be labeled because
 this is not a complete classification algorithm.
+
+<a name='CT2d_ind'/>
 
 #### Save individual cluster files for classifier training
 
