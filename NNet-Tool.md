@@ -5,7 +5,7 @@ labeled events, save a trained network and classify novel signals with the train
 
 Warnings: 
 - This remora is currently configured to process vector data (e.g. waveforms, spectra, feature distributions), not matrices (e.g. images). 
-- This remora requires Matlab's Deep Learning Toolbox. If you do not have this toolbox, consider trying our [standalone triton implementation](https://github.com/MarineBioAcousticsRC/Triton-Compiled).
+- This remora requires Matlab's Deep Learning Toolbox. If you do not have this toolbox, consider trying our [standalone Triton implementation](https://github.com/MarineBioAcousticsRC/Triton-Compiled).
 
 
 1. <a href="#NN1">**How It Works**</a>
@@ -30,4 +30,9 @@ This tool is designed for acousticians who are not experts in machine learning b
 
 Make Train and Test Sets
 
-The easiest way begin with this Remora is to work with output from the Cluster Tool remora, which is automatically configured as expected. The Cluster Tool option [save individual cluster files for classifier training](https://github.com/MarineBioAcousticsRC/Triton/wiki/Cluster-Tool#save-individual-cluster-files-for-classifier-training)
+The easiest way begin with this Remora is to work with output from the Cluster Tool remora, which is automatically configured as expected. The Cluster Tool option [save individual cluster files for classifier training](https://github.com/MarineBioAcousticsRC/Triton/wiki/Cluster-Tool#save-individual-cluster-files-for-classifier-training) outputs a directory containing one folder per signal category.
+
+e.g. My Types\CuviersBeakedWhale <br />
+&emsp;&emsp;&emsp;&emsp;\GervaisBeakedWhale <br />
+&nbsp;&nbsp;&nbsp;&nbsp;\SpermWhale <br />
+&nbsp;&nbsp;&nbsp;&nbsp;\RissosDolphin <br />
