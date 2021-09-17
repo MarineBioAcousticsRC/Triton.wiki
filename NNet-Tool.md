@@ -80,19 +80,46 @@ When choosing your parameters, consider the following:
 * If the network performance on the validation set starts to deteriorate (a sign of overtraining), the network will quit training before completing all epochs.
 * There are many other tunable parameters in deep nets and alternative configurations which are not adjustable through the gui, but can be modified in the underlying scripts if you are Matlab savvy.
 
-***Step 2 Outputs:
-Files:
+### Step 2 Outputs
+#### Files
+
 1) A .txt diary file will be created, this file can be opened with any text editor, and will give you valuable information on the technical details of your network design and parameterization, details on how the network learned with each iteration/epoch, and final overall accuracy and confusion when evaluated on the test set.
-2) 
-Plots:
-1) **\^*TrainingProgress.png** This is an image of the final state of the training gui, a Matlab builtin tool which will appear and update in real time during network training
+
+2) \*trainedNetwork_det.mat or \*trainedNetwork_bin.mat  This file will holds the trained network structure, which can be reloaded into Matlab when you want to classify new data.
+
+3) \*evalScores_det.mat or \*evalScores_det.bin These files contain additional details about what you ran, and how the network performed on the test/evaluation data. In particular the softmax probability scores assigned to each detection are stored here for further investigation, as are the labels applied. The network parameters printed in the diary are also stored in this file.
+
+#### Plots
+
+1) _\*TrainingProgress.png_ 
+
+This is an image of the final state of the training gui, a Matlab built-in tool which will appear and update in real time during network training
 
 <img width="400" alt="NNet_training" src="https://user-images.githubusercontent.com/4645150/133844580-5e766cd0-d5fc-463e-9539-2da4e3add1c0.png">
 
-2) **\*ConfusionTrain.png & \*ConfusionTest.png** These confusion matrices can help you understand where your network is working well or failing to distinguish things. Training confusion should not be reported as a final result, but can be useful for troubleshooting. Test (a.k.a. evaluation) confusion is more important, because it applies to data that the network did not see during training. Be aware that performance on subsequent datasets (e.g. if you apply this network to an entire new dataset) may differ substantially.
+2) _\*ConfusionTrain.png & \*ConfusionTest.png_ 
 
-<img width="200" alt="NNet_training" src="https://user-images.githubusercontent.com/4645150/133845378-509ba64a-dee7-40a9-86e9-da06071b78f8.png">
+These confusion matrices can help you understand where your network is working well or failing to distinguish things. Training confusion should not be reported as a final result, but can be useful for troubleshooting. Test (a.k.a. evaluation) confusion is more important, because it applies to data that the network did not see during training. Be aware that performance on subsequent datasets (e.g. if you apply this network to an entire new dataset) may differ substantially.
 
-3) 
+<img width="200" alt="NNet_confusion" src="https://user-images.githubusercontent.com/4645150/133845378-509ba64a-dee7-40a9-86e9-da06071b78f8.png">
+
+3) _\*Classification_accuracy.png_ 
+
+This plot shows how classification accuracy relates to the probability score output by the network. In general, probability scores tell you something about the likelihood, according to the network, that a detection is correctly classified. For instance a detection labeled "beaked whale" with a likelihood near 1 is more likely to be a correct label than one with a likelihood near 0. In practice the minimum probability you will see is equal to 1 divided by the number of training classes. By removing labels with poor probability, classification accuracy can improve, but some detections that don't match any class well will end up unlabeled. 
+All of this said, **probability scores are not a substitute for classifier confidence**. Please read up on this elsewhere for a more thorough treatment of this important caveat.
+
+<img width="200" alt="NNet_accuracy" src="https://user-images.githubusercontent.com/4645150/133846301-ffebac49-0a57-43e3-bb61-e7c61657a534.png">
+
+4) _\*Training_Data.png_,_\*Test_Data.png_,_\*Classified_Test.png_,_\*Misclassified_Test.png_
+
+These plots show you what the training data and test data looked like as vectors concatenated into matrices for each species. These allow you to compare the true labels to how the neural network classified the data, to help you understand what issues could be addressed to improve performance. The Misclassified_Test image helps highlight the detections that were misclassified. For instance, if a spectrum is plotted under "Sperm whale" then it was labeled as sperm whale by the network, but should have been labeled as something else according to the "true" labels for the test set. If a panel is empty, then there were no misclassifications in that category. These plots take some getting used to. In the example below, the network was trained on spectra and waveform envelopes. The bottom half of each subplot shows the concatenated spectra, and the top shows the concatenated waveform envelopes. Values have been normalized for plotting purposes.
+
+<img width="400" alt="NNet_TestClassifications" (https://user-images.githubusercontent.com/4645150/133850676-0409ab66-e3ea-412d-bd0f-4f54867c2561.png">
+
+
+<a href="#NN2c">
+**Step 3: Classify Data**</a>
+Now that you have a trained network, you are ready to classify new data. If you have trained a network on detections, then this tool expects [TPWS files](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) as input. If you have trained it on bins, then it expects output from "cluster bins". 
 
 <img width="200" alt="NNet_options" src="https://user-images.githubusercontent.com/4645150/133722327-51917cb3-3360-4b8b-9ed4-119cc3d72606.png">
+
