@@ -19,8 +19,11 @@ Warnings:
 <a name='CT1'/>
 
 # How It Works 
-This tool is designed for acousticians who are not experts in machine learning but wish to use basic deep neural networks as classifiers for signals of interest. These signals must be represented as vectors, such as echolocation click spectra or time series, or as distributions such as inter-click intervals (it is possible to pass in whatever features you want as long as the  vectors have the expected names, more on that below). Multiple features can be concatenated into a longer vector, for example [spectrum, waveform envelope, ICI] and passed into the neural network as one item to be classified. 
+This tool is designed for acousticians who are not experts in machine learning but wish to use basic deep neural networks as classifiers for signals of interest. These signals must be represented as vectors. It expects one or more of three possible features: spectra, waveforms, and inter-click (or inter-detection) distributions. (However, it is possible to pass in whatever features you want as long as the  vectors have the expected names, more on that below). 
 
+It is configured for 2 possible options:
+-Detection-level learning and classification: In this case, the tool will label individual detections.
+-Bin-level learning and classification: In this case, the tool will label averages of multiple detections. The process is similar but additional logic is implemented to keep track of the original detections used in each average.
 
 <a name='CT2'/>
 
