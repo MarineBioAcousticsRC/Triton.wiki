@@ -147,6 +147,7 @@ or as matlab data files (.mat format). Settings saved through the dropdown menu 
 in .mat format.
 
 <img width="400" alt="CC_gui" src="https://user-images.githubusercontent.com/4645150/133861068-b6abc8d8-0afd-40a7-b37c-3aa40c33b644.png">
+
 #### Output
 
 Files:
