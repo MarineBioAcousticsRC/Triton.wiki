@@ -46,7 +46,7 @@ If you have obtained folder structure with output files from the Cluster Tool Re
 
 <a name='CT2a'/>
 
-## Make Train and Test Sets
+## Step 1: Make Train and Test Sets
 
 Remora > NeuralNet > Make Train & Test Sets > From Clusters
 
@@ -64,7 +64,7 @@ Detection-level inputs can be created relatively easily:
 
 <a href="#NN2b">
 
-**Step 2: Train Network**</a>
+## Step 2: Train Network
 The output of step 1 will create 3 files, one each for training, testing and validation. The tool will try to pre-populate the file names from the previous step in this window, unless you have closed the session since running step 1.
 
 <img width="400" alt="TrainNet" src="https://user-images.githubusercontent.com/4645150/133722227-4eff1b78-6a60-462f-b670-46bccc3b8553.png">
@@ -104,21 +104,21 @@ These confusion matrices can help you understand where your network is working w
 <img width="200" alt="NNet_confusion" src="https://user-images.githubusercontent.com/4645150/133845378-509ba64a-dee7-40a9-86e9-da06071b78f8.png">
 
 3) _\*Classification_accuracy.png_ 
-
 This plot shows how classification accuracy relates to the probability score output by the network. In general, probability scores tell you something about the likelihood, according to the network, that a detection is correctly classified. For instance a detection labeled "beaked whale" with a likelihood near 1 is more likely to be a correct label than one with a likelihood near 0. In practice the minimum probability you will see is equal to 1 divided by the number of training classes. By removing labels with poor probability, classification accuracy can improve, but some detections that don't match any class well will end up unlabeled. 
 All of this said, **probability scores are not a substitute for classifier confidence**. Please read up on this elsewhere for a more thorough treatment of this important caveat.
 
 <img width="200" alt="NNet_accuracy" src="https://user-images.githubusercontent.com/4645150/133846301-ffebac49-0a57-43e3-bb61-e7c61657a534.png">
 
-4) _\*Training_Data.png_,_\*Test_Data.png_,_\*Classified_Test.png_,_\*Misclassified_Test.png_
+4) _\*Training_Data.png_, _\*Test_Data.png_, _\*Classified_Test.png_, _\*Misclassified_Test.png_  
+These plots show you what the training data and test data looked like as vectors concatenated into matrices for each species. These allow you to compare the true labels to how the neural network classified the data, to help you understand what issues could be addressed to improve performance. The _Misclassified_Test_ image helps highlight the detections that were misclassified. For instance, if a spectrum is plotted under "Sperm whale" then it was labeled as sperm whale by the network, but should have been labeled as something else according to the "true" labels for the test set. If a panel is empty, then there were no misclassifications in that category. These plots take some getting used to. In the example below, the network was trained on spectra and waveform envelopes. The bottom half of each subplot shows the concatenated spectra, and the top shows the concatenated waveform envelopes. Values have been normalized for plotting purposes.
 
-These plots show you what the training data and test data looked like as vectors concatenated into matrices for each species. These allow you to compare the true labels to how the neural network classified the data, to help you understand what issues could be addressed to improve performance. The Misclassified_Test image helps highlight the detections that were misclassified. For instance, if a spectrum is plotted under "Sperm whale" then it was labeled as sperm whale by the network, but should have been labeled as something else according to the "true" labels for the test set. If a panel is empty, then there were no misclassifications in that category. These plots take some getting used to. In the example below, the network was trained on spectra and waveform envelopes. The bottom half of each subplot shows the concatenated spectra, and the top shows the concatenated waveform envelopes. Values have been normalized for plotting purposes.
-
-<img width="400" alt="NNet_TestClassifications" (https://user-images.githubusercontent.com/4645150/133850676-0409ab66-e3ea-412d-bd0f-4f54867c2561.png">
+<img width="400" alt="NNet_TestClassifications" src="https://user-images.githubusercontent.com/4645150/133850676-0409ab66-e3ea-412d-bd0f-4f54867c2561.png">
 
 
 <a href="#NN2c">
-**Step 3: Classify Data**</a>
+
+## Step 3: Classify Data
+
 Now that you have a trained network, you are ready to classify new data. If you have trained a network on detections, then this tool expects [TPWS files](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) as input. If you have trained it on bins, then it expects output from "cluster bins". 
 
 <img width="200" alt="NNet_options" src="https://user-images.githubusercontent.com/4645150/133722327-51917cb3-3360-4b8b-9ed4-119cc3d72606.png">
