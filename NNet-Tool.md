@@ -52,7 +52,10 @@ Remora > NeuralNet > Make Train & Test Sets > From Clusters
 
 This window will help you partition your data into balanced, independent training, test and validation sets according to specified percentages. The "bout gap" parameter enforces temporal separation between training and test examples: "Bouts" are defined as independent detection events separated by a minimum number of minutes without detections, and training and test examples cannot be pulled from the same bout. You will need to provide the base directory containing your species/signal specific folders, as well as the filename patterns (wildcards) that need to be matched when searching for detection-level and bin-level files. If you only have one or the other, then you can ignore the wildcards. In general, generation of detection-level sets is much slower than bin-level, because there are many more detections than bins.
 
-Add Noise: The tool can add noise to training examples to try to boost variability when sample sizes are small, however this may affect classification accuracy on novel data later on, therefore, this option should be used with caution.
+
+**Max Training Set Size:** This parameter determines how many examples of each type to include in the training set. Neural networks are typically trained on "balanced" datasets, where every class has the same number of examples. You can imagine if you trained it on 100,000 examples of dolphin clicks and 1000 examples of beaked whale clicks, it would learn that dolphins clicks are 100 times more likely and might just label everything as a dolphin. If one or more of your classes is smaller than Max Training Set Size, examples will be re-sampled from the small class(es) to achieve a balanced dataset. This is not ideal and can lead to brittle classifiers, so consider the size of the smallest class you have when picking this number.
+
+**Add Noise:** The tool can add noise to training examples to try to boost variability when sample sizes are small, however this may affect classification accuracy on novel data later on, therefore, this option should be used with caution.
 
 Details are given in tooltips if you hover your cursor over the various field names. 
 
@@ -110,16 +113,31 @@ All of this said, **probability scores are not a substitute for classifier confi
 <img width="200" alt="NNet_accuracy" src="https://user-images.githubusercontent.com/4645150/133846301-ffebac49-0a57-43e3-bb61-e7c61657a534.png">
 
 4) _\*Training_Data.png_, _\*Test_Data.png_, _\*Classified_Test.png_, _\*Misclassified_Test.png_  
-These plots show you what the training data and test data looked like as vectors concatenated into matrices for each species. These allow you to compare the true labels to how the neural network classified the data, to help you understand what issues could be addressed to improve performance. The _Misclassified_Test_ image helps highlight the detections that were misclassified. For instance, if a spectrum is plotted under "Sperm whale" then it was labeled as sperm whale by the network, but should have been labeled as something else according to the "true" labels for the test set. If a panel is empty, then there were no misclassifications in that category. These plots take some getting used to. In the example below, the network was trained on spectra and waveform envelopes. The bottom half of each subplot shows the concatenated spectra, and the top shows the concatenated waveform envelopes. Values have been normalized for plotting purposes.
+These plots show you what the training data and test data looked like as vectors concatenated into matrices for each species. These allow you to compare the true labels to how the neural network classified the data, to help you understand what issues could be addressed to improve performance. The _Misclassified_Test_ image helps highlight the detections that were misclassified. For instance, if a spectrum is plotted under "Sperm whale" then it was labeled as sperm whale by the network, but should have been labeled as something else according to the "true" labels for the test set. If a panel is empty, then there were no misclassifications in that category. 
+
+These plots take some getting used to. In the example below, the network was trained on spectra and waveform envelopes. The bottom half of each subplot shows the concatenated spectra, and the top shows the concatenated waveform envelopes. Values have been normalized for plotting purposes.
 
 <img width="400" alt="NNet_TestClassifications" src="https://user-images.githubusercontent.com/4645150/133850676-0409ab66-e3ea-412d-bd0f-4f54867c2561.png">
+<img width="400" alt="NNet_Missclassifications" src="https://user-images.githubusercontent.com/4645150/133854163-3e89349a-fea0-42fa-a40b-c6c34a638ba6.png">
+Left: Test classifications, Right: Misclassifications.
 
 
 <a href="#NN2c">
 
 ## Step 3: Classify Data
 
-Now that you have a trained network, you are ready to classify new data. If you have trained a network on detections, then this tool expects [TPWS files](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) as input. If you have trained it on bins, then it expects output from "cluster bins". 
+Now that you have a trained network, you are ready to classify new data. If you have trained a network on detections, then this tool expects [TPWS files](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) as input. If you have trained it on bins, then it expects output from [Cluster Bins](https://github.com/MarineBioAcousticsRC/Triton/wiki/Cluster-Tool#CT2b). 
+
+
+## Step 4: Post-classification Options
+The only post classification option currently implemented is exporting labels. This step will output ID1.mat files for use with detEdit or other subsequent analyses. Files contain a vector called "zID" consisting of 3 columns [detection time, detection label, probability score]. 
 
 <img width="200" alt="NNet_options" src="https://user-images.githubusercontent.com/4645150/133722327-51917cb3-3360-4b8b-9ed4-119cc3d72606.png">
+
+Please note: In the bin-level case, these files will contain detection level labels for all detections which were included in labeled bins. 
+For example: A 5 minute time window might contain 5,000 clicks. Of those, 4500 were good quality, and formed a cluster, while 500 were poor quality, and were not included in the cluster. The neural network labels the cluster as "Cuvier's beaked whale". In this case, zID will contain 4500 time stamps and labels for the clicks included in the cluster. They will all be assigned the same probability, which is actually the _bin label_ probability. If you use this ID file in conjunction with the original TPWS files, you can use the set difference to understand which detections are not labeled.
+
+```[timeUnlabeled, idxUnlabeled] = setdiff(MTT,zID(:,1));```
+
+
 
