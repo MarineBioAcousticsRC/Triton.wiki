@@ -1,4 +1,4 @@
-[**HOME**](Home) > **REMORAS** > ** NeuralNet Tool **
+[**HOME**](Home) > **REMORAS** > **NeuralNet Tool**
 
 The NeuralNet Remora allows users to generate training and test sets from a set of 
 labeled events, save a trained network and classify novel signals with the trained network. 
@@ -12,10 +12,6 @@ Warnings:
 1. <a href="#NN2">**How To Use It**</a>
 
    * <a href="#NN2a"> **Step 1: Make Train and Test Sets**</a>
-
-         - From clusters
-         - From manual labels (in development)
-
    * <a href="#NN2b">**Step 2: Train Network**</a>
    * <a href="#NN2c">**Step 3: Classify Data**</a>
    * <a href="#NN2d">**Step 4: Post-Classification Options**</a>
@@ -23,3 +19,15 @@ Warnings:
 <a name='CT1'/>
 
 # How It Works 
+This tool is designed for acousticians who are not experts in machine learning but wish to use basic deep neural networks as classifiers for signals of interest. These signals must be represented as vectors, such as echolocation click spectra or time series, or as distributions such as inter-click intervals (it is possible to pass in whatever features you want as long as the  vectors have the expected names, more on that below). Multiple features can be concatenated into a longer vector, for example [spectrum, waveform envelope, ICI] and passed into the neural network as one item to be classified. 
+
+
+<a name='CT2'/>
+
+# How To Use It 
+ 
+<a name='CT2a'/>
+
+Make Train and Test Sets
+
+The easiest way begin with this Remora is to work with output from the Cluster Tool remora, which is automatically configured as expected. The Cluster Tool produces <a name='CT2d_ind'/>
