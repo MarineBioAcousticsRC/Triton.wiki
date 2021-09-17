@@ -52,6 +52,8 @@ Remora > NeuralNet > Make Train & Test Sets > From Clusters
 
 This window will help you partition your data into balanced, independent training, test and validation sets according to specified percentages. The "bout gap" parameter enforces temporal separation between training and test examples: "Bouts" are defined as independent detection events separated by a minimum number of minutes without detections, and training and test examples cannot be pulled from the same bout. You will need to provide the base directory containing your species/signal specific folders, as well as the filename patterns (wildcards) that need to be matched when searching for detection-level and bin-level files. If you only have one or the other, then you can ignore the wildcards. In general, generation of detection-level sets is much slower than bin-level, because there are many more detections than bins.
 
+Add Noise: The tool can add noise to training examples to try to boost variability when sample sizes are small, however this may affect classification accuracy on novel data later on, therefore, this option should be used with caution.
+
 Details are given in tooltips if you hover your cursor over the various field names. 
 
 <img width="768" alt="Make_train_test" src="https://user-images.githubusercontent.com/4645150/133722049-abdc657a-e263-4960-a308-fb665043eb43.png">
@@ -59,6 +61,23 @@ Details are given in tooltips if you hover your cursor over the various field na
 Detailed input file information:
 Detection-level inputs can be created relatively easily: 
 
+
+<a href="#NN2b">
+
+**Step 2: Train Network**</a>
+The output of step 1 will create 3 files, one each for training, testing and validation. The tool will try to pre-populate the file names from the previous step in this window, unless you have closed the session since running step 1.
+
 <img width="593" alt="TrainNet" src="https://user-images.githubusercontent.com/4645150/133722227-4eff1b78-6a60-462f-b670-46bccc3b8553.png">
+
+The network designs created with this tool are very simple, but generally effective. The network will consist of 1 input layer, and one output layer, with N fully-connected hidden layers in between. All hidden layers are of the same width. We recommend using 4 hidden layers in Matlab versions 2019 and prior, because in our experience >4 layers will fail to learn. In recent Matlab versions (2020+) more hidden layers are effective due to changes in how networks are initialized, and deeper networks may succeed. It is standard practice to use layer sizes which are a power of 2 (e.g. 128, 256, 512...) however in practice we have not noticed efficiency differences between powers of 2 and nearby round numbers (e.g. 250 vs. 256). 
+
+When choosing your parameters, consider the following:
+- Wider and deeper networks store more information, however they may also be prone to overtraining.
+- Larger networks are more computationally intensive to train.
+- You will probably want to adjust your hidden layer width to be similar or slightly larger than your input vector size.
+
+
+
+
 
 <img width="400" alt="NNet_options" src="https://user-images.githubusercontent.com/4645150/133722327-51917cb3-3360-4b8b-9ed4-119cc3d72606.png">
