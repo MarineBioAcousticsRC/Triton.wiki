@@ -16,7 +16,7 @@ Warnings:
    * <a href="#NN2c">**Step 3: Classify Data**</a>
    * <a href="#NN2d">**Step 4: Post-Classification Options**</a>
 
-<a name='CT1'/>
+<a name='NN1'/>
 
 # How It Works 
 This tool is designed for acousticians who are not experts in machine learning but wish to use basic deep neural networks as classifiers for signals of interest. These signals must be represented as vectors. One or more of three possible features are expected: Spectra, waveforms, and inter-click (or inter-detection) distributions. (However, it is possible to pass in whatever features you want as long as the  vectors have the expected names, more on that below). 
@@ -27,7 +27,7 @@ It is configured for 2 possible options:
 
 * Bin-level learning and classification: In this case, the tool will label averages of multiple detections. The process is similar but additional logic is implemented to keep track of the original detections used in each average.
 
-<a name='CT2'/>
+<a name='NN2'/>
 
 # How To Use It 
 
@@ -44,7 +44,7 @@ e.g. MyTypes\CuviersBeakedWhale <br />
 
 If you have obtained folder structure with output files from the Cluster Tool Remora, you can proceed directly to the first menu item. 
 
-<a name='CT2a'/>
+<a name='NN2a'/>
 
 ## Step 1: Make Train and Test Sets
 
@@ -79,7 +79,7 @@ If you are manually creating these files, you can put whatever you want into the
 
 Triton⁩ ▸ ⁨Remoras⁩ ▸ ⁨NNet⁩ ▸ ⁨funs⁩ ▸ nn_fn_TPWS_input.m
 
-<a href="#NN2b">
+<a name='NN2b'/>
 
 ## Step 2: Train Network
 The output of step 1 will create 3 files, one each for training, testing and validation. The tool will try to pre-populate the file names from the previous step in this window, unless you have closed the session since running step 1.
@@ -116,13 +116,13 @@ This is an image of the final state of the training gui, a Matlab built-in tool 
 2) _\*ConfusionTrain.png & \*ConfusionTest.png_ 
 These confusion matrices can help you understand where your network is working well or failing to distinguish things. Training confusion should not be reported as a final result, but can be useful for troubleshooting. Test (a.k.a. evaluation) confusion is more important, because it applies to data that the network did not see during training. Be aware that performance on subsequent datasets (e.g. if you apply this network to an entire new dataset) may differ substantially.
 
-&emsp;<img width="200" alt="NNet_confusion" src="https://user-images.githubusercontent.com/4645150/133845378-509ba64a-dee7-40a9-86e9-da06071b78f8.png">
+&emsp;<img width="400" alt="NNet_confusion" src="https://user-images.githubusercontent.com/4645150/133845378-509ba64a-dee7-40a9-86e9-da06071b78f8.png">
 
 3) _\*Classification_accuracy.png_ 
 This plot shows how classification accuracy relates to the probability score output by the network. In general, probability scores tell you something about the likelihood, according to the network, that a detection is correctly classified. For instance a detection labeled "beaked whale" with a likelihood near 1 is more likely to be a correct label than one with a likelihood near 0. In practice the minimum probability you will see is equal to 1 divided by the number of training classes. By removing labels with poor probability, classification accuracy can improve, but some detections that don't match any class well will end up unlabeled. 
 All of this said, **probability scores are not a substitute for classifier confidence**. Please read up on this elsewhere for a more thorough treatment of this important caveat.
 
-&emsp;<img width="200" alt="NNet_accuracy" src="https://user-images.githubusercontent.com/4645150/133846301-ffebac49-0a57-43e3-bb61-e7c61657a534.png">
+&emsp;<img width="400" alt="NNet_accuracy" src="https://user-images.githubusercontent.com/4645150/133846301-ffebac49-0a57-43e3-bb61-e7c61657a534.png">
 
 4) _\*Training_Data.png_, _\*Test_Data.png_, _\*Classified_Test.png_, _\*Misclassified_Test.png_  
 These plots show you what the training data and test data looked like as vectors concatenated into matrices for each species. These allow you to compare the true labels to how the neural network classified the data, to help you understand what issues could be addressed to improve performance. The _Misclassified_Test_ image helps highlight the detections that were misclassified. For instance, if a spectrum is plotted under "Sperm whale" then it was labeled as sperm whale by the network, but should have been labeled as something else according to the "true" labels for the test set. If a panel is empty, then there were no misclassifications in that category. 
@@ -136,20 +136,22 @@ Left: Test classifications, Right: Misclassifications.
 
 Known Issue: These plots do not yet track the edges of your vectors when using multiple inputs, and normalization may fail, resulting in bad plots with problematic colormapping. This does not affect actual performance.
 
-<a href="#NN2c">
+<a name='NN2c'/>
 
 ## Step 3: Classify Data
 
 Now that you have a trained network, you are ready to classify new data. If you have trained a network on detections, then this tool expects [TPWS files](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) as input. If you have trained it on bins, then it expects output from [Cluster Bins](https://github.com/MarineBioAcousticsRC/Triton/wiki/Cluster-Tool#CT2b). The tool also requires you to specify the location of the trained network file. 
 
-<img width="300" alt="Classify_gui" src="https://user-images.githubusercontent.com/4645150/133860017-0340ae67-92ac-4e14-9c16-0c2ddf8639c6.png">
+<img width="400" alt="Classify_gui" src="https://user-images.githubusercontent.com/4645150/133860017-0340ae67-92ac-4e14-9c16-0c2ddf8639c6.png">
 
 **Tip:** Watch out for differences between the shape of the data you used to train the network, and the shape of any new data you want to classify. For instance, if you trained the network on 100 point spectra, it will not run on inputs any other size. Differences in band pass filters, or bin size, etc will cause problems. Make sure that the same processing was applied to the training data and all subsequent data being classified.
+
+<a name='NN2d'/>
 
 ## Step 4: Post-classification Options
 The only post classification option currently implemented is exporting labels. This step will output ID1.mat files for use with detEdit or other subsequent analyses. Files contain a vector called "zID" consisting of 3 columns [detection time, detection label, probability score]. 
 
-<img width="200" alt="NNet_options" src="https://user-images.githubusercontent.com/4645150/133722327-51917cb3-3360-4b8b-9ed4-119cc3d72606.png">
+<img width="300" alt="NNet_options" src="https://user-images.githubusercontent.com/4645150/133722327-51917cb3-3360-4b8b-9ed4-119cc3d72606.png">
 
 Please note: In the bin-level case, these files will contain detection level labels for all detections which were included in labeled bins. 
 
