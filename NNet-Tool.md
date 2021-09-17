@@ -69,15 +69,26 @@ The output of step 1 will create 3 files, one each for training, testing and val
 
 <img width="593" alt="TrainNet" src="https://user-images.githubusercontent.com/4645150/133722227-4eff1b78-6a60-462f-b670-46bccc3b8553.png">
 
-The network designs created with this tool are very simple, but generally effective. The network will consist of 1 input layer, and one output layer, with N fully-connected hidden layers in between. All hidden layers are of the same width. We recommend using 4 hidden layers in Matlab versions 2019 and prior, because in our experience >4 layers will fail to learn. In recent Matlab versions (2020+) more hidden layers are effective due to changes in how networks are initialized, and deeper networks may succeed. It is standard practice to use layer sizes which are a power of 2 (e.g. 128, 256, 512...) however in practice we have not noticed efficiency differences between powers of 2 and nearby round numbers (e.g. 250 vs. 256). 
+The network designs created with this tool are very simple, but generally effective. The network will consist of 1 input layer, and 1 output layer, with N fully-connected hidden layers in between. All hidden layers are the same width. We recommend using 4 hidden layers in Matlab versions 2019 and prior, because in our experience >4 layers will fail to learn. In recent Matlab versions (2020+) more hidden layers are effective due to changes in how networks are initialized, and deeper networks may succeed. It is standard practice to use layer sizes which are a power of 2 (e.g. 128, 256, 512...) however in practice we have not noticed efficiency differences between powers of 2 and nearby round numbers (e.g. 250 vs. 256). 
 
 When choosing your parameters, consider the following:
-- Wider and deeper networks store more information, however they may also be prone to overtraining.
-- Larger networks are more computationally intensive to train.
-- You will probably want to adjust your hidden layer width to be similar or slightly larger than your input vector size.
+* Wider and deeper networks store more information, however they may also be prone to overtraining.
+* Larger networks are more computationally intensive to train.
+* You will probably want to adjust your hidden layer width to be similar or slightly larger than your input vector size.
+* Dropout is a parameter that controls overtraining and improves the ability of your model to generalize to new data. 50% is standard.
+* If you have 1000 training examples, a batch size of 10, and run 20 epochs then the neural network will iterate through 100 (1000/100) steps in each epoch, and will run until it stops learning, or completes 20 epochs. In each epoch, all training examples are fed in, but the order is shuffled. A common batch size is the square root of your training set size, but this is a highly-debated parameter.
+* If the network performance on the validation set starts to deteriorate (a sign of overtraining), the network will quit training before completing all epochs.
+* There are many other tunable parameters in deep nets and alternative configurations which are not adjustable through the gui, but can be modified in the underlying scripts if you are Matlab savvy.
+
+***Step 2 Outputs:
+Files:
+1) A .txt diary file will be created, this file can be opened with any text editor, and will give you valuable information on the technical details of your network design and parameterization, details on how the network learned with each iteration/epoch, and final overall accuracy and confusion when evaluated on the test set.
+2) 
+Plots:
+1) \*_TrainingProgress.png This is an image of the final state of the training gui, a Matlab builtin tool which will appear and update in real time during network training
+
+![H_61_120dB_95Prune_10PercExtra_noNormTraining_progress](https://user-images.githubusercontent.com/4645150/133844580-5e766cd0-d5fc-463e-9539-2da4e3add1c0.png)
 
 
 
-
-
-<img width="400" alt="NNet_options" src="https://user-images.githubusercontent.com/4645150/133722327-51917cb3-3360-4b8b-9ed4-119cc3d72606.png">
+<img width="200" alt="NNet_options" src="https://user-images.githubusercontent.com/4645150/133722327-51917cb3-3360-4b8b-9ed4-119cc3d72606.png">
