@@ -33,6 +33,6 @@ Make Train and Test Sets
 The easiest way begin with this Remora is to work with output from the Cluster Tool remora, which is automatically configured as expected. The Cluster Tool option [save individual cluster files for classifier training](https://github.com/MarineBioAcousticsRC/Triton/wiki/Cluster-Tool#save-individual-cluster-files-for-classifier-training) outputs a directory containing one folder per signal category.
 
 e.g. My Types\CuviersBeakedWhale <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;\GervaisBeakedWhale <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;\SpermWhale <br />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;\RissosDolphin <br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;\GervaisBeakedWhale <br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;\SpermWhale <br />
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;\RissosDolphin <br />
