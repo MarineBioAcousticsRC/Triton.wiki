@@ -30,4 +30,4 @@ This tool is designed for acousticians who are not experts in machine learning b
 
 Make Train and Test Sets
 
-The easiest way begin with this Remora is to work with output from the Cluster Tool remora, which is automatically configured as expected. The Cluster Tool produces <a name='CT2d_ind'/>
+The easiest way begin with this Remora is to work with output from the Cluster Tool remora, which is automatically configured as expected. The Cluster Tool option [save individual cluster files for classifier training](https://github.com/MarineBioAcousticsRC/Triton/wiki/Cluster-Tool#save-individual-cluster-files-for-classifier-training)
