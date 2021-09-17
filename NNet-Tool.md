@@ -62,7 +62,8 @@ Details are given in tooltips if you hover your cursor over the various field na
 &emsp;<img width="400" alt="Make_train_test" src="https://user-images.githubusercontent.com/4645150/133722049-abdc657a-e263-4960-a308-fb665043eb43.png">
 
 _Additional info for those trying to input data from a nonstandard pipeline_
-*Detection level input files* are expected to contain the following variables:
+
+**Detection level input files** are expected to contain the following variables:
 
 `trainTimes` - Event times as Nx1 vector of Matlab datenumbers, where N = the number of detections.
 
@@ -74,7 +75,7 @@ _Additional info for those trying to input data from a nonstandard pipeline_
 
 If you are manually creating these files, you can put whatever you want into these vectors. No signal processing will be done on them at this stage. This is the easiest way to get your own data into this pipeline without 
 
-*Bin level input files* are expected to be constructed by the Cluster Tool and have a more complex structure. Bin-level inputs can be created without clustering from labeled TPWS files. This functionality is not yet available in a gui, but an example script to get you started can be found here:
+**Bin level input files** are expected to be constructed by the Cluster Tool and have a more complex structure. Bin-level inputs can be created without clustering from labeled TPWS files. This functionality is not yet available in a gui, but an example script to get you started can be found here:
 
 Triton⁩ ▸ ⁨Remoras⁩ ▸ ⁨NNet⁩ ▸ ⁨funs⁩ ▸ nn_fn_TPWS_input.m
 
@@ -133,13 +134,17 @@ These plots show you what the training data and test data looked like as vectors
 
 Left: Test classifications, Right: Misclassifications.
 
+Known Issue: These plots do not yet track the edges of your vectors when using multiple inputs, and normalization may fail, resulting in bad plots with problematic colormapping. This does not affect actual performance.
 
 <a href="#NN2c">
 
 ## Step 3: Classify Data
 
-Now that you have a trained network, you are ready to classify new data. If you have trained a network on detections, then this tool expects [TPWS files](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) as input. If you have trained it on bins, then it expects output from [Cluster Bins](https://github.com/MarineBioAcousticsRC/Triton/wiki/Cluster-Tool#CT2b). 
+Now that you have a trained network, you are ready to classify new data. If you have trained a network on detections, then this tool expects [TPWS files](https://github.com/MarineBioAcousticsRC/DetEdit/wiki/How-It-Works#2-make-tpws-files-start-time-peak-to-peak-amplitude-waveform-and-spectra-parameters) as input. If you have trained it on bins, then it expects output from [Cluster Bins](https://github.com/MarineBioAcousticsRC/Triton/wiki/Cluster-Tool#CT2b). The tool also requires you to specify the location of the trained network file. 
 
+<img width="300" alt="Classify_gui" src="https://user-images.githubusercontent.com/4645150/133860017-0340ae67-92ac-4e14-9c16-0c2ddf8639c6.png">
+
+**Tip:** Watch out for differences between the shape of the data you used to train the network, and the shape of any new data you want to classify. For instance, if you trained the network on 100 point spectra, it will not run on inputs any other size. Differences in band pass filters, or bin size, etc will cause problems. Make sure that the same processing was applied to the training data and all subsequent data being classified.
 
 ## Step 4: Post-classification Options
 The only post classification option currently implemented is exporting labels. This step will output ID1.mat files for use with detEdit or other subsequent analyses. Files contain a vector called "zID" consisting of 3 columns [detection time, detection label, probability score]. 
@@ -151,6 +156,5 @@ Please note: In the bin-level case, these files will contain detection level lab
 For example: A 5 minute time window might contain 5,000 clicks. Of those, 4500 were good quality, and formed a cluster, while 500 were poor quality, and were not included in the cluster. The neural network labels the cluster as "Cuvier's beaked whale". In this case, zID will contain 4500 time stamps and labels for the clicks included in the cluster. They will all be assigned the same probability, which is actually the _bin label_ probability. If you use this ID file in conjunction with the original TPWS files, you can use the set difference to understand which detections are not labeled.
 
 ```[timeUnlabeled, idxUnlabeled] = setdiff(MTT,zID(:,1));```
-
 
 
