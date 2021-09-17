@@ -59,11 +59,24 @@ This window will help you partition your data into balanced, independent trainin
 
 Details are given in tooltips if you hover your cursor over the various field names. 
 
-<img width="400" alt="Make_train_test" src="https://user-images.githubusercontent.com/4645150/133722049-abdc657a-e263-4960-a308-fb665043eb43.png">
+&emsp;<img width="400" alt="Make_train_test" src="https://user-images.githubusercontent.com/4645150/133722049-abdc657a-e263-4960-a308-fb665043eb43.png">
 
-Detailed input file information:
-Detection-level inputs can be created relatively easily: 
+_Additional info for those trying to input data from a nonstandard pipeline_
+*Detection level input files* are expected to contain the following variables:
 
+`trainTimes` - Event times as Nx1 vector of Matlab datenumbers, where N = the number of detections.
+
+`trainMSN` - NxM matrix of detection waveform envelopes, where M is the length of the waveform envelopes. Use zero padding/truncation if needed to achieve the same length.
+
+`trainMSP` - NxP matrix of detection spectra, where M is the number of spectral bins.
+
+`TPWSname` - Name of the original data file. This only used for tracking where the data originated.
+
+If you are manually creating these files, you can put whatever you want into these vectors. No signal processing will be done on them at this stage. This is the easiest way to get your own data into this pipeline without 
+
+*Bin level input files* are expected to be constructed by the Cluster Tool and have a more complex structure. Bin-level inputs can be created without clustering from labeled TPWS files. This functionality is not yet available in a gui, but an example script to get you started can be found here:
+
+Triton⁩ ▸ ⁨Remoras⁩ ▸ ⁨NNet⁩ ▸ ⁨funs⁩ ▸ nn_fn_TPWS_input.m
 
 <a href="#NN2b">
 
@@ -95,30 +108,29 @@ When choosing your parameters, consider the following:
 #### Plots
 
 1) _\*TrainingProgress.png_ 
-
 This is an image of the final state of the training gui, a Matlab built-in tool which will appear and update in real time during network training
 
-<img width="400" alt="NNet_training" src="https://user-images.githubusercontent.com/4645150/133844580-5e766cd0-d5fc-463e-9539-2da4e3add1c0.png">
+&emsp;<img width="400" alt="NNet_training" src="https://user-images.githubusercontent.com/4645150/133844580-5e766cd0-d5fc-463e-9539-2da4e3add1c0.png">
 
 2) _\*ConfusionTrain.png & \*ConfusionTest.png_ 
-
 These confusion matrices can help you understand where your network is working well or failing to distinguish things. Training confusion should not be reported as a final result, but can be useful for troubleshooting. Test (a.k.a. evaluation) confusion is more important, because it applies to data that the network did not see during training. Be aware that performance on subsequent datasets (e.g. if you apply this network to an entire new dataset) may differ substantially.
 
-<img width="200" alt="NNet_confusion" src="https://user-images.githubusercontent.com/4645150/133845378-509ba64a-dee7-40a9-86e9-da06071b78f8.png">
+&emsp;<img width="200" alt="NNet_confusion" src="https://user-images.githubusercontent.com/4645150/133845378-509ba64a-dee7-40a9-86e9-da06071b78f8.png">
 
 3) _\*Classification_accuracy.png_ 
 This plot shows how classification accuracy relates to the probability score output by the network. In general, probability scores tell you something about the likelihood, according to the network, that a detection is correctly classified. For instance a detection labeled "beaked whale" with a likelihood near 1 is more likely to be a correct label than one with a likelihood near 0. In practice the minimum probability you will see is equal to 1 divided by the number of training classes. By removing labels with poor probability, classification accuracy can improve, but some detections that don't match any class well will end up unlabeled. 
 All of this said, **probability scores are not a substitute for classifier confidence**. Please read up on this elsewhere for a more thorough treatment of this important caveat.
 
-<img width="200" alt="NNet_accuracy" src="https://user-images.githubusercontent.com/4645150/133846301-ffebac49-0a57-43e3-bb61-e7c61657a534.png">
+&emsp;<img width="200" alt="NNet_accuracy" src="https://user-images.githubusercontent.com/4645150/133846301-ffebac49-0a57-43e3-bb61-e7c61657a534.png">
 
 4) _\*Training_Data.png_, _\*Test_Data.png_, _\*Classified_Test.png_, _\*Misclassified_Test.png_  
 These plots show you what the training data and test data looked like as vectors concatenated into matrices for each species. These allow you to compare the true labels to how the neural network classified the data, to help you understand what issues could be addressed to improve performance. The _Misclassified_Test_ image helps highlight the detections that were misclassified. For instance, if a spectrum is plotted under "Sperm whale" then it was labeled as sperm whale by the network, but should have been labeled as something else according to the "true" labels for the test set. If a panel is empty, then there were no misclassifications in that category. 
 
-These plots take some getting used to. In the example below, the network was trained on spectra and waveform envelopes. The bottom half of each subplot shows the concatenated spectra, and the top shows the concatenated waveform envelopes. Values have been normalized for plotting purposes.
+&emsp;These plots take some getting used to. In the example below, the network was trained on spectra and waveform envelopes. The bottom half of each subplot shows the concatenated spectra, and the top shows the concatenated waveform envelopes. Values have been normalized for plotting purposes.
 
 <img width="400" alt="NNet_TestClassifications" src="https://user-images.githubusercontent.com/4645150/133850676-0409ab66-e3ea-412d-bd0f-4f54867c2561.png">
 <img width="400" alt="NNet_Missclassifications" src="https://user-images.githubusercontent.com/4645150/133854163-3e89349a-fea0-42fa-a40b-c6c34a638ba6.png">
+
 Left: Test classifications, Right: Misclassifications.
 
 
@@ -135,6 +147,7 @@ The only post classification option currently implemented is exporting labels. T
 <img width="200" alt="NNet_options" src="https://user-images.githubusercontent.com/4645150/133722327-51917cb3-3360-4b8b-9ed4-119cc3d72606.png">
 
 Please note: In the bin-level case, these files will contain detection level labels for all detections which were included in labeled bins. 
+
 For example: A 5 minute time window might contain 5,000 clicks. Of those, 4500 were good quality, and formed a cluster, while 500 were poor quality, and were not included in the cluster. The neural network labels the cluster as "Cuvier's beaked whale". In this case, zID will contain 4500 time stamps and labels for the clicks included in the cluster. They will all be assigned the same probability, which is actually the _bin label_ probability. If you use this ID file in conjunction with the original TPWS files, you can use the set difference to understand which detections are not labeled.
 
 ```[timeUnlabeled, idxUnlabeled] = setdiff(MTT,zID(:,1));```
