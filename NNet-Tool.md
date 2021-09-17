@@ -111,7 +111,7 @@ When choosing your parameters, consider the following:
 1) _\*TrainingProgress.png_ 
 This is an image of the final state of the training gui, a Matlab built-in tool which will appear and update in real time during network training
 
-&emsp;<img width="400" alt="NNet_training" src="https://user-images.githubusercontent.com/4645150/133844580-5e766cd0-d5fc-463e-9539-2da4e3add1c0.png">
+&emsp;<img width="400" alt="NNet_training" src="https://user-images.githubusercontent.com/4645150/133862250-bea1f0fb-1a0b-41b6-b993-fbd7215e7224.png">
 
 2) _\*ConfusionTrain.png & \*ConfusionTest.png_ 
 These confusion matrices can help you understand where your network is working well or failing to distinguish things. Training confusion should not be reported as a final result, but can be useful for troubleshooting. Test (a.k.a. evaluation) confusion is more important, because it applies to data that the network did not see during training. Be aware that performance on subsequent datasets (e.g. if you apply this network to an entire new dataset) may differ substantially.
