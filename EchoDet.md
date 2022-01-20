@@ -12,7 +12,7 @@ EchoDet is a piece of MATLAB software developed as a remora for Triton. It was c
    * <a href = "#CT2b">**2.2 Thresholds**</a>
 * <a href = "#CT2c">**2.3 Run Detector**</a>
 1. <a href="#CT3">**Post-Detection Options**</a>
-   * <a href="#CT3a">**3.1 Make ID File from EchoDet Output**</a>
+   * <a href="#CT3a">**3.1 Create ID File Per Folder**</a>
 
 
 <a name='CT1'/>
@@ -43,10 +43,14 @@ This will open the main window for EchoDet, allowing the user to specify setting
 
 The load/save path section requires the following:
 **Input Folder-** File path to the input data (should be in format '.xwav')
+
 **Output Folder-** Path to output directory where files will be saved
+
 **Echosounder Template-** Path to template echosounder timeseries (should be a '.mat' file)
+
 **Transfer Function-** Path to the transfer function used for your input files
-** Deployment Name-** Prefix of the input data files; this is used to find input files and to name output files. 
+
+**Deployment Name-** Prefix of the input data files; this is used to find input files and to name output files. 
 
 The echoDet remora comes with a built-in echosounder template, which can be found in the Remora files. To navigate to this template, use the following path:
 
@@ -65,12 +69,19 @@ Thresholds for the echosounder detector can be modified to improve detector perf
 Modifiable thresholds include the following:
 
 **Low Frequency Cutoff (Hz)-** Low frequency cutoff in Hz for filtering the data (i.e., data below this frequency will not be considered by the detector).
-**High Frequency Cutoff (Hz)-** Data above this frequency will not be considered by the detector. 
-** Corr Thresh (perc) and Corr Thresh (Csq Value)-** Thresholds for correlation between the template and incoming signals. The perc threshold specifies the percentile threshold input signals need to pass in order to be retained (i.e., for a given set of input signals with respective correlations to the template, only those above the median level of correlation within the set will be retained, for base settings). The Csq Value threshold sets the threshold for correlation similarity (squared) between the signal and template. The baseline for this is 50^2. These thresholds should not need to be modified. 
+
+**High Frequency Cutoff (Hz)-** Data above this frequency will not be considered by the detector.
+ 
+**Corr Thresh (perc) and Corr Thresh (Csq Value)-** Thresholds for correlation between the template and incoming signals. The perc threshold specifies the percentile threshold input signals need to pass in order to be retained (i.e., for a given set of input signals with respective correlations to the template, only those above the median level of correlation within the set will be retained, for base settings). The Csq Value threshold sets the threshold for correlation similarity (squared) between the signal and template. The baseline for this is 50^2. These thresholds should not need to be modified. 
+
 **ICI Range (sec)-** Sets the allowable inter 'click' interval (i.e. timing between echosounder pulses, hereafter ICI) range for detections, in seconds. Detections with spacings outside of this range will be removed.
+
 **ICI Mode Pad (sec)-** In addition to range limitations, detections of echosounders are pruned based on similarity to the modal ICI value in a given raw file. Mode pad sets the padding (in seconds) that you want to allow around the modal value for signals to be retained. With base settings, if the modal value was 2 seconds, allowable values would be from 1.9-2.1 seconds. 
+
 **Detection gap (sec)-** Allowable gap between detections. Currently set at 0.05 seconds, which helps mitigate echos of a given pulse being detected along with the original pulse. 
+
 **RL Threshold-** Received level threshold (dB peak to peak amplitude) between signal and preceding noise. Currently set to a very low value as to be effectively 'off'. However, may be helpful for some datasets. If desired, a value between 2-5 dBpp may be most effective. 
+
 
 <a name='CT2c'/>
 
@@ -87,17 +98,29 @@ When the detector is done running, it will print a message that says 'Done Runni
 Output files contain the following:
 
 **dataSeg_final-** Timeseries of all detections
+
 **noiseSeg_final-** Timeseries of noise sample from directly before each detection
+
 **detDur_final-** Duration of detected signal (MATLAB datenum format)
+
 **ED_stTimes_final-** Start times for each detection (MATLAB datenum format)
+
 **f-** Frequency vector corresponding to saved spectra (kHz)
+
 **keepCorr_final-** Correlation squared values for each detection
+
 **keepWV_final-** Waveform envelope of all detections
+
 **p-** Structure with all settings used for the detector
+
 **spData_final-** Spectra of all detections
+
 **spNoise_final-** Spectra of noise sample from directly before each detection
+
 **ICI_final-** ICI for all detections (seconds)
+
 **ICI_mode-** Modal ICI for each raw file evaluated
+
 **ppSignal_final-** Received level (dBpp) for all detections
 
 
@@ -109,11 +132,11 @@ The following are current options for post-processing available in EchoDet.
 
 <a name='CT3a'/>
 
-### 3.1 Make ID File from EchoDet Output
+### 3.1 Create ID File Per Folder
 
 This functionality allows the user to make ID files that can be converted for use in LabelVis in order to evaluate detector performance. ID files refers to a file type ending in 'ID*.mat' which contain labels and times for detections in a dataset. In this case, an input folder of echo.mat files is converted into a single ID.mat file. 
 
-From the EchoDet drop down menu, choose ‘Make ID File from EchoDet Output’.
+From the EchoDet drop down menu, choose ‘Create ID File Per Folder’.
  
 ![init_window](https://user-images.githubusercontent.com/40473398/150433083-1a6b8803-5277-4d03-a172-faffa00aef30.PNG)
 
