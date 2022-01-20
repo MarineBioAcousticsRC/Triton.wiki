@@ -2,7 +2,7 @@
 
 Welcome to EchoDet!
 
-EchoDet is a piece of MATLAB software developed as a remora for Triton. It was created to detect high frequency, short duration pings produced by echosounders in acoustic datasets. The detector works by comparing a template echosounder timeseries (normalized waveform envelope) to that of raw data passed through the detector. The purpose of this detector, at present, is not to get every echosounder pulse but rather to get most high-amplitude pulses in order to get an encounter-level sense of when echosounders are present and, additionally, to have data on the signals themselves from which to pull information about signal amplitude during a given encounter. Additional thresholds such as low and high frequency filter cutoffs, inter-pulse interval (i.e., the timing between successive echosounder pings) limits, and gap between detections can be used and modified to improve detector results. The remora includes a post-detection option of creating ID files for use in [[LabelVis|LabelVis]].
+EchoDet is a piece of MATLAB software developed as a remora for Triton. It was created to detect high frequency, short duration pings produced by echosounders in acoustic datasets. The detector works by comparing a template echosounder timeseries (normalized waveform envelope) to that of raw data passed through the detector. Additional thresholds such as low and high frequency filter cutoffs, inter-pulse interval (i.e., the timing between successive echosounder pings) limits, and gap between detections can be used and modified to improve detector results. The remora includes a post-detection option of creating ID files for use in [[LabelVis|LabelVis]].
 
 
 
