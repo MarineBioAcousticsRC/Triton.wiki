@@ -10,7 +10,7 @@ EchoDet is a piece of MATLAB software developed as a remora for Triton. It was c
 1. <a href="#CT2">**Run Echosounder Detector**</a>
    * <a href = "#CT2a">**2.1 Load/Save Paths**</a>
    * <a href = "#CT2b">**2.2 Thresholds**</a>
-* <a href = "#CT2c">**2.3 Run Detector**</a>
+   * <a href = "#CT2c">**2.3 Run Detector**</a>
 1. <a href="#CT3">**Post-Detection Options**</a>
    * <a href="#CT3a">**3.1 Create ID File Per Folder**</a>
 
