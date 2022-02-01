@@ -12,3 +12,5 @@
   * [Neural Net Tool](NNet-Tool)
   * [Soundscape Metrics](Soundscape-Metrics)
   * [Blue Whale Detector](Blue-Whale-Detector)
+  * [LabelVis](LabelVis)
+  * [EchoDet](EchoDet)
