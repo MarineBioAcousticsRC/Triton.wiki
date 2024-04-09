@@ -10,7 +10,7 @@
   * [SPICE Detector](SPICE-Detector)
   * [Cluster Tool](Cluster-Tool)
   * [Neural Net Tool](NNet-Tool)
-  * [Family Delimitation Tool](Family-Delimitation-Tool)
+  * [Taxonomic Family Delimitation](Taxonomic-Family-Delimitation)
   * [Soundscape Metrics](Soundscape-Metrics)
   * [Blue Whale Detector](Blue-Whale-Detector)
   * [LabelVis](LabelVis)
