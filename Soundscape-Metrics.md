@@ -2,7 +2,7 @@
 
 Soundscape Metrics - developed for the NOAA National Marine Sanctuaries SanctSound Project  
 
-This Triton Remora calculates long-term spectral averages (LTSAs) from audio recordings with user defined time and frequency resolution. These LTSAs can then be read to compute soundscape metrics such as power spectral density, third-octave levels, octave levels and broadband levels over longer, user-specified time bins.
+This Triton Remora calculates long-term spectral averages (LTSAs) from audio recordings with user defined time and frequency resolution. These LTSAs can then be read to compute soundscape metrics such as power spectral density, third-octave levels, octave levels, broadband levels, and hybrid millidecade over longer, user-specified time bins.
 
 1. <a href="#SH1">**Installation**</a>
 1. <a href="#SH2">**Remora: Soundscape Metrics**</a>
@@ -83,7 +83,6 @@ The pulldown menu for REMORA Soundscape Metrics has 4 options:
 
 #### Debugging Notes
 * Stepping into the Soundscape Metrics Remora code, sm_mk_ltsa.m is the primary code that makes the soundscape LTSAs. From this code a variety of other functions are called and used, but this is a good starting point to debug error messages.
-* IMPROVEMENT: (should be implemented in the code, but if not) check line 153 (to jump to correct location in xwav file) of sm_calc_ltsa.m - uncomment lines 155-156 otherwise the if/else statement breaks the code
 
 ### Step 2: Compute Soundscape Metrics
 
@@ -104,10 +103,11 @@ CAUTION: output as LTSA not yet implemented – should be expanded to two output
 * Define averaging resolution in time and frequency (default 1 h, i.e. 3600 seconds; 1 Hz)
 * Define what percentage of coverage the average needs to have (e.g. default 3600 seconds average; 50% coverage means that at least 1800 seconds need to be available for the average to be computed); 
 IMPROVEMENT: check which portion of the average is available and whether that is representative of the time period
-CAUTION: this setting doesn't always save when loading in saved parameter settings, so check this setting especially when loading in parameter settings
-* Select all analysis types to be computed; (default none selected, suggested selected all: Broadband Level, Octave Level, Third Octave Level, Power Spectral Density)
+CAUTION: this setting doesn't always save when loading in saved parameter settings, so check this setting especially when loading in saved parameter settings
+* Select all analysis types to be computed; (default none selected, suggested selected all: Broadband Level, Octave Level, Third Octave Level, Power Spectral Density, Hybrid Millidecade)
 * Select averaging type to be computed; (default none selected, suggested: median and percentiles) – calculation based on arithmetic computation for mean, median and percentiles within the averaging time period / frequency bin
 IMPROVEMENT: add logarithmic mean calculation as a user option
+* When calculating Hybrid Millidecade, you must also select Power Spectral Density with the median averaging type because Hybrid Millidecade calculations use the Power Spectral Density in the calculations.
 * Select removal of erroneous data; IMPROVEMENT: Remove Disk Writes HARP option available, other options not yet available
 <a name='SH2b3'/>
 
@@ -125,12 +125,11 @@ IMPROVEMENT: add logarithmic mean calculation as a user option
 * Optional “Save/Load Settings”; advisable to save settings for future documentation; 
 however, log file is also written when computation starts
 
-![pic4](https://user-images.githubusercontent.com/24683351/75918580-dab4ef80-5e10-11ea-84c9-cd975cb5bcdc.PNG)
+![cmpt_soundscape_image](https://github.com/user-attachments/assets/b653a6b4-d128-4646-845f-3377e43ee539)
 
 #### Debugging Notes
 * Stepping into the Soundscape Metrics Remora code, sm_cmpt_metrics.m is the primary code that computes the soundscape metrics from the soundscape LTSAs created in step 1. This code calls and uses a variety of other functions, but is a good starting point to debug any errors.
-* IMPROVEMENT (should be implemented in the code, but if not): Ensure the function dbSerialDateToISO8601.m is included in the cmpt folder of the Soundscape Metrics code. If it is not, it can be found in the Triton -> Remoras -> Tethys -> MatlabClient -> db folder and copied to the Soundscape Metrics cmpt folder.
-* Overall, "Compute Soundscape Metrics" can be a bit sensitive, so many errors resolve when stopped in debugger and stepped through line by line. Walking the code through lines giving error messages sometimes fixes the errors all together.
+
 
 
 
