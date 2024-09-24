@@ -80,10 +80,12 @@ The pulldown menu for REMORA Soundscape Metrics has 4 options:
 * 32 versus 64 bit depth for byte location directory; smaller bit depth in “standard” LTSA when using higher compression factors (e.g. 5s / 100 Hz resolution for 100 kHz Nyquist data).
 * Integer versus floating point (single) values for spectral values.
 
-<a name='SH2b'/>
+<a name='SH2a5'/>
 
 #### Debugging Notes
 * Stepping into the Soundscape Metrics Remora code, sm_mk_ltsa.m is the primary code that makes the soundscape LTSAs. From this code a variety of other functions are called and used, but this is a good starting point to debug error messages.
+
+<a name='SH2b'/>
 
 ### Step 2: Compute Soundscape Metrics
 
@@ -128,12 +130,16 @@ however, log file is also written when computation starts
 
 ![cmpt_soundscape_image](https://github.com/user-attachments/assets/b653a6b4-d128-4646-845f-3377e43ee539)
 
+<a name='SH2b5'/>
+
 #### Soundscape Metric Units
 * Power spectral density in dB re 1uPa^2/Hz
 * Broadband level in dB re 1uPa
 * Octave band level in dB re 1uPa
 * Third octave band level in dB re 1uPa
 * Hybrid millidecade in dB re 1uPa^2/Hz
+
+<a name='SH2b6'/>
 
 #### Debugging Notes
 * Stepping into the Soundscape Metrics Remora code, sm_cmpt_metrics.m is the primary code that computes the soundscape metrics from the soundscape LTSAs created in step 1. This code calls and uses a variety of other functions, but is a good starting point to debug any errors.
