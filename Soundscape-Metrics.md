@@ -17,7 +17,8 @@ This Triton Remora calculates long-term spectral averages (LTSAs) from audio rec
      * <a href="#SH2b2">**Data Analysis Parameter Settings**</a>
      * <a href="#SH2b3">**Data Calibration Settings**</a>
      * <a href="#SH2b4">**Save/Load Settings**</a>
-     * <a href="#SH2a5">**Debugging Notes**</a>
+     * <a href="#SH2b5">**Soundscape Metric Units**</a>
+     * <a href="#SH2b6">**Debugging Notes**</a>
 
 <a name='SH1'/>
 
@@ -107,7 +108,7 @@ CAUTION: this setting doesn't always save when loading in saved parameter settin
 * Select all analysis types to be computed; (default none selected, suggested selected all: Broadband Level, Octave Level, Third Octave Level, Power Spectral Density, Hybrid Millidecade)
 * Select averaging type to be computed; (default none selected, suggested: median and percentiles) – calculation based on arithmetic computation for mean, median and percentiles within the averaging time period / frequency bin
 IMPROVEMENT: add logarithmic mean calculation as a user option
-* When calculating Hybrid Millidecade, you must also select Power Spectral Density with the median averaging type because Hybrid Millidecade calculations use the Power Spectral Density in the calculations.
+* When calculating Hybrid Millidecade, you must also select Power Spectral Density with the median averaging type because Hybrid Millidecade calculations use the Power Spectral Density.
 * Select removal of erroneous data; IMPROVEMENT: Remove Disk Writes HARP option available, other options not yet available
 <a name='SH2b3'/>
 
@@ -126,6 +127,13 @@ IMPROVEMENT: add logarithmic mean calculation as a user option
 however, log file is also written when computation starts
 
 ![cmpt_soundscape_image](https://github.com/user-attachments/assets/b653a6b4-d128-4646-845f-3377e43ee539)
+
+#### Soundscape Metric Units
+* Power spectral density in dB re 1uPa^2/Hz
+* Broadband level in dB re 1uPa
+* Octave band level in dB re 1uPa
+* Third octave band level in dB re 1uPa
+* Hybrid millidecade in dB re 1uPa^2/Hz
 
 #### Debugging Notes
 * Stepping into the Soundscape Metrics Remora code, sm_cmpt_metrics.m is the primary code that computes the soundscape metrics from the soundscape LTSAs created in step 1. This code calls and uses a variety of other functions, but is a good starting point to debug any errors.
