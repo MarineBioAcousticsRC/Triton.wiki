@@ -13,6 +13,8 @@ The Triton Software Package is aimed at evaluating acoustic data that is usually
 * Decimate high sample rate data files and save as lower sample rate XWAVs to allow for easier analysis of low-frequency sounds, for example, baleen whale call analysis from ultrasonic data. 
 * Easily add user-developed features with the Remora tool.
 
+### Requirements
+The Triton base package requires Matlab's signal processing toolbox. Other toolboxes such as the deep learning toolbox may be required for some Remoras.
 
 ## Remoras
 
