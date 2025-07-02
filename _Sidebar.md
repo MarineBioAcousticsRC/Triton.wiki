@@ -15,3 +15,5 @@
   * [Blue Whale Detector](Blue-Whale-Detector)
   * [LabelVis](LabelVis)
   * [EchoDet](EchoDet)
+  * [TriHyb](TriHyb)
+
