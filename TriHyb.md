@@ -2,6 +2,8 @@
 
 **TriHyb** is a Triton-based Remora designed to produce minutely Hybrid Millidecade (HMD) soundscape products (Martin et al. 2021), in alignment with the current standard of the National Centers for Environmental Information (NCEI). These products can be used for diverse applications, such as studying different environments through sound analysis, identifying sound sources within underwater soundscapes, and comparing soundscapes between different locations. By examining minutely HMD products, users can visualize ambient sounds across a user-defined frequency band. **TriHyb** collects data from user-specified sites to generate daily netCDF files. From this output, time series plots can be generated to display average power spectral density (PSD) levels across deployments. 
 
+wiki created by: Miguel Gonzalez (UCSD)
+
 ## How it works!
 ### Step 1: Add TriHyb Remora to Triton 
 Learn how to download or clone the Triton repository with the TriHyb Remora repository in the [quick setup section](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#S1) and how to [add the Remora to Triton](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#step-4-add-remoras).
@@ -16,7 +18,7 @@ After opening, you will be shown a pop up that contains information on the HARP 
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/IMG_1246.png)
 
-With the Metadata Compiler, the user is able to input information on the HARPS they are looking at; the picture above gives an example of what some info should look like. The user can either manually type in information on their HARP or click on the **Import from .csv file**, which will grab information from any .csv file and import it into the corresponding section. It’s important that the headers on the file directly match the ones on the Remora so that it can distribute the information correctly.
+With the Metadata Compiler, the user is able to input information on the HARPS they are looking at; the picture above gives an example of what some info should look like. The user can either manually type in information on their HARP or click on the **Import from .xlsx file**, which will grab information from any .xlsx file and import it into the corresponding section. It’s important that the headers on the file directly match the ones on the Remora so that it can distribute the information correctly.
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Meta_data1029.PNG)
 
@@ -27,23 +29,23 @@ The picture above shows what a correctly formatted csv. file should look like. I
 * **Summary:** Summary of what dataset contains.
 * **History:** Who created the product.
 * **Source:** How data was conducted.
-* **Acknowledgment:** 
-* **Citation:** 
+* **Acknowledgment:** Acknowledgement for funders / supports / collaborators who contributed to the data. 
+* **Citation:** Citation for the dataset.
 * **Conventions:** 
 * **Creator Role:** Roles of the creators 
-* **ID:** 
+* **ID:** Identification of the organization who created the products. 
 * **Institution:** Institution where data comes from.
-* **Keywords:** 
-* **License:** 
+* **Keywords:** Keywords about the data produces
+* **License:** License number
 * **Product Version:** Version of the product
-* **References:**
-* **Comment:**
+* **References:** References that helped in computing the HMD products
+* **Comment:** Comments to include in metadata (depth of site location, elevator of sensor above seafloor, any information about the data that is needed)
 * **Creator Name:**  Name of creator 
 * **Creator URL:** Creator of project URL link 
 * **Publisher URL:** URL link to publisher 
 * **Instrument:** Name of the instrument
-* **Keywords Vocabulary:**
-* **Naming Authority:**
+* **Keywords Vocabulary:** GCMD Science Keywords
+* **Naming Authority:** NOAA National Centers for Environmental Information
 * **Publisher Name:** Name of Publisher 
 
 If you look next to the Metadata Compiler you will see another tab, **Compute HMD**. This is where you can input which data you are using as well as where your data output goes.
@@ -85,23 +87,22 @@ All natural sounds in the ocean consist of multiple frequencies with varying int
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/IMG_1249.png)
 
-<sub>**Figure 1: an example of a spectrograph that is created through the TriHyb remora. The legend that shows spectrum level (PSD) is in the box labeled A. Box B shows what a ship looks like on the graph when passing through the site. Box C is an example of what a whale calling looks like on the graph.**
+<sub>**Figure 1: An example of a spectrogram that is created through the TriHyb remora. The legend that shows spectrum level (PSD) is in the box labeled A. Box B shows what a ship looks like on the graph when passing through the site. Box C is an example of what a humpback whale calls looks like on the spectrogram.**
 
-This is an example of a spectrogram (Figure 1) generated using the TriHyb Remora. At low frequencies, ships generate intense spectrum levels. The colorbar to the right of the graph (Box A) shows the spectrum levels, bright yellow displaying the high amplitudes and dark blue displaying the lowest. The high-energy signal (Box B) is a ship passing by. As you can see, the intensity of the ship noise is represented by a bright yellow, which is high amplitude and can significantly disrupt marine mammal communication that is within the same frequency band. To give an example, it is even louder than an airplane flying over you, which can be disruptive. In the smaller red box (Box C), you can see a lower energy sound signal, which indicates humpback whale calls!
+This is an example of a spectrogram (Figure 1) generated using the TriHyb Remora. At low frequencies, ships generate intense noise. The color bar to the right of the graph (Box A) shows the spectrum levels, bright yellow displaying the high amplitudes and dark blue displaying the lowest. The high-energy signal (Box B) is a ship passing by. As you can see, the intensity of the ship noise is represented by a bright yellow, which is high amplitude and can significantly disrupt marine mammal communication that is within the same frequency band. To give an example, it is even louder than an airplane flying over you, which can be disruptive. In the smaller red box (Box C), you can see a lower energy sound signal, which indicates humpback whale calls!
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/031724spectragraph.PNG)
 
 <sub> **Figure 2: Shows a day where a lot of ships passed by our site on March 19, 2024.** FIX NOT RIGHT GRAPH
 
-This is another example graph (Figure 2), the data shows that on March 27, 2024 there were about 11 ships that passed the Channel Islands. Imagine if you heard that many airplanes pass by you each day. How can you be productive when all of these ships are passing at almost every moment of the day? 
-
+This is another example graph (Figure 2), the data shows that on March 27, 2024 there were about 11 ships that passed the Channel Islands. Imagine if you heard that many airplanes pass by you each day. How can you be productive and relaxed when all of these ships are passing at almost every moment of the day? 
 
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Combinedfrequencies500.PNG)
 
 <sub> **Figure 3: Shows a line graph that was created using the PSD averages from the remora. It shows average psd levels from our first CINMS deployment.** 
 
-In Figure 3, we show an example of a line graph created from the average Power Spectral Density (PSD) data produced by the Remora. The graph is plotted with frequency (Hz) on the x-axis and PSD levels on the y-axis. We typically focus on lower frequencies (10–100 Hz), as these are the frequencies commonly produced by ships. Additionally, blue whales also vocalize within these lower frequencies. As shown on the graph, the PSD levels are higher in the lower frequency range (left side), indicating stronger signals in that range.
+In Figure 3, we show an example of a line graph created from the average Power Spectral Density (PSD) data produced by the Remora. The graph is plotted with frequency (Hz) on the x-axis and PSD levels on the y-axis. As shown on the graph, the PSD levels are higher in the lower frequency range (left side), indicating stronger signals in that range, likely due to the intense ship traffic at the site that the data came from in the Santa Barbara Channel. 
 
 
 
