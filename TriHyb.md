@@ -2,3 +2,82 @@
 
 **TriHyb** is a Triton Remora designed to produce minutely Hybrid Millidecade (HMD) soundscape products (Martin et al., 2021), in alignment with the current standard of the National Center for Environmental Information (NCEI). These products can be used for diverse applications, such as studying different environments through sound analysis, identifying sound sources within underwater soundscapes, and comparing soundscapes between different locations. By examining minutely HMD products, users can visualize ambient sounds across a user-defined frequency band. **TriHyb** collects data from user-specified sites to generate daily netCDF files. From this output, time series plots can be generated to display average power spectral density (PSD) levels across deployments. 
 
+### Step 1: Add TriHyb Remora to Triton 
+Learn how to download or clone the Triton repository with the TriHyb Remora repository in the [quick setup section](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#S1) and how to [add the Remora to Triton](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#step-4-add-remoras).
+
+### Step 2: Open up Remora on Triton 
+In the Control Window, use **Remoras** pull-down menu, hover over **TriHyb**, and select **Compute HMD Products**.
+
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/IMG_1250.png)
+
+After opening, you will be shown a pop up that contains information on the HARP which is all on the tab **Metadata Compiler**.
+
+
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/IMG_1246.png)
+
+With the Metadata Compiler, the user is able to input information on the HARPS they are looking at; the picture above gives an example of what some info should look like. The user can either manually type in information on their HARP or click on the **Import from .csv file**, which will grab information from any .csv file and import it into the corresponding section. It’s important that the headers on the file directly match the ones on the Remora so that it can distribute the information correctly.
+
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Meta_data1029.PNG)
+
+
+The picture above shows what a correctly formatted csv. file should look like. I will give some background on what each of the heading means. 
+
+* **Title:** Title of the dataset with resolution and site. 
+* **Summary:** Summary of what dataset contains.
+* **History:** Who created the product.
+* **Source:** How data was conducted.
+* **Acknowledgment:** 
+* **Citation:** 
+* **Conventions:** 
+* **Creator Role:** Roles of the creators 
+* **ID:** 
+* **Institution:** Institution where data comes from.
+* **Keywords:** 
+* **License:** 
+* **Product Version:** Version of the product
+* **References:**
+* **Comment:**
+* **Creator Name:**  Name of creator 
+* **Creator URL:** Creator of project URL link 
+* **Publisher URL:** URL link to publisher 
+* **Instrument:** Name of the instrument
+* **Keywords Vocabulary:**
+* **Naming Authority:**
+* **Publisher Name:** Name of Publisher 
+
+If you look next to the Metadata Compiler you will see another tab, **Compute HMD**. This is where you can input which data you are using as well as where your data output goes.
+
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/ComputeHMD.PNG)
+
+This is what the Compute HMD section looks like on the Remora. Just like the Metadata compiler I will give some background on what each heading means. 
+
+* **Input Directory:** The input directory is where you pick a file to pull data from. You can either pull data from a full deployment or you can look at individual time frames of data. Each deployment file has multiple “disk” that contain data from different timeframes. For example, if I wanted to look at a time frame from October to November 2023 I would pick CINMS_B_49_disk01 because it has data from September 27, 2023 until November 13, 2023. However, if you want to look at a full deployment of data you can check the **Search Subfolders** box on the top right. This will have the program gather all the data from the deployment rather than just one disk. 
+
+* **Filename Pattern:**
+
+* **Output Directory:** The output directory is where you can choose where you want to store the data computed through the Remora. You can make a new folder on your files and have the data stored there. 
+
+* **Transfer Function File:** Transfer function calibration file with .tf file extension
+
+* **Organization:** Organization that collected and processed the data
+
+* **Project:** Project name of dataset
+
+* **Site Name:** Site name of dataset 
+
+* **Site Location:** Coordinates of the site in decimal degrees
+
+* **Deployment #:** Deployment number 
+
+* **Deployment Start/End Date:** Deployment start and end data in YYMMDD format
+
+* **Start/End Frequency:** Range of frequencies you want to look at
+
+* **Minimum Effort for Minute Bin(%):**
+
+
+
+
+
+
+ 
