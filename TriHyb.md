@@ -1,11 +1,12 @@
-**TriHyb: Triton-based Hybrid Millidecade Products**
+# **TriHyb: Triton-based Hybrid Millidecade Products**
 
 **TriHyb** is a Triton Remora designed to produce minutely Hybrid Millidecade (HMD) soundscape products (Martin et al., 2021), in alignment with the current standard of the National Center for Environmental Information (NCEI). These products can be used for diverse applications, such as studying different environments through sound analysis, identifying sound sources within underwater soundscapes, and comparing soundscapes between different locations. By examining minutely HMD products, users can visualize ambient sounds across a user-defined frequency band. **TriHyb** collects data from user-specified sites to generate daily netCDF files. From this output, time series plots can be generated to display average power spectral density (PSD) levels across deployments. 
 
-### Step 1: Add TriHyb Remora to Triton 
+# How it works!
+## ### Step 1: Add TriHyb Remora to Triton 
 Learn how to download or clone the Triton repository with the TriHyb Remora repository in the [quick setup section](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#S1) and how to [add the Remora to Triton](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#step-4-add-remoras).
 
-### Step 2: Open up Remora on Triton 
+## ### Step 2: Open up Remora on Triton 
 In the Control Window, use **Remoras** pull-down menu, hover over **TriHyb**, and select **Compute HMD Products**.
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/IMG_1250.png)
