@@ -16,14 +16,14 @@ In the Control Window, use **Remoras** pull-down menu, hover over **TriHyb**, an
 After opening, you will be shown a pop up that contains information on the HARP which is all on the tab **Metadata Compiler**.
 
 
-![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/IMG_1246.png)
+![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/metadataCompiler_snip.PNG)
 
 With the Metadata Compiler, the user is able to input information on the HARPS they are looking at; the picture above gives an example of what some info should look like. The user can either manually type in information on their HARP or click on the **Import from .xlsx file**, which will grab information from any .xlsx file and import it into the corresponding section. It’s important that the headers on the file directly match the ones on the Remora so that it can distribute the information correctly.
 
 ![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/metadataCompiler_snip.PNG)
 
 
-The picture above shows what a correctly formatted csv. file should look like. I will give some background on what each of the heading means. 
+The picture above shows what a correctly formatted .xlsx file should look like. I will give some background on what each of the heading means. 
 
 * **Title:** Title of the dataset with resolution and site. 
 * **Summary:** Summary of what dataset contains.
