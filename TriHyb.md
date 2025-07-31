@@ -17,11 +17,11 @@ After opening, you will be shown a pop up that contains information on the HARP 
 
 ### Step 3: Compile Metadata
 
-![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/metadataCompiler_snip.PNG)
+![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/wiki/metadataCompiler_snip.PNG)
 
 With the Metadata Compiler, the user is able to input information on the HARPS they are looking at; the picture above gives an example of what some info should look like. The user can either manually type in information on their HARP or click on the **Import from .xlsx file**, which will grab information from any .xlsx file and import it into the corresponding section. It’s important that the headers on the file directly match the ones on the Remora so that it can distribute the information correctly.
 
-![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/metadataTemplate_snip.PNG)
+![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/wiki/metadataTemplate_snip.PNGG)
 
 
 The picture above shows what a correctly formatted .xlsx file should look like. I will give some background on what each of the heading means. 
@@ -53,7 +53,7 @@ The picture above shows what a correctly formatted .xlsx file should look like. 
 
 If you look next to the Metadata Compiler you will see another tab, **Compute HMD**. This is where you can input which data you are using as well as where your data output goes.
 
-![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/ComputeHMD.PNG)
+![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/wiki/computeHMD_snip.PNG)
 
 This is what the Compute HMD section looks like on the Remora. Just like the Metadata compiler I will give some background on what each heading means. 
 
