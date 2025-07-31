@@ -102,7 +102,7 @@ This is another example graph (Figure 2), the data shows that on March 27, 2024 
 
 <sub> **Figure 3: Shows a line graph that was created using the PSD averages from the remora. It shows average psd levels from our first CINMS deployment.** 
 
-In Figure 3, we show an example of a line graph created from the average Power Spectral Density (PSD) data produced by the Remora. The graph is plotted with frequency (Hz) on the x-axis and PSD levels on the y-axis. As shown on the graph, the PSD levels are higher in the lower frequency range (left side), indicating stronger signals in that range, likely due to the intense ship traffic at the site that the data came from in the Santa Barbara Channel. 
+In Figure 3, we show an example of an average HMD spectra for a whole deployment in the Santa Barbara Channel. The graph is plotted with frequency (Hz) on the x-axis and HMD levels on the y-axis. As shown on the graph, the spectrum levels are higher in the lower frequency range (left side), indicating high noise intensity at low-frequencies, likely due to the intense ship traffic in the Santa Barbara Channel. 
 
 
 
