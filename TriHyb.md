@@ -20,7 +20,7 @@ After opening, you will be shown a pop up that contains information on the HARP 
 
 With the Metadata Compiler, the user is able to input information on the HARPS they are looking at; the picture above gives an example of what some info should look like. The user can either manually type in information on their HARP or click on the **Import from .xlsx file**, which will grab information from any .xlsx file and import it into the corresponding section. It’s important that the headers on the file directly match the ones on the Remora so that it can distribute the information correctly.
 
-![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/metadataCompiler_snip.PNG)
+![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/metadataTemplate_snip.PNG)
 
 
 The picture above shows what a correctly formatted .xlsx file should look like. I will give some background on what each of the heading means. 
