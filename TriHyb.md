@@ -15,6 +15,7 @@ In the Control Window, use **Remoras** pull-down menu, hover over **TriHyb**, an
 
 After opening, you will be shown a pop up that contains information on the HARP which is all on the tab **Metadata Compiler**.
 
+### Step 3: Compile Metadata
 
 ![](https://github.com/MarineBioAcousticsRC/Triton/blob/master/Remoras/TriHyb/metadataCompiler_snip.PNG)
 
@@ -47,6 +48,8 @@ The picture above shows what a correctly formatted .xlsx file should look like. 
 * **Keywords Vocabulary:** GCMD Science Keywords
 * **Naming Authority:** NOAA National Centers for Environmental Information
 * **Publisher Name:** Name of Publisher 
+
+### Step 4: Compute Hybrid-millidecade Products
 
 If you look next to the Metadata Compiler you will see another tab, **Compute HMD**. This is where you can input which data you are using as well as where your data output goes.
 
