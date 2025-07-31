@@ -78,6 +78,13 @@ This is what the Compute HMD section looks like on the Remora. Just like the Met
 
 * **Minimum Effort for Minute Bin(%):**
 
+### Troubleshooting Tips
+As with all software and file formats, working with .netcdf files in MATLAB can sometimes present unexpected issues. Below is a list of quirks we've encountered during development. If you come across additional ones, please let us know—we’ll do our best to resolve them.
+
+- **Persistent File Locks** : MATLAB occasionally struggles to fully release .netcdf files after opening or writing to them. Even after issuing a close, the file may remain locked for the remainder of the session. If you’re unable to access or overwrite a .netcdf file, try running close all or restarting MATLAB entirely before attempting to open or write to the file again.
+- **Overwrite Restrictions (CLOBBER Issues)** : NetCDF-4 files do not support overwriting existing files (also known as clobbering) by default. If you attempt to write to a file that already exists, the operation may fail silently or return an error. Create a new output folder or manually delete the existing file before running your deployment or disk-writing script.
+
+
 ## What is it used for?
 
 **TriHyb** was developed by the Marine Bioacoustics Research Collaborative to compute hybrid-millidecade bands in acoustic data collected by High-frequency Acoustic Recording Packages (HARPs). With the HMD products, users can analyze long-term time series to identify different sound sources, such as ships, whales, and fish, and observe the duration of these sound sources within the soundscape. Examples of source sources may include: ship noise with typical ship noise creating high amplitudes below 100 Hz; blue whales, which vocalize at low frequencies around 10–40 Hz; humpback whales make sounds ranging between 10 and 2 kHz. Users can define the target frequency band to identify sound sources of interest. A typical frequency range may be 10–4000 Hz to capture noise from both ships and whales.
