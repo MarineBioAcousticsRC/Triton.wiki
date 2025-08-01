@@ -86,6 +86,7 @@ As with all software and file formats, working with .netcdf files in MATLAB can 
 
 - **Persistent File Locks** : MATLAB occasionally struggles to fully release .netcdf files after opening or writing to them. Even after issuing a close, the file may remain locked for the remainder of the session. If you’re unable to access or overwrite a .netcdf file, try running close all or restarting MATLAB entirely before attempting to open or write to the file again.
 - **Overwrite Restrictions (CLOBBER Issues)** : NetCDF-4 files do not support overwriting existing files (also known as clobbering) by default. If you attempt to write to a file that already exists, the operation may fail silently or return an error. Create a new output folder or manually delete the existing file before running your deployment or disk-writing script.
+- **Deck test/Recovery**: When deploying our site, the crew performs a test on the HARP’s to make sure the data is running smoothly and being collected. However, during this time loud noises coming from the crew and from the surface are collected on the data. It is recommended to delete the first and last days on the output folder after the user has run TriHyb so the deck tests do not appear on long term graphs.
 
 
 ## What is it used for?
