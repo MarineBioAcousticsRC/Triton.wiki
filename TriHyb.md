@@ -57,7 +57,7 @@ If you look next to the Metadata Compiler you will see another tab, **Compute HM
 
 This is what the Compute HMD section looks like on the Remora. Just like the Metadata compiler I will give some background on what each heading means. 
 
-* **Input Directory:** The input directory is where you pick a file to pull data from. You can either pull data from a full deployment or you can look at individual time frames of data. Each deployment file has multiple “disk” that contain data from different timeframes. For example, if I wanted to look at a time frame from October to November 2023 I would pick CINMS_B_49_disk01 because it has data from September 27, 2023 until November 13, 2023. However, if you want to look at a full deployment of data you can check the **Search Subfolders** box on the top right. This will have the program gather all the data from the deployment rather than just one disk. 
+* **Input Directory:** The input directory is where you pick a file to pull data from. You can either pull data from a full deployment or examine individual time frames of data. Each deployment file has multiple “disks” that contain data from different timeframes. For example, if I wanted to look at a time frame from October to November 2023, I would pick CINMS_B_49_disk01 because it has data from September 27, 2023, until November 13, 2023. However, if you want to look at a full deployment of data, you can check the Search Subfolders box on the top right. This will have the program gather all the data from the deployment rather than just one disk.
 
 * **Filename Pattern:** Since there may be multiple files in one deployment file (df20 and df100), this filename pattern allows you to pick a flag for the program to look for. If I just wanted to run df20 data, I would put "* df20 *" here with asterisks (no spaces). 
 
@@ -103,9 +103,9 @@ This is an example of a spectrogram (Figure 1) generated using the TriHyb Remora
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/031724spectragraph.PNG)
 
-<sub> **Figure 2: Shows a day where a lot of ships passed by our site on March 19, 2024.** FIX NOT RIGHT GRAPH
+<sub> **Figure 2: Shows a day where a lot of ships passed by our site on March 19, 2024.** 
 
-This is another example graph (Figure 2), the data shows that on March 27, 2024 there were about 11 ships that passed the Channel Islands. Imagine if you heard that many airplanes pass by you each day. How can you be productive and relaxed when all of these ships are passing at almost every moment of the day? 
+This is another example graph (Figure 2), the data shows that on March 19, 2024 there were about 11 ships that passed the Channel Islands. Imagine if you heard that many airplanes pass by you each day. How can you be productive and relaxed when all of these ships are passing at almost every moment of the day? 
 
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/Combinedfrequencies500.PNG)
@@ -113,6 +113,19 @@ This is another example graph (Figure 2), the data shows that on March 27, 2024 
 <sub> **Figure 3: Shows a line graph that was created using the PSD averages from the remora. It shows average psd levels from our first CINMS deployment.** 
 
 In Figure 3, we show an example of an average HMD spectra for a whole deployment in the Santa Barbara Channel. The graph is plotted with frequency (Hz) on the x-axis and HMD levels on the y-axis. As shown on the graph, the spectrum levels are higher in the lower frequency range (left side), indicating high noise intensity at low-frequencies, likely due to the intense ship traffic in the Santa Barbara Channel. 
+
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/LONGTERM_SPECTRA.PNG)
+
+<sub>**Figure 4: Shows a long-term spectrogram that was calculated using a year's worth of data, which was computed using TriHyb.**
+
+Figure 4 provides another example of why TriHyb was developed. The graph is a spectrogram generated from data collected at our CINMS_B site, spanning from October 2023 to January 2025. It shows consistently high average PSD levels throughout the year, indicating frequent loud noise near the site.
+
+![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/HZ_GRAPH_LONGTERM.PNG)
+
+<sub>**Figure 5: Shows long term average PSD levels at different frequencies with data gathered through TriHyb.**
+
+Lastly, Figure 5 shows the average PSD levels at different frequencies. This is useful for analyzing PSD at specific frequencies. For example, ships typically generate noise around 63 Hz, so we can use the graph to assess how often ships produce noise or to determine the average PSD level throughout the year.
+
 
 
 
