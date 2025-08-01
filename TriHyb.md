@@ -118,7 +118,7 @@ In Figure 3, we show an example of an average HMD spectra for a whole deployment
 
 <sub>**Figure 4: Shows a long-term spectrogram that was calculated using a year's worth of data, which was computed using TriHyb.**
 
-Figure 4 provides another example of why TriHyb was developed. The graph is a spectrogram generated from data collected at our CINMS_B site, spanning from October 2023 to January 2025. It shows consistently high average PSD levels throughout the year, indicating frequent loud noise near the site.
+Figure 4 provides another example of why TriHyb was developed. The graph is a spectrogram generated from data collected at our Channel Islands site, spanning from October 2023 to January 2025. It shows consistently high average PSD levels throughout the year, indicating frequent loud noise near the site.
 
 ![](https://github.com/miguelgonzalez12/Remora-wiki-draft-/blob/main/HZ_GRAPH_LONGTERM.PNG)
 
