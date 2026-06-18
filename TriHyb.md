@@ -107,7 +107,6 @@ The figure is saved as `<Organization>_<Project>_<Site>_HMD_Visualization.png` i
 - **Deck test / recovery data:** At the start and end of each HARP deployment, the instrument records noise from shipboard operations (deck tests and recovery activities). To prevent this from affecting long-term analyses, delete the first and last days of data from the output directory after running TriHyb.
 
 ## Version History
-
-- **v1.0.0:** First release
+- **v1.2.0:** Added Visualize GUI and figure generation; bug fixes for MATLAB 2016/2017 compatibility (commit: e465f8b)
 - **v1.1.0:** Added Remove FIFO option (commit: 85ecd1f)
-- **v1.2.0:** Added Visualize HMD Products GUI and figure generation; bug fixes for MATLAB 2016 compatibility
+- **v1.0.0:** First release
