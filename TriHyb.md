@@ -1,8 +1,12 @@
 # **TriHyb: Triton-based Hybrid Millidecade Products**
 
-**TriHyb** is a Triton-based Remora developed by the [Marine Bioacoustics Research Collaborative](https://mbarc.ucsd.edu/) designed to produce Hybrid Millidecade (HMD) soundscape products [(Martin et al. 2021)](https://pubs.aip.org/asa/jel/article/1/8/081201/220328/Erratum-Hybrid-millidecade-spectra-A-practical), in alignment with the current standard of the NOAA [National Centers for Environmental Information (NCEI)](https://www.ncei.noaa.gov/). These products can be used for diverse applications, such as studying different environments through sound analysis, identifying sound sources within underwater soundscapes, and comparing soundscapes between different locations. By examining minutely HMD products, users can visualize ambient sounds across a user-defined frequency band. **TriHyb** collects data from user-specified sites to generate daily netCDF files. From this output, time series plots can be generated to display sound levels across deployments.
+**TriHyb** is a Triton-based Remora developed by the [Marine Bioacoustics Research Collaborative](https://mbarc.ucsd.edu/) designed to produce Hybrid Millidecade (HMD) soundscape products [(Martin et al. 2021)](https://pubs.aip.org/asa/jel/article/1/8/081201/220328/Erratum-Hybrid-millidecade-spectra-A-practical), in alignment with the current standard of the NOAA [National Centers for Environmental Information (NCEI)](https://www.ncei.noaa.gov/). These products can be used for diverse applications, such as studying different environments through sound analysis, identifying sound sources within underwater soundscapes, and comparing soundscapes between different locations. By examining HMD products, users can visualize ambient sounds across a user-defined frequency band. **TriHyb** collects data from user-specified sites to generate daily netCDF files. From this output, time series plots can be generated to display sound levels across deployments.
 
 Wiki created by: Miguel Gonzalez (Scripps JT-SURF Intern 2025)
+
+- v1.0.0: First release
+- v1.1.0: Added remove FIFO option (commit: 85ecd1f)
+- v1.2.0: Added full visualization infrastructure (`Visualize HMD Products` GUI and figure generation); bug fixes for MATLAB 2016 compatibility
 
 ## How it works!
 
@@ -10,7 +14,7 @@ Wiki created by: Miguel Gonzalez (Scripps JT-SURF Intern 2025)
 
 Learn how to download or clone the Triton repository with the TriHyb Remora repository in the [quick setup section](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#S1) and how to [add the Remora to Triton](https://github.com/MarineBioAcousticsRC/Triton/wiki/Quick-Setup#step-4-add-remoras).
 
-### Step 2: Open up Remora on Triton
+### Step 2: Open Remora on Triton
 
 In the Control Window, use **Remoras** pull-down menu, hover over **TriHyb**, and select **Compute HMD Products**.
 
